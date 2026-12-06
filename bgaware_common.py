@@ -70,7 +70,7 @@ from torchvision import models
 from torchvision import transforms as T
 
 try:
-    from tqdm.auto import tqdm
+    from tqdm import tqdm                           # 위젯 대신 텍스트 막대 (VS Code 에서 위젯이 안 그려지는 문제)
 except ImportError:                                 # tqdm 이 없으면 진행 막대 없이 그대로
     def tqdm(x, **k):
         return x
@@ -131,7 +131,7 @@ CFG = SimpleNamespace(
     deterministic=False,
     train_pct=100,              # 학습 데이터 비율 (25 / 50 / 100)
     # 베이스라인 학습 조건 (진행 가이드의 예시 값)
-    epochs=30, patience=5,
+    epochs=30, patience=None,   # None 이면 Early Stopping 없이 epochs 까지 학습 (best 가중치 저장은 유지)
     optimizer="adam", weight_decay=0.0, scheduler="none",
     lr={"scratch": 1e-3, "feature": 1e-3, "partial": 1e-4, "full": 1e-4},
     lr_head=None,               # None 이면 전체 같은 학습률 (튜닝 때 분류기만 다르게 줄 수 있음)
@@ -776,7 +776,7 @@ def get_summary(run_name):
 
 
 def run_experiment(name, stage, strategy, prep, seed=None, note="", **overrides):
-    """실험 1회: 학습 → Val Macro F1 최고 가중치 저장 (Early Stopping) → Validation 분석 → 기록.
+    """실험 1회: 학습 → Val Macro F1 최고 가중치 저장 (patience 가 None 이면 Early Stopping 없음) → Validation 분석 → 기록.
 
     name   : 실험 이름 (결과 폴더 이름)
     stage  : v0 / v0_seed / prep / v1 / tune / improve  (비교할 때 묶는 단위)
@@ -851,12 +851,13 @@ def run_experiment(name, stage, strategy, prep, seed=None, note="", **overrides)
     save_json(cfg, run_dir / "config.json")
     print(f"  Train {len(train_df)}장 | Val {len(val_df)}장 | 학습 범위 {cfg['trainable_scope']} "
           f"| 학습 파라미터 {n_train:,} / 전체 {n_total:,} ({n_train / n_total:.1%})")
-    print(f"  epochs≤{hp['epochs']}, patience {hp['patience']}, {hp['optimizer']} lr {hp['lr']}"
+    print(f"  epochs≤{hp['epochs']}, patience {hp['patience'] if hp['patience'] is not None else '없음(끝까지)'}, "
+          f"{hp['optimizer']} lr {hp['lr']}"
           f"{' / fc ' + str(hp['lr_head']) if hp['lr_head'] else ''}, wd {hp['weight_decay']}, "
           f"sched {hp['scheduler']}, batch {hp['batch_size']}, img {hp['img_size']}, aug {hp['aug']}, "
-          f"class_weight {hp['class_weight']}")
+          f"class_weight {hp['class_weight']}, ls {hp['label_smoothing']}")
 
-    # ---- (3) 학습 (Val Macro F1 기준 최고 모델 저장 + Early Stopping) ------------------
+    # ---- (3) 학습 (Val Macro F1 기준 최고 모델 저장 + patience 가 있으면 Early Stopping) ---
     if DEVICE.type == "cuda":
         torch.cuda.reset_peak_memory_stats()
     hist, best_f1, best_epoch, best_state, bad = [], -1.0, 0, None, 0
@@ -887,7 +888,7 @@ def run_experiment(name, stage, strategy, prep, seed=None, note="", **overrides)
               f"val loss {va['loss']:.4f} acc {va['acc']:.4f} f1 {va['macro_f1']:.4f} | "
               f"{t_train:.0f}s+{t_val:.0f}s {'*' if improved else ''}")
         pd.DataFrame(hist).to_csv(run_dir / "history.csv", index=False)
-        if bad >= hp["patience"]:
+        if hp["patience"] is not None and bad >= hp["patience"]:
             print(f"  Early Stopping: {hp['patience']} Epoch 동안 Val Macro F1 개선 없음")
             break
     total_time = time.perf_counter() - t_all
@@ -1661,12 +1662,16 @@ def run_bg_diagnosis(run_name, val_df, groups, plates, tag=None):
     반환: 요약 사전 (배경 단서 이용도 등)
     """
     real = resolve_run(run_name)                     # 같은 모델이면 진단 결과를 다시 계산하지 않음
+    model_hash = get_summary(real).get("cfg_hash")   # 어떤 학습 결과에 대한 진단인지
     d = out_dir("bgcheck", real)
     if all((d / f).exists() for f in ["summary.json", "variant_table.csv", "diag_preds.csv"]) and not CFG.rerun:
-        print(f"[재사용] {real} 의 진단 결과를 불러옵니다.")
-        summary, tbl = load_json(d / "summary.json"), pd.read_csv(d / "variant_table.csv")
-        print(tbl.round(3).to_string(index=False))
-        return {**summary, "run_name": run_name}, tbl
+        old = load_json(d / "summary.json")
+        if old.get("model_cfg_hash") == model_hash and old.get("det_hash") == det_hash():
+            print(f"[재사용] {real} 의 진단 결과를 불러옵니다.")
+            tbl = pd.read_csv(d / "variant_table.csv")
+            print(tbl.round(3).to_string(index=False))
+            return {**old, "run_name": run_name}, tbl
+        print(f"[다시 계산] {real} 의 모델 또는 마스크가 진단 이후 바뀌었습니다.")
     model, cfg = load_run_model(run_name)
     prep, size = cfg["eval_prep"], cfg["img_size"]
     use_amp = DEVICE.type == "cuda" and CFG.amp
@@ -1706,6 +1711,7 @@ def run_bg_diagnosis(run_name, val_df, groups, plates, tag=None):
     pull_sw, pull_or = pg_sw == plate_group, pg_or == plate_group
     summary = {
         "run_name": run_name, "prep": cfg["prep"], "eval_prep": prep, "strategy": cfg["strategy"], "n": len(df),
+        "model_cfg_hash": model_hash, "det_hash": det_hash(),
         "orig_f1": tbl.loc[0, "Macro F1"], "orig_group_acc": tbl.loc[0, "그룹 정확도"],
         "group_major_rate": float(g_major),
         "bg_only_group_acc": bg_group_acc,
@@ -1828,8 +1834,10 @@ def suggest_tuning(name, max_n=2):
                     f"과적합: best epoch 의 Train F1 {d['train_f1_at_best']:.3f} − Val F1 {d['val_f1']:.3f} "
                     f"= {d['gap_f1']:.3f} ≥ 0.15 → 가중치 감쇠(weight decay 1e-4, AdamW)로 규제"))
     if d["still_improving"]:
-        out.append(({"epochs": int(s["epochs_max"]) + 20, "patience": int(pat) + 3},
-                    f"학습 부족: best epoch {d['best_epoch']} 가 최대 {d['epochs_max']} 에 닿음 → Epoch·patience 늘림"))
+        ov = {"epochs": int(s["epochs_max"]) + 20}
+        if pat is not None:                          # Early Stopping 을 쓰는 경우에만 patience 도 늘림
+            ov["patience"] = int(pat) + 3
+        out.append((ov, f"학습 부족: best epoch {d['best_epoch']} 가 최대 {d['epochs_max']} 에 닿음 → Epoch 늘림"))
     if d["early_peak"]:
         out.append(({"lr": float(s["lr"]) * 0.3},
                     f"초반 정점: best epoch {d['best_epoch']} ≤ 3 이후 개선 없음 (Val loss 상승 {d['val_loss_rise']:.3f}) "
