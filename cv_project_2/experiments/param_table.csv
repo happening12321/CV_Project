@@ -1,0 +1,5 @@
+﻿strategy,전체 파라미터,학습 가능 파라미터,학습 비율(%)
+scratch,11182668,11182668,100.0
+feature_extraction,11182668,6156,0.06
+partial_finetune,11182668,8399884,75.12
+full_finetune,11182668,11182668,100.0

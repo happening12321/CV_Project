@@ -1,0 +1,27 @@
+﻿분류,검색어,찾은 ImageNet 클래스
+운동기구,\bbarbell,barbell
+운동기구,\bdumbbell,dumbbell
+운동기구,\bbars?\b,"horizontal bar, parallel bars, space bar"
+운동기구,\bbeam\b,balance beam
+운동기구,\bbench\b,park bench
+운동기구,\bpunching\b,punching bag
+운동기구,\bpaddle\b,paddle
+운동기구,\boar\b,(없음)
+운동기구,\bmat\b,(없음)
+운동기구,\bmachine\b,"cash machine, sewing machine, vending machine"
+옷·신발,\bjersey\b,jersey
+옷·신발,\bsweatshirt\b,sweatshirt
+옷·신발,\bshoe\b,"running shoe, shoe shop"
+옷·신발,\bjean\b,jean
+옷·신발,\btrunks\b,swimming trunks
+옷·신발,\bsock\b,sock
+사람·동작,\bperson\b,(없음)
+사람·동작,\bman\b,(없음)
+사람·동작,\bwoman\b,(없음)
+사람·동작,\bplayer\b,"cassette player, CD player, tape player"
+사람·동작,\bdiver\b,scuba diver
+사람·동작,\bgroom\b,groom
+사람·동작,\bsquat,(없음)
+사람·동작,\brow(ing)?\b,(없음)
+사람·동작,\bexercise\b,(없음)
+사람·동작,\bgym,(없음)

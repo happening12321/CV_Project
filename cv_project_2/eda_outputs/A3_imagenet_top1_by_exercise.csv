@@ -1,0 +1,13 @@
+﻿운동,가장 많은 Top-1 예측 (횟수),Top-1 종류 수,평균 Top-1 확률
+Y - Exercise,"wing(9), horizontal bar(2), sliding door(2)",9,0.195
+니푸쉬업,"swing(8), desk(2), sliding door(1)",12,0.196
+덤벨 벤트오버 로우,"stage(14), mobile home(3), sliding door(2)",4,0.356
+딥스,"stage(11), monitor(3), sax(2)",7,0.238
+라잉 레그 레이즈,"wing(6), swing(4), horizontal bar(3)",8,0.322
+랫풀 다운,"stage(9), forklift(3), washbasin(2)",8,0.268
+로잉머신,"mousetrap(6), stage(5), spotlight(4)",6,0.248
+바벨 데드리프트,"stage(11), greenhouse(5), mobile home(2)",5,0.374
+바벨 런지,"stage(16), greenhouse(3), mobile home(1)",3,0.383
+바벨 로우,"stage(8), greenhouse(4), sliding door(3)",6,0.324
+바이시클 크런치,"swing(9), wing(6), desk(2)",6,0.364
+케이블 크런치,"stage(5), spotlight(5), barbell(2)",10,0.166

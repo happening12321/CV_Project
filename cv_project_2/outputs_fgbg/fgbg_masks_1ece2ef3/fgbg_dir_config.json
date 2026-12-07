@@ -1,0 +1,12 @@
+{
+  "person_model": "maskrcnn_resnet50_fpn_v2 (COCO)",
+  "person_score": 0.5,
+  "gd_model": "IDEA-Research/grounding-dino-tiny",
+  "sam_model": "facebook/sam-vit-base",
+  "equip_prompt": "barbell. dumbbell. exercise machine. cable machine. rowing machine. dip bars.",
+  "box_score": 0.3,
+  "text_score": 0.25,
+  "near_margin": 0.5,
+  "max_box": 0.6,
+  "label_free": true
+}

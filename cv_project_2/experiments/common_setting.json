@@ -1,0 +1,56 @@
+{
+  "exp_name": "unnamed",
+  "data_dir": "fitness_dataset",
+  "out_dir": "experiments",
+  "img_size": 224,
+  "batch_size": 64,
+  "train_pct": 100,
+  "num_workers": 0,
+  "num_classes": 12,
+  "seed": 42,
+  "strategy": "scratch",
+  "optimizer": "adam",
+  "lr": 0.001,
+  "backbone_lr": null,
+  "weight_decay": 0.0,
+  "scheduler": null,
+  "epochs": 30,
+  "patience": 5,
+  "augment": true,
+  "class_weight": false,
+  "debug_n_train": null,
+  "debug_n_val": null,
+  "baseline_lr": {
+    "scratch": 0.001,
+    "feature_extraction": 0.001,
+    "partial_finetune": 0.0001,
+    "full_finetune": 0.0001
+  },
+  "resize": "ResizeWithPadding(224), fill=0(검정)",
+  "train_augmentation": "RandomHorizontalFlip(0.5), ColorJitter(brightness=0.1, contrast=0.1)",
+  "eval_transform": "ResizeWithPadding(224) → ToTensor → Normalize",
+  "normalize": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "loss": "CrossEntropyLoss (베이스라인: 클래스 가중치 없음)",
+  "main_metric": "Validation Macro F1",
+  "model_selection": "Val Macro F1 최고 Epoch 가중치 저장, Early Stopping patience 5",
+  "batchnorm": "Feature Extraction / Partial의 고정된 BatchNorm은 eval 모드 유지 (set_train_mode)",
+  "env": {
+    "python": "3.14.4",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "device": "cuda",
+    "accelerator": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "os": "Windows-11-10.0.26300-SP0"
+  }
+}

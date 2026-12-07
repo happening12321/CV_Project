@@ -1,0 +1,1441 @@
+﻿image_id,target_id,사람 그룹,배경 그룹,카메라,종류,meta_idx,모델,pred,예측 그룹,원래 예측,예측 유지,배경 그룹으로 이동
+fitness_027c0eb568d57dd5d1743769,11,기구,기구,B,배경 복원,0,Full Fine-tuning,11,기구,11,True,False
+fitness_027c0eb568d57dd5d1743769,11,기구,맨몸 운동,B,교체(다른 그룹 배경),1,Full Fine-tuning,7,바벨/덤벨,11,False,False
+fitness_027c0eb568d57dd5d1743769,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),2,Full Fine-tuning,2,바벨/덤벨,11,False,True
+fitness_027c0eb568d57dd5d1743769,11,기구,기구,B,대조(같은 그룹 배경),3,Full Fine-tuning,11,기구,11,True,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,맨몸 운동,A,배경 복원,4,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),5,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),6,Full Fine-tuning,7,바벨/덤벨,4,False,True
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,기구,A,교체(다른 그룹 배경),7,Full Fine-tuning,1,맨몸 운동,4,False,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,기구,B,배경 복원,8,Full Fine-tuning,5,기구,5,True,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,맨몸 운동,B,교체(다른 그룹 배경),9,Full Fine-tuning,5,기구,5,True,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),10,Full Fine-tuning,5,기구,5,True,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,기구,B,대조(같은 그룹 배경),11,Full Fine-tuning,5,기구,5,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,기구,C,배경 복원,12,Full Fine-tuning,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,맨몸 운동,C,교체(다른 그룹 배경),13,Full Fine-tuning,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,바벨/덤벨,C,교체(다른 그룹 배경),14,Full Fine-tuning,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,기구,C,대조(같은 그룹 배경),15,Full Fine-tuning,3,기구,3,True,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,바벨/덤벨,E,배경 복원,16,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),17,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),18,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),19,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,맨몸 운동,B,배경 복원,20,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),21,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),22,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,기구,B,교체(다른 그룹 배경),23,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,맨몸 운동,B,배경 복원,24,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),25,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),26,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,기구,B,교체(다른 그룹 배경),27,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,바벨/덤벨,E,배경 복원,28,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),29,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),30,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),31,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,맨몸 운동,E,배경 복원,32,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),33,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),34,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,기구,E,교체(다른 그룹 배경),35,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,맨몸 운동,A,배경 복원,36,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),37,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),38,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,기구,A,교체(다른 그룹 배경),39,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,기구,C,배경 복원,40,Full Fine-tuning,5,기구,5,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,맨몸 운동,C,교체(다른 그룹 배경),41,Full Fine-tuning,5,기구,5,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,바벨/덤벨,C,교체(다른 그룹 배경),42,Full Fine-tuning,9,바벨/덤벨,5,False,True
+fitness_12bb659bcb2bb150846a107f,5,기구,기구,C,대조(같은 그룹 배경),43,Full Fine-tuning,5,기구,5,True,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,맨몸 운동,D,배경 복원,44,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),45,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),46,Full Fine-tuning,4,맨몸 운동,10,False,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,기구,D,교체(다른 그룹 배경),47,Full Fine-tuning,0,맨몸 운동,10,False,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,바벨/덤벨,B,배경 복원,48,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),49,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),50,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),51,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,맨몸 운동,C,배경 복원,52,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),53,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),54,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,기구,C,교체(다른 그룹 배경),55,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,맨몸 운동,D,배경 복원,56,Full Fine-tuning,10,맨몸 운동,1,False,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),57,Full Fine-tuning,10,맨몸 운동,1,False,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),58,Full Fine-tuning,9,바벨/덤벨,1,False,True
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,기구,D,교체(다른 그룹 배경),59,Full Fine-tuning,9,바벨/덤벨,1,False,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,맨몸 운동,D,배경 복원,60,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),61,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),62,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,기구,D,교체(다른 그룹 배경),63,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,맨몸 운동,A,배경 복원,64,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),65,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),66,Full Fine-tuning,11,기구,4,False,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,기구,A,교체(다른 그룹 배경),67,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,바벨/덤벨,B,배경 복원,68,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),69,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),70,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),71,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,맨몸 운동,B,배경 복원,72,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),73,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),74,Full Fine-tuning,0,맨몸 운동,4,False,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,기구,B,교체(다른 그룹 배경),75,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,기구,C,배경 복원,76,Full Fine-tuning,11,기구,11,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,맨몸 운동,C,교체(다른 그룹 배경),77,Full Fine-tuning,11,기구,11,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,바벨/덤벨,C,교체(다른 그룹 배경),78,Full Fine-tuning,11,기구,11,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,기구,C,대조(같은 그룹 배경),79,Full Fine-tuning,11,기구,11,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,맨몸 운동,D,배경 복원,80,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),81,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),82,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,기구,D,교체(다른 그룹 배경),83,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,맨몸 운동,D,배경 복원,84,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),85,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),86,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,기구,D,교체(다른 그룹 배경),87,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,바벨/덤벨,D,배경 복원,88,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),89,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),90,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),91,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,맨몸 운동,E,배경 복원,92,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),93,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),94,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,기구,E,교체(다른 그룹 배경),95,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,기구,B,배경 복원,96,Full Fine-tuning,11,기구,11,True,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,맨몸 운동,B,교체(다른 그룹 배경),97,Full Fine-tuning,7,바벨/덤벨,11,False,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),98,Full Fine-tuning,9,바벨/덤벨,11,False,True
+fitness_2d67392fc8410fc4204fdc1d,11,기구,기구,B,대조(같은 그룹 배경),99,Full Fine-tuning,11,기구,11,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,기구,B,배경 복원,100,Full Fine-tuning,6,기구,6,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,맨몸 운동,B,교체(다른 그룹 배경),101,Full Fine-tuning,6,기구,6,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),102,Full Fine-tuning,6,기구,6,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,기구,B,대조(같은 그룹 배경),103,Full Fine-tuning,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,기구,B,배경 복원,104,Full Fine-tuning,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,맨몸 운동,B,교체(다른 그룹 배경),105,Full Fine-tuning,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),106,Full Fine-tuning,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,기구,B,대조(같은 그룹 배경),107,Full Fine-tuning,6,기구,6,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,맨몸 운동,A,배경 복원,108,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),109,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),110,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,기구,A,교체(다른 그룹 배경),111,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_34fed8d8d44086fe028854cc,5,기구,기구,E,배경 복원,112,Full Fine-tuning,5,기구,5,True,False
+fitness_34fed8d8d44086fe028854cc,5,기구,맨몸 운동,E,교체(다른 그룹 배경),113,Full Fine-tuning,5,기구,5,True,False
+fitness_34fed8d8d44086fe028854cc,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),114,Full Fine-tuning,7,바벨/덤벨,5,False,True
+fitness_34fed8d8d44086fe028854cc,5,기구,기구,E,대조(같은 그룹 배경),115,Full Fine-tuning,7,바벨/덤벨,5,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,바벨/덤벨,A,배경 복원,116,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),117,Full Fine-tuning,2,바벨/덤벨,9,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),118,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,기구,A,교체(다른 그룹 배경),119,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,바벨/덤벨,E,배경 복원,120,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),121,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),122,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),123,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,바벨/덤벨,B,배경 복원,124,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),125,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),126,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),127,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,맨몸 운동,C,배경 복원,128,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),129,Full Fine-tuning,10,맨몸 운동,4,False,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),130,Full Fine-tuning,10,맨몸 운동,4,False,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,기구,C,교체(다른 그룹 배경),131,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,바벨/덤벨,E,배경 복원,132,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),133,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),134,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,기구,E,교체(다른 그룹 배경),135,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,바벨/덤벨,D,배경 복원,136,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),137,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),138,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),139,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,맨몸 운동,E,배경 복원,140,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),141,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),142,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,기구,E,교체(다른 그룹 배경),143,Full Fine-tuning,0,맨몸 운동,4,False,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,기구,A,배경 복원,144,Full Fine-tuning,11,기구,11,True,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,맨몸 운동,A,교체(다른 그룹 배경),145,Full Fine-tuning,11,기구,11,True,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),146,Full Fine-tuning,11,기구,11,True,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,기구,A,대조(같은 그룹 배경),147,Full Fine-tuning,11,기구,11,True,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,바벨/덤벨,E,배경 복원,148,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),149,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),150,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),151,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,맨몸 운동,D,배경 복원,152,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),153,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),154,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,기구,D,교체(다른 그룹 배경),155,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,기구,A,배경 복원,156,Full Fine-tuning,6,기구,6,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,맨몸 운동,A,교체(다른 그룹 배경),157,Full Fine-tuning,6,기구,6,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),158,Full Fine-tuning,6,기구,6,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,기구,A,대조(같은 그룹 배경),159,Full Fine-tuning,6,기구,6,True,False
+fitness_50b3142797008179a6d4974a,3,기구,기구,A,배경 복원,160,Full Fine-tuning,3,기구,3,True,False
+fitness_50b3142797008179a6d4974a,3,기구,맨몸 운동,A,교체(다른 그룹 배경),161,Full Fine-tuning,3,기구,3,True,False
+fitness_50b3142797008179a6d4974a,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),162,Full Fine-tuning,3,기구,3,True,False
+fitness_50b3142797008179a6d4974a,3,기구,기구,A,대조(같은 그룹 배경),163,Full Fine-tuning,3,기구,3,True,False
+fitness_5281a6668733b93553f4bbff,5,기구,기구,B,배경 복원,164,Full Fine-tuning,11,기구,5,False,False
+fitness_5281a6668733b93553f4bbff,5,기구,맨몸 운동,B,교체(다른 그룹 배경),165,Full Fine-tuning,5,기구,5,True,False
+fitness_5281a6668733b93553f4bbff,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),166,Full Fine-tuning,9,바벨/덤벨,5,False,True
+fitness_5281a6668733b93553f4bbff,5,기구,기구,B,대조(같은 그룹 배경),167,Full Fine-tuning,5,기구,5,True,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,바벨/덤벨,A,배경 복원,168,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),169,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),170,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),171,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,기구,A,배경 복원,172,Full Fine-tuning,9,바벨/덤벨,5,False,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,맨몸 운동,A,교체(다른 그룹 배경),173,Full Fine-tuning,5,기구,5,True,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,바벨/덤벨,A,교체(다른 그룹 배경),174,Full Fine-tuning,7,바벨/덤벨,5,False,True
+fitness_5a67a1eabbb48370e1396a73,5,기구,기구,A,대조(같은 그룹 배경),175,Full Fine-tuning,9,바벨/덤벨,5,False,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,기구,B,배경 복원,176,Full Fine-tuning,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,맨몸 운동,B,교체(다른 그룹 배경),177,Full Fine-tuning,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),178,Full Fine-tuning,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,기구,B,대조(같은 그룹 배경),179,Full Fine-tuning,3,기구,3,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,기구,E,배경 복원,180,Full Fine-tuning,5,기구,5,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,맨몸 운동,E,교체(다른 그룹 배경),181,Full Fine-tuning,5,기구,5,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),182,Full Fine-tuning,7,바벨/덤벨,5,False,True
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,기구,E,대조(같은 그룹 배경),183,Full Fine-tuning,5,기구,5,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,맨몸 운동,B,배경 복원,184,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),185,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),186,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,기구,B,교체(다른 그룹 배경),187,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,맨몸 운동,C,배경 복원,188,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),189,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),190,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,기구,C,교체(다른 그룹 배경),191,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,맨몸 운동,E,배경 복원,192,Full Fine-tuning,0,맨몸 운동,10,False,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),193,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),194,Full Fine-tuning,9,바벨/덤벨,10,False,True
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,기구,E,교체(다른 그룹 배경),195,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,기구,E,배경 복원,196,Full Fine-tuning,6,기구,6,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,맨몸 운동,E,교체(다른 그룹 배경),197,Full Fine-tuning,6,기구,6,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),198,Full Fine-tuning,6,기구,6,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,기구,E,대조(같은 그룹 배경),199,Full Fine-tuning,6,기구,6,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,바벨/덤벨,E,배경 복원,200,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),201,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),202,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),203,Full Fine-tuning,2,바벨/덤벨,9,False,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,맨몸 운동,A,배경 복원,204,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),205,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),206,Full Fine-tuning,11,기구,4,False,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,기구,A,교체(다른 그룹 배경),207,Full Fine-tuning,9,바벨/덤벨,4,False,False
+fitness_6a10503133934e5d5db7f390,3,기구,기구,D,배경 복원,208,Full Fine-tuning,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,맨몸 운동,D,교체(다른 그룹 배경),209,Full Fine-tuning,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),210,Full Fine-tuning,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,기구,D,대조(같은 그룹 배경),211,Full Fine-tuning,3,기구,3,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,기구,A,배경 복원,212,Full Fine-tuning,11,기구,11,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,맨몸 운동,A,교체(다른 그룹 배경),213,Full Fine-tuning,11,기구,11,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),214,Full Fine-tuning,9,바벨/덤벨,11,False,True
+fitness_6c58176f06b2de6f63e49f82,11,기구,기구,A,대조(같은 그룹 배경),215,Full Fine-tuning,11,기구,11,True,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,바벨/덤벨,B,배경 복원,216,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),217,Full Fine-tuning,2,바벨/덤벨,8,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),218,Full Fine-tuning,2,바벨/덤벨,8,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),219,Full Fine-tuning,2,바벨/덤벨,8,False,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,바벨/덤벨,B,배경 복원,220,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),221,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),222,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),223,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,바벨/덤벨,C,배경 복원,224,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),225,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),226,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,기구,C,교체(다른 그룹 배경),227,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,바벨/덤벨,A,배경 복원,228,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),229,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),230,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),231,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,바벨/덤벨,D,배경 복원,232,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),233,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),234,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),235,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,맨몸 운동,B,배경 복원,236,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),237,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),238,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,기구,B,교체(다른 그룹 배경),239,Full Fine-tuning,9,바벨/덤벨,10,False,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,바벨/덤벨,B,배경 복원,240,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),241,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),242,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),243,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,바벨/덤벨,B,배경 복원,244,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),245,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),246,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),247,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,맨몸 운동,E,배경 복원,248,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),249,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),250,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,기구,E,교체(다른 그룹 배경),251,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,바벨/덤벨,C,배경 복원,252,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),253,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),254,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),255,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,바벨/덤벨,B,배경 복원,256,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),257,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),258,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),259,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,기구,B,배경 복원,260,Full Fine-tuning,11,기구,11,True,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,맨몸 운동,B,교체(다른 그룹 배경),261,Full Fine-tuning,11,기구,11,True,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),262,Full Fine-tuning,11,기구,11,True,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,기구,B,대조(같은 그룹 배경),263,Full Fine-tuning,11,기구,11,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,맨몸 운동,D,배경 복원,264,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),265,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),266,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,기구,D,교체(다른 그룹 배경),267,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_96f8952755f0347c32b2592b,6,기구,기구,A,배경 복원,268,Full Fine-tuning,6,기구,6,True,False
+fitness_96f8952755f0347c32b2592b,6,기구,맨몸 운동,A,교체(다른 그룹 배경),269,Full Fine-tuning,6,기구,6,True,False
+fitness_96f8952755f0347c32b2592b,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),270,Full Fine-tuning,2,바벨/덤벨,6,False,True
+fitness_96f8952755f0347c32b2592b,6,기구,기구,A,대조(같은 그룹 배경),271,Full Fine-tuning,6,기구,6,True,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,바벨/덤벨,B,배경 복원,272,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),273,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),274,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),275,Full Fine-tuning,2,바벨/덤벨,8,False,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,맨몸 운동,A,배경 복원,276,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),277,Full Fine-tuning,1,맨몸 운동,4,False,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),278,Full Fine-tuning,7,바벨/덤벨,4,False,True
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,기구,A,교체(다른 그룹 배경),279,Full Fine-tuning,1,맨몸 운동,4,False,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,맨몸 운동,E,배경 복원,280,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),281,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),282,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,기구,E,교체(다른 그룹 배경),283,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,맨몸 운동,A,배경 복원,284,Full Fine-tuning,9,바벨/덤벨,4,False,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),285,Full Fine-tuning,1,맨몸 운동,4,False,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),286,Full Fine-tuning,11,기구,4,False,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,기구,A,교체(다른 그룹 배경),287,Full Fine-tuning,9,바벨/덤벨,4,False,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,맨몸 운동,A,배경 복원,288,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),289,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),290,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,기구,A,교체(다른 그룹 배경),291,Full Fine-tuning,1,맨몸 운동,0,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,바벨/덤벨,B,배경 복원,292,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),293,Full Fine-tuning,2,바벨/덤벨,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),294,Full Fine-tuning,2,바벨/덤벨,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),295,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,기구,A,배경 복원,296,Full Fine-tuning,11,기구,11,True,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,맨몸 운동,A,교체(다른 그룹 배경),297,Full Fine-tuning,11,기구,11,True,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),298,Full Fine-tuning,11,기구,11,True,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,기구,A,대조(같은 그룹 배경),299,Full Fine-tuning,11,기구,11,True,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,맨몸 운동,B,배경 복원,300,Full Fine-tuning,9,바벨/덤벨,4,False,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),301,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),302,Full Fine-tuning,0,맨몸 운동,4,False,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,기구,B,교체(다른 그룹 배경),303,Full Fine-tuning,9,바벨/덤벨,4,False,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,기구,B,배경 복원,304,Full Fine-tuning,11,기구,11,True,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,맨몸 운동,B,교체(다른 그룹 배경),305,Full Fine-tuning,7,바벨/덤벨,11,False,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),306,Full Fine-tuning,11,기구,11,True,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,기구,B,대조(같은 그룹 배경),307,Full Fine-tuning,11,기구,11,True,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,기구,D,배경 복원,308,Full Fine-tuning,11,기구,11,True,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,맨몸 운동,D,교체(다른 그룹 배경),309,Full Fine-tuning,7,바벨/덤벨,11,False,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,바벨/덤벨,D,교체(다른 그룹 배경),310,Full Fine-tuning,9,바벨/덤벨,11,False,True
+fitness_a8900a2e23446b82dc6f7f77,11,기구,기구,D,대조(같은 그룹 배경),311,Full Fine-tuning,9,바벨/덤벨,11,False,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,맨몸 운동,B,배경 복원,312,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),313,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),314,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,기구,B,교체(다른 그룹 배경),315,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,기구,D,배경 복원,316,Full Fine-tuning,5,기구,5,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,맨몸 운동,D,교체(다른 그룹 배경),317,Full Fine-tuning,5,기구,5,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),318,Full Fine-tuning,5,기구,5,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,기구,D,대조(같은 그룹 배경),319,Full Fine-tuning,2,바벨/덤벨,5,False,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,기구,D,배경 복원,320,Full Fine-tuning,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,맨몸 운동,D,교체(다른 그룹 배경),321,Full Fine-tuning,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),322,Full Fine-tuning,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,기구,D,대조(같은 그룹 배경),323,Full Fine-tuning,3,기구,3,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,바벨/덤벨,D,배경 복원,324,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),325,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),326,Full Fine-tuning,9,바벨/덤벨,7,False,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),327,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,맨몸 운동,B,배경 복원,328,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),329,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),330,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,기구,B,교체(다른 그룹 배경),331,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_bb28257853f7fd34a51738f4,3,기구,기구,A,배경 복원,332,Full Fine-tuning,3,기구,3,True,False
+fitness_bb28257853f7fd34a51738f4,3,기구,맨몸 운동,A,교체(다른 그룹 배경),333,Full Fine-tuning,3,기구,3,True,False
+fitness_bb28257853f7fd34a51738f4,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),334,Full Fine-tuning,3,기구,3,True,False
+fitness_bb28257853f7fd34a51738f4,3,기구,기구,A,대조(같은 그룹 배경),335,Full Fine-tuning,3,기구,3,True,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,맨몸 운동,C,배경 복원,336,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),337,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),338,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,기구,C,교체(다른 그룹 배경),339,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,바벨/덤벨,C,배경 복원,340,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),341,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),342,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),343,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,바벨/덤벨,E,배경 복원,344,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),345,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),346,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),347,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,바벨/덤벨,D,배경 복원,348,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),349,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),350,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,기구,D,교체(다른 그룹 배경),351,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,바벨/덤벨,A,배경 복원,352,Full Fine-tuning,7,바벨/덤벨,2,False,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),353,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),354,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,기구,A,교체(다른 그룹 배경),355,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,바벨/덤벨,D,배경 복원,356,Full Fine-tuning,11,기구,8,False,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),357,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),358,Full Fine-tuning,11,기구,8,False,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,기구,D,교체(다른 그룹 배경),359,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,바벨/덤벨,B,배경 복원,360,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),361,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),362,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),363,Full Fine-tuning,9,바벨/덤벨,9,True,False
+fitness_d1f10c49120010f0505e6161,5,기구,기구,B,배경 복원,364,Full Fine-tuning,11,기구,5,False,False
+fitness_d1f10c49120010f0505e6161,5,기구,맨몸 운동,B,교체(다른 그룹 배경),365,Full Fine-tuning,5,기구,5,True,False
+fitness_d1f10c49120010f0505e6161,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),366,Full Fine-tuning,7,바벨/덤벨,5,False,True
+fitness_d1f10c49120010f0505e6161,5,기구,기구,B,대조(같은 그룹 배경),367,Full Fine-tuning,5,기구,5,True,False
+fitness_d2fd29891bad82d4a483978a,3,기구,기구,E,배경 복원,368,Full Fine-tuning,3,기구,3,True,False
+fitness_d2fd29891bad82d4a483978a,3,기구,맨몸 운동,E,교체(다른 그룹 배경),369,Full Fine-tuning,3,기구,3,True,False
+fitness_d2fd29891bad82d4a483978a,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),370,Full Fine-tuning,3,기구,3,True,False
+fitness_d2fd29891bad82d4a483978a,3,기구,기구,E,대조(같은 그룹 배경),371,Full Fine-tuning,3,기구,3,True,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,바벨/덤벨,C,배경 복원,372,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),373,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),374,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),375,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,기구,B,배경 복원,376,Full Fine-tuning,6,기구,6,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,맨몸 운동,B,교체(다른 그룹 배경),377,Full Fine-tuning,6,기구,6,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),378,Full Fine-tuning,6,기구,6,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,기구,B,대조(같은 그룹 배경),379,Full Fine-tuning,6,기구,6,True,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,바벨/덤벨,E,배경 복원,380,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),381,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),382,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,기구,E,교체(다른 그룹 배경),383,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,맨몸 운동,A,배경 복원,384,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),385,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),386,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,기구,A,교체(다른 그룹 배경),387,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,기구,D,배경 복원,388,Full Fine-tuning,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,맨몸 운동,D,교체(다른 그룹 배경),389,Full Fine-tuning,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),390,Full Fine-tuning,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,기구,D,대조(같은 그룹 배경),391,Full Fine-tuning,3,기구,3,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,기구,A,배경 복원,392,Full Fine-tuning,6,기구,6,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,맨몸 운동,A,교체(다른 그룹 배경),393,Full Fine-tuning,6,기구,6,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),394,Full Fine-tuning,6,기구,6,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,기구,A,대조(같은 그룹 배경),395,Full Fine-tuning,6,기구,6,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,바벨/덤벨,C,배경 복원,396,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),397,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),398,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),399,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,맨몸 운동,C,배경 복원,400,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),401,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),402,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,기구,C,교체(다른 그룹 배경),403,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,기구,D,배경 복원,404,Full Fine-tuning,5,기구,5,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,맨몸 운동,D,교체(다른 그룹 배경),405,Full Fine-tuning,5,기구,5,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),406,Full Fine-tuning,5,기구,5,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,기구,D,대조(같은 그룹 배경),407,Full Fine-tuning,5,기구,5,True,False
+fitness_e165797e5e00ae8303fb763b,5,기구,기구,E,배경 복원,408,Full Fine-tuning,9,바벨/덤벨,5,False,False
+fitness_e165797e5e00ae8303fb763b,5,기구,맨몸 운동,E,교체(다른 그룹 배경),409,Full Fine-tuning,7,바벨/덤벨,5,False,False
+fitness_e165797e5e00ae8303fb763b,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),410,Full Fine-tuning,7,바벨/덤벨,5,False,True
+fitness_e165797e5e00ae8303fb763b,5,기구,기구,E,대조(같은 그룹 배경),411,Full Fine-tuning,7,바벨/덤벨,5,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,바벨/덤벨,B,배경 복원,412,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),413,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),414,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),415,Full Fine-tuning,9,바벨/덤벨,2,False,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,바벨/덤벨,B,배경 복원,416,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),417,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),418,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),419,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,기구,B,배경 복원,420,Full Fine-tuning,3,기구,3,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,맨몸 운동,B,교체(다른 그룹 배경),421,Full Fine-tuning,3,기구,3,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),422,Full Fine-tuning,3,기구,3,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,기구,B,대조(같은 그룹 배경),423,Full Fine-tuning,3,기구,3,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,기구,D,배경 복원,424,Full Fine-tuning,6,기구,6,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,맨몸 운동,D,교체(다른 그룹 배경),425,Full Fine-tuning,6,기구,6,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,바벨/덤벨,D,교체(다른 그룹 배경),426,Full Fine-tuning,6,기구,6,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,기구,D,대조(같은 그룹 배경),427,Full Fine-tuning,6,기구,6,True,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,기구,E,배경 복원,428,Full Fine-tuning,11,기구,11,True,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,맨몸 운동,E,교체(다른 그룹 배경),429,Full Fine-tuning,11,기구,11,True,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,바벨/덤벨,E,교체(다른 그룹 배경),430,Full Fine-tuning,9,바벨/덤벨,11,False,True
+fitness_ee7d88beecc444ad615e6e2d,11,기구,기구,E,대조(같은 그룹 배경),431,Full Fine-tuning,11,기구,11,True,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,맨몸 운동,E,배경 복원,432,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),433,Full Fine-tuning,4,맨몸 운동,4,True,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),434,Full Fine-tuning,9,바벨/덤벨,4,False,True
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,기구,E,교체(다른 그룹 배경),435,Full Fine-tuning,1,맨몸 운동,4,False,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,바벨/덤벨,B,배경 복원,436,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),437,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),438,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),439,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,맨몸 운동,E,배경 복원,440,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),441,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),442,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,기구,E,교체(다른 그룹 배경),443,Full Fine-tuning,10,맨몸 운동,10,True,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,맨몸 운동,C,배경 복원,444,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),445,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),446,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,기구,C,교체(다른 그룹 배경),447,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,바벨/덤벨,B,배경 복원,448,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),449,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),450,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),451,Full Fine-tuning,2,바벨/덤벨,2,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,기구,E,배경 복원,452,Full Fine-tuning,6,기구,6,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,맨몸 운동,E,교체(다른 그룹 배경),453,Full Fine-tuning,6,기구,6,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),454,Full Fine-tuning,10,맨몸 운동,6,False,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,기구,E,대조(같은 그룹 배경),455,Full Fine-tuning,6,기구,6,True,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,기구,A,배경 복원,456,Full Fine-tuning,6,기구,6,True,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,맨몸 운동,A,교체(다른 그룹 배경),457,Full Fine-tuning,6,기구,6,True,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),458,Full Fine-tuning,6,기구,6,True,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,기구,A,대조(같은 그룹 배경),459,Full Fine-tuning,6,기구,6,True,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,바벨/덤벨,C,배경 복원,460,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),461,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),462,Full Fine-tuning,9,바벨/덤벨,8,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),463,Full Fine-tuning,8,바벨/덤벨,8,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,맨몸 운동,C,배경 복원,464,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),465,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),466,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,기구,C,교체(다른 그룹 배경),467,Full Fine-tuning,1,맨몸 운동,1,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,바벨/덤벨,B,배경 복원,468,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),469,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),470,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),471,Full Fine-tuning,7,바벨/덤벨,7,True,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,기구,E,배경 복원,472,Full Fine-tuning,3,기구,3,True,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,맨몸 운동,E,교체(다른 그룹 배경),473,Full Fine-tuning,3,기구,3,True,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),474,Full Fine-tuning,3,기구,3,True,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,기구,E,대조(같은 그룹 배경),475,Full Fine-tuning,3,기구,3,True,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,맨몸 운동,C,배경 복원,476,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),477,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),478,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,기구,C,교체(다른 그룹 배경),479,Full Fine-tuning,0,맨몸 운동,0,True,False
+fitness_027c0eb568d57dd5d1743769,11,기구,기구,B,배경 복원,0,Scratch,11,기구,9,False,False
+fitness_027c0eb568d57dd5d1743769,11,기구,맨몸 운동,B,교체(다른 그룹 배경),1,Scratch,5,기구,9,False,False
+fitness_027c0eb568d57dd5d1743769,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),2,Scratch,7,바벨/덤벨,9,False,True
+fitness_027c0eb568d57dd5d1743769,11,기구,기구,B,대조(같은 그룹 배경),3,Scratch,11,기구,9,False,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,맨몸 운동,A,배경 복원,4,Scratch,4,맨몸 운동,4,True,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),5,Scratch,1,맨몸 운동,4,False,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),6,Scratch,9,바벨/덤벨,4,False,True
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,기구,A,교체(다른 그룹 배경),7,Scratch,1,맨몸 운동,4,False,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,기구,B,배경 복원,8,Scratch,11,기구,5,False,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,맨몸 운동,B,교체(다른 그룹 배경),9,Scratch,5,기구,5,True,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),10,Scratch,9,바벨/덤벨,5,False,True
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,기구,B,대조(같은 그룹 배경),11,Scratch,5,기구,5,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,기구,C,배경 복원,12,Scratch,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,맨몸 운동,C,교체(다른 그룹 배경),13,Scratch,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,바벨/덤벨,C,교체(다른 그룹 배경),14,Scratch,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,기구,C,대조(같은 그룹 배경),15,Scratch,3,기구,3,True,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,바벨/덤벨,E,배경 복원,16,Scratch,7,바벨/덤벨,2,False,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),17,Scratch,6,기구,2,False,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),18,Scratch,7,바벨/덤벨,2,False,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),19,Scratch,7,바벨/덤벨,2,False,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,맨몸 운동,B,배경 복원,20,Scratch,4,맨몸 운동,0,False,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),21,Scratch,4,맨몸 운동,0,False,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),22,Scratch,9,바벨/덤벨,0,False,True
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,기구,B,교체(다른 그룹 배경),23,Scratch,11,기구,0,False,True
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,맨몸 운동,B,배경 복원,24,Scratch,1,맨몸 운동,1,True,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),25,Scratch,7,바벨/덤벨,1,False,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),26,Scratch,9,바벨/덤벨,1,False,True
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,기구,B,교체(다른 그룹 배경),27,Scratch,7,바벨/덤벨,1,False,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,바벨/덤벨,E,배경 복원,28,Scratch,7,바벨/덤벨,7,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),29,Scratch,7,바벨/덤벨,7,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),30,Scratch,7,바벨/덤벨,7,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),31,Scratch,7,바벨/덤벨,7,True,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,맨몸 운동,E,배경 복원,32,Scratch,7,바벨/덤벨,10,False,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),33,Scratch,7,바벨/덤벨,10,False,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),34,Scratch,9,바벨/덤벨,10,False,True
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,기구,E,교체(다른 그룹 배경),35,Scratch,9,바벨/덤벨,10,False,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,맨몸 운동,A,배경 복원,36,Scratch,1,맨몸 운동,10,False,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),37,Scratch,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),38,Scratch,7,바벨/덤벨,10,False,True
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,기구,A,교체(다른 그룹 배경),39,Scratch,6,기구,10,False,True
+fitness_12bb659bcb2bb150846a107f,5,기구,기구,C,배경 복원,40,Scratch,9,바벨/덤벨,5,False,False
+fitness_12bb659bcb2bb150846a107f,5,기구,맨몸 운동,C,교체(다른 그룹 배경),41,Scratch,5,기구,5,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,바벨/덤벨,C,교체(다른 그룹 배경),42,Scratch,8,바벨/덤벨,5,False,True
+fitness_12bb659bcb2bb150846a107f,5,기구,기구,C,대조(같은 그룹 배경),43,Scratch,3,기구,5,False,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,맨몸 운동,D,배경 복원,44,Scratch,10,맨몸 운동,10,True,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),45,Scratch,10,맨몸 운동,10,True,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),46,Scratch,9,바벨/덤벨,10,False,True
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,기구,D,교체(다른 그룹 배경),47,Scratch,9,바벨/덤벨,10,False,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,바벨/덤벨,B,배경 복원,48,Scratch,9,바벨/덤벨,9,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),49,Scratch,9,바벨/덤벨,9,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),50,Scratch,9,바벨/덤벨,9,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),51,Scratch,2,바벨/덤벨,9,False,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,맨몸 운동,C,배경 복원,52,Scratch,4,맨몸 운동,0,False,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),53,Scratch,4,맨몸 운동,0,False,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),54,Scratch,11,기구,0,False,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,기구,C,교체(다른 그룹 배경),55,Scratch,6,기구,0,False,True
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,맨몸 운동,D,배경 복원,56,Scratch,4,맨몸 운동,1,False,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),57,Scratch,4,맨몸 운동,1,False,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),58,Scratch,8,바벨/덤벨,1,False,True
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,기구,D,교체(다른 그룹 배경),59,Scratch,7,바벨/덤벨,1,False,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,맨몸 운동,D,배경 복원,60,Scratch,10,맨몸 운동,10,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),61,Scratch,10,맨몸 운동,10,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),62,Scratch,9,바벨/덤벨,10,False,True
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,기구,D,교체(다른 그룹 배경),63,Scratch,9,바벨/덤벨,10,False,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,맨몸 운동,A,배경 복원,64,Scratch,1,맨몸 운동,4,False,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),65,Scratch,1,맨몸 운동,4,False,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),66,Scratch,9,바벨/덤벨,4,False,True
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,기구,A,교체(다른 그룹 배경),67,Scratch,1,맨몸 운동,4,False,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,바벨/덤벨,B,배경 복원,68,Scratch,9,바벨/덤벨,8,False,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),69,Scratch,8,바벨/덤벨,8,True,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),70,Scratch,9,바벨/덤벨,8,False,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),71,Scratch,7,바벨/덤벨,8,False,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,맨몸 운동,B,배경 복원,72,Scratch,4,맨몸 운동,4,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),73,Scratch,4,맨몸 운동,4,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),74,Scratch,9,바벨/덤벨,4,False,True
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,기구,B,교체(다른 그룹 배경),75,Scratch,11,기구,4,False,True
+fitness_29b7334f6a238e6be71a33f6,11,기구,기구,C,배경 복원,76,Scratch,11,기구,5,False,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,맨몸 운동,C,교체(다른 그룹 배경),77,Scratch,5,기구,5,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,바벨/덤벨,C,교체(다른 그룹 배경),78,Scratch,9,바벨/덤벨,5,False,True
+fitness_29b7334f6a238e6be71a33f6,11,기구,기구,C,대조(같은 그룹 배경),79,Scratch,11,기구,5,False,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,맨몸 운동,D,배경 복원,80,Scratch,4,맨몸 운동,1,False,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),81,Scratch,4,맨몸 운동,1,False,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),82,Scratch,9,바벨/덤벨,1,False,True
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,기구,D,교체(다른 그룹 배경),83,Scratch,9,바벨/덤벨,1,False,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,맨몸 운동,D,배경 복원,84,Scratch,4,맨몸 운동,0,False,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),85,Scratch,4,맨몸 운동,0,False,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),86,Scratch,9,바벨/덤벨,0,False,True
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,기구,D,교체(다른 그룹 배경),87,Scratch,7,바벨/덤벨,0,False,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,바벨/덤벨,D,배경 복원,88,Scratch,9,바벨/덤벨,7,False,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),89,Scratch,7,바벨/덤벨,7,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),90,Scratch,9,바벨/덤벨,7,False,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),91,Scratch,7,바벨/덤벨,7,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,맨몸 운동,E,배경 복원,92,Scratch,7,바벨/덤벨,0,False,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),93,Scratch,7,바벨/덤벨,0,False,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),94,Scratch,9,바벨/덤벨,0,False,True
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,기구,E,교체(다른 그룹 배경),95,Scratch,9,바벨/덤벨,0,False,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,기구,B,배경 복원,96,Scratch,11,기구,7,False,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,맨몸 운동,B,교체(다른 그룹 배경),97,Scratch,5,기구,7,False,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),98,Scratch,7,바벨/덤벨,7,True,True
+fitness_2d67392fc8410fc4204fdc1d,11,기구,기구,B,대조(같은 그룹 배경),99,Scratch,11,기구,7,False,False
+fitness_2d9740c93d474db0aede05c0,6,기구,기구,B,배경 복원,100,Scratch,7,바벨/덤벨,6,False,False
+fitness_2d9740c93d474db0aede05c0,6,기구,맨몸 운동,B,교체(다른 그룹 배경),101,Scratch,6,기구,6,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),102,Scratch,9,바벨/덤벨,6,False,True
+fitness_2d9740c93d474db0aede05c0,6,기구,기구,B,대조(같은 그룹 배경),103,Scratch,7,바벨/덤벨,6,False,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,기구,B,배경 복원,104,Scratch,7,바벨/덤벨,6,False,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,맨몸 운동,B,교체(다른 그룹 배경),105,Scratch,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),106,Scratch,9,바벨/덤벨,6,False,True
+fitness_2f66fdd26528c004bce3a32a,6,기구,기구,B,대조(같은 그룹 배경),107,Scratch,7,바벨/덤벨,6,False,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,맨몸 운동,A,배경 복원,108,Scratch,1,맨몸 운동,1,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),109,Scratch,4,맨몸 운동,1,False,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),110,Scratch,9,바벨/덤벨,1,False,True
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,기구,A,교체(다른 그룹 배경),111,Scratch,11,기구,1,False,True
+fitness_34fed8d8d44086fe028854cc,5,기구,기구,E,배경 복원,112,Scratch,5,기구,5,True,False
+fitness_34fed8d8d44086fe028854cc,5,기구,맨몸 운동,E,교체(다른 그룹 배경),113,Scratch,6,기구,5,False,False
+fitness_34fed8d8d44086fe028854cc,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),114,Scratch,7,바벨/덤벨,5,False,True
+fitness_34fed8d8d44086fe028854cc,5,기구,기구,E,대조(같은 그룹 배경),115,Scratch,7,바벨/덤벨,5,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,바벨/덤벨,A,배경 복원,116,Scratch,2,바벨/덤벨,2,True,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),117,Scratch,6,기구,2,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),118,Scratch,2,바벨/덤벨,2,True,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,기구,A,교체(다른 그룹 배경),119,Scratch,11,기구,2,False,True
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,바벨/덤벨,E,배경 복원,120,Scratch,7,바벨/덤벨,7,True,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),121,Scratch,2,바벨/덤벨,7,False,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),122,Scratch,7,바벨/덤벨,7,True,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),123,Scratch,2,바벨/덤벨,7,False,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,바벨/덤벨,B,배경 복원,124,Scratch,9,바벨/덤벨,2,False,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),125,Scratch,0,맨몸 운동,2,False,True
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),126,Scratch,9,바벨/덤벨,2,False,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),127,Scratch,7,바벨/덤벨,2,False,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,맨몸 운동,C,배경 복원,128,Scratch,4,맨몸 운동,4,True,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),129,Scratch,4,맨몸 운동,4,True,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),130,Scratch,7,바벨/덤벨,4,False,True
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,기구,C,교체(다른 그룹 배경),131,Scratch,3,기구,4,False,True
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,바벨/덤벨,E,배경 복원,132,Scratch,9,바벨/덤벨,2,False,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),133,Scratch,2,바벨/덤벨,2,True,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),134,Scratch,9,바벨/덤벨,2,False,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,기구,E,교체(다른 그룹 배경),135,Scratch,2,바벨/덤벨,2,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,바벨/덤벨,D,배경 복원,136,Scratch,9,바벨/덤벨,7,False,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),137,Scratch,7,바벨/덤벨,7,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),138,Scratch,9,바벨/덤벨,7,False,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),139,Scratch,7,바벨/덤벨,7,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,맨몸 운동,E,배경 복원,140,Scratch,4,맨몸 운동,4,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),141,Scratch,4,맨몸 운동,4,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),142,Scratch,9,바벨/덤벨,4,False,True
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,기구,E,교체(다른 그룹 배경),143,Scratch,9,바벨/덤벨,4,False,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,기구,A,배경 복원,144,Scratch,11,기구,11,True,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,맨몸 운동,A,교체(다른 그룹 배경),145,Scratch,6,기구,11,False,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),146,Scratch,7,바벨/덤벨,11,False,True
+fitness_4517cd6f9e2710e70abc53c9,11,기구,기구,A,대조(같은 그룹 배경),147,Scratch,11,기구,11,True,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,바벨/덤벨,E,배경 복원,148,Scratch,9,바벨/덤벨,7,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),149,Scratch,2,바벨/덤벨,7,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),150,Scratch,9,바벨/덤벨,7,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),151,Scratch,7,바벨/덤벨,7,True,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,맨몸 운동,D,배경 복원,152,Scratch,10,맨몸 운동,10,True,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),153,Scratch,10,맨몸 운동,10,True,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),154,Scratch,9,바벨/덤벨,10,False,True
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,기구,D,교체(다른 그룹 배경),155,Scratch,8,바벨/덤벨,10,False,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,기구,A,배경 복원,156,Scratch,6,기구,6,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,맨몸 운동,A,교체(다른 그룹 배경),157,Scratch,1,맨몸 운동,6,False,True
+fitness_4f011dbe41ac3c4630b760ff,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),158,Scratch,7,바벨/덤벨,6,False,True
+fitness_4f011dbe41ac3c4630b760ff,6,기구,기구,A,대조(같은 그룹 배경),159,Scratch,6,기구,6,True,False
+fitness_50b3142797008179a6d4974a,3,기구,기구,A,배경 복원,160,Scratch,5,기구,5,True,False
+fitness_50b3142797008179a6d4974a,3,기구,맨몸 운동,A,교체(다른 그룹 배경),161,Scratch,1,맨몸 운동,5,False,True
+fitness_50b3142797008179a6d4974a,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),162,Scratch,2,바벨/덤벨,5,False,True
+fitness_50b3142797008179a6d4974a,3,기구,기구,A,대조(같은 그룹 배경),163,Scratch,5,기구,5,True,False
+fitness_5281a6668733b93553f4bbff,5,기구,기구,B,배경 복원,164,Scratch,11,기구,5,False,False
+fitness_5281a6668733b93553f4bbff,5,기구,맨몸 운동,B,교체(다른 그룹 배경),165,Scratch,5,기구,5,True,False
+fitness_5281a6668733b93553f4bbff,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),166,Scratch,9,바벨/덤벨,5,False,True
+fitness_5281a6668733b93553f4bbff,5,기구,기구,B,대조(같은 그룹 배경),167,Scratch,5,기구,5,True,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,바벨/덤벨,A,배경 복원,168,Scratch,9,바벨/덤벨,8,False,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),169,Scratch,4,맨몸 운동,8,False,True
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),170,Scratch,9,바벨/덤벨,8,False,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),171,Scratch,5,기구,8,False,True
+fitness_5a67a1eabbb48370e1396a73,5,기구,기구,A,배경 복원,172,Scratch,11,기구,5,False,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,맨몸 운동,A,교체(다른 그룹 배경),173,Scratch,6,기구,5,False,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,바벨/덤벨,A,교체(다른 그룹 배경),174,Scratch,7,바벨/덤벨,5,False,True
+fitness_5a67a1eabbb48370e1396a73,5,기구,기구,A,대조(같은 그룹 배경),175,Scratch,11,기구,5,False,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,기구,B,배경 복원,176,Scratch,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,맨몸 운동,B,교체(다른 그룹 배경),177,Scratch,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),178,Scratch,9,바벨/덤벨,3,False,True
+fitness_5a6c5774a7292c161a2259a1,3,기구,기구,B,대조(같은 그룹 배경),179,Scratch,3,기구,3,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,기구,E,배경 복원,180,Scratch,5,기구,5,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,맨몸 운동,E,교체(다른 그룹 배경),181,Scratch,5,기구,5,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),182,Scratch,7,바벨/덤벨,5,False,True
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,기구,E,대조(같은 그룹 배경),183,Scratch,5,기구,5,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,맨몸 운동,B,배경 복원,184,Scratch,1,맨몸 운동,1,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),185,Scratch,4,맨몸 운동,1,False,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),186,Scratch,9,바벨/덤벨,1,False,True
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,기구,B,교체(다른 그룹 배경),187,Scratch,7,바벨/덤벨,1,False,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,맨몸 운동,C,배경 복원,188,Scratch,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),189,Scratch,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),190,Scratch,9,바벨/덤벨,1,False,True
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,기구,C,교체(다른 그룹 배경),191,Scratch,8,바벨/덤벨,1,False,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,맨몸 운동,E,배경 복원,192,Scratch,7,바벨/덤벨,10,False,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),193,Scratch,7,바벨/덤벨,10,False,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),194,Scratch,9,바벨/덤벨,10,False,True
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,기구,E,교체(다른 그룹 배경),195,Scratch,9,바벨/덤벨,10,False,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,기구,E,배경 복원,196,Scratch,7,바벨/덤벨,6,False,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,맨몸 운동,E,교체(다른 그룹 배경),197,Scratch,7,바벨/덤벨,6,False,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),198,Scratch,9,바벨/덤벨,6,False,True
+fitness_5f38fccb86c03c6513bea21b,6,기구,기구,E,대조(같은 그룹 배경),199,Scratch,7,바벨/덤벨,6,False,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,바벨/덤벨,E,배경 복원,200,Scratch,7,바벨/덤벨,7,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),201,Scratch,2,바벨/덤벨,7,False,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),202,Scratch,9,바벨/덤벨,7,False,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),203,Scratch,9,바벨/덤벨,7,False,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,맨몸 운동,A,배경 복원,204,Scratch,4,맨몸 운동,4,True,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),205,Scratch,1,맨몸 운동,4,False,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),206,Scratch,9,바벨/덤벨,4,False,True
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,기구,A,교체(다른 그룹 배경),207,Scratch,1,맨몸 운동,4,False,False
+fitness_6a10503133934e5d5db7f390,3,기구,기구,D,배경 복원,208,Scratch,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,맨몸 운동,D,교체(다른 그룹 배경),209,Scratch,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),210,Scratch,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,기구,D,대조(같은 그룹 배경),211,Scratch,3,기구,3,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,기구,A,배경 복원,212,Scratch,11,기구,11,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,맨몸 운동,A,교체(다른 그룹 배경),213,Scratch,6,기구,11,False,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),214,Scratch,7,바벨/덤벨,11,False,True
+fitness_6c58176f06b2de6f63e49f82,11,기구,기구,A,대조(같은 그룹 배경),215,Scratch,11,기구,11,True,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,바벨/덤벨,B,배경 복원,216,Scratch,9,바벨/덤벨,8,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),217,Scratch,0,맨몸 운동,8,False,True
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),218,Scratch,9,바벨/덤벨,8,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),219,Scratch,11,기구,8,False,True
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,바벨/덤벨,B,배경 복원,220,Scratch,9,바벨/덤벨,2,False,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),221,Scratch,2,바벨/덤벨,2,True,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),222,Scratch,9,바벨/덤벨,2,False,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),223,Scratch,2,바벨/덤벨,2,True,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,바벨/덤벨,C,배경 복원,224,Scratch,7,바벨/덤벨,9,False,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),225,Scratch,4,맨몸 운동,9,False,True
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),226,Scratch,7,바벨/덤벨,9,False,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,기구,C,교체(다른 그룹 배경),227,Scratch,3,기구,9,False,True
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,바벨/덤벨,A,배경 복원,228,Scratch,9,바벨/덤벨,8,False,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),229,Scratch,8,바벨/덤벨,8,True,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),230,Scratch,9,바벨/덤벨,8,False,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),231,Scratch,11,기구,8,False,True
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,바벨/덤벨,D,배경 복원,232,Scratch,7,바벨/덤벨,7,True,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),233,Scratch,7,바벨/덤벨,7,True,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),234,Scratch,7,바벨/덤벨,7,True,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),235,Scratch,7,바벨/덤벨,7,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,맨몸 운동,B,배경 복원,236,Scratch,10,맨몸 운동,10,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),237,Scratch,10,맨몸 운동,10,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),238,Scratch,9,바벨/덤벨,10,False,True
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,기구,B,교체(다른 그룹 배경),239,Scratch,7,바벨/덤벨,10,False,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,바벨/덤벨,B,배경 복원,240,Scratch,9,바벨/덤벨,7,False,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),241,Scratch,7,바벨/덤벨,7,True,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),242,Scratch,9,바벨/덤벨,7,False,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),243,Scratch,7,바벨/덤벨,7,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,바벨/덤벨,B,배경 복원,244,Scratch,9,바벨/덤벨,9,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),245,Scratch,7,바벨/덤벨,9,False,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),246,Scratch,9,바벨/덤벨,9,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),247,Scratch,7,바벨/덤벨,9,False,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,맨몸 운동,E,배경 복원,248,Scratch,7,바벨/덤벨,0,False,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),249,Scratch,7,바벨/덤벨,0,False,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),250,Scratch,9,바벨/덤벨,0,False,True
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,기구,E,교체(다른 그룹 배경),251,Scratch,9,바벨/덤벨,0,False,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,바벨/덤벨,C,배경 복원,252,Scratch,9,바벨/덤벨,2,False,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),253,Scratch,0,맨몸 운동,2,False,True
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),254,Scratch,9,바벨/덤벨,2,False,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),255,Scratch,3,기구,2,False,True
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,바벨/덤벨,B,배경 복원,256,Scratch,9,바벨/덤벨,8,False,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),257,Scratch,8,바벨/덤벨,8,True,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),258,Scratch,9,바벨/덤벨,8,False,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),259,Scratch,7,바벨/덤벨,8,False,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,기구,B,배경 복원,260,Scratch,11,기구,11,True,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,맨몸 운동,B,교체(다른 그룹 배경),261,Scratch,5,기구,11,False,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),262,Scratch,7,바벨/덤벨,11,False,True
+fitness_8d5dcb056f4e748b8db86a39,11,기구,기구,B,대조(같은 그룹 배경),263,Scratch,11,기구,11,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,맨몸 운동,D,배경 복원,264,Scratch,4,맨몸 운동,1,False,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),265,Scratch,4,맨몸 운동,1,False,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),266,Scratch,9,바벨/덤벨,1,False,True
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,기구,D,교체(다른 그룹 배경),267,Scratch,7,바벨/덤벨,1,False,False
+fitness_96f8952755f0347c32b2592b,6,기구,기구,A,배경 복원,268,Scratch,7,바벨/덤벨,6,False,False
+fitness_96f8952755f0347c32b2592b,6,기구,맨몸 운동,A,교체(다른 그룹 배경),269,Scratch,6,기구,6,True,False
+fitness_96f8952755f0347c32b2592b,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),270,Scratch,4,맨몸 운동,6,False,False
+fitness_96f8952755f0347c32b2592b,6,기구,기구,A,대조(같은 그룹 배경),271,Scratch,7,바벨/덤벨,6,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,바벨/덤벨,B,배경 복원,272,Scratch,9,바벨/덤벨,8,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),273,Scratch,5,기구,8,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),274,Scratch,9,바벨/덤벨,8,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),275,Scratch,9,바벨/덤벨,8,False,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,맨몸 운동,A,배경 복원,276,Scratch,4,맨몸 운동,4,True,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),277,Scratch,1,맨몸 운동,4,False,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),278,Scratch,9,바벨/덤벨,4,False,True
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,기구,A,교체(다른 그룹 배경),279,Scratch,1,맨몸 운동,4,False,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,맨몸 운동,E,배경 복원,280,Scratch,7,바벨/덤벨,1,False,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),281,Scratch,7,바벨/덤벨,1,False,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),282,Scratch,9,바벨/덤벨,1,False,True
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,기구,E,교체(다른 그룹 배경),283,Scratch,9,바벨/덤벨,1,False,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,맨몸 운동,A,배경 복원,284,Scratch,1,맨몸 운동,4,False,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),285,Scratch,1,맨몸 운동,4,False,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),286,Scratch,9,바벨/덤벨,4,False,True
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,기구,A,교체(다른 그룹 배경),287,Scratch,1,맨몸 운동,4,False,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,맨몸 운동,A,배경 복원,288,Scratch,4,맨몸 운동,0,False,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),289,Scratch,7,바벨/덤벨,0,False,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),290,Scratch,6,기구,0,False,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,기구,A,교체(다른 그룹 배경),291,Scratch,0,맨몸 운동,0,True,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,바벨/덤벨,B,배경 복원,292,Scratch,9,바벨/덤벨,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),293,Scratch,2,바벨/덤벨,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),294,Scratch,9,바벨/덤벨,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),295,Scratch,2,바벨/덤벨,8,False,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,기구,A,배경 복원,296,Scratch,6,기구,11,False,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,맨몸 운동,A,교체(다른 그룹 배경),297,Scratch,6,기구,11,False,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),298,Scratch,7,바벨/덤벨,11,False,True
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,기구,A,대조(같은 그룹 배경),299,Scratch,11,기구,11,True,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,맨몸 운동,B,배경 복원,300,Scratch,4,맨몸 운동,4,True,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),301,Scratch,4,맨몸 운동,4,True,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),302,Scratch,9,바벨/덤벨,4,False,True
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,기구,B,교체(다른 그룹 배경),303,Scratch,11,기구,4,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,기구,B,배경 복원,304,Scratch,11,기구,5,False,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,맨몸 운동,B,교체(다른 그룹 배경),305,Scratch,4,맨몸 운동,5,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),306,Scratch,7,바벨/덤벨,5,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,기구,B,대조(같은 그룹 배경),307,Scratch,11,기구,5,False,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,기구,D,배경 복원,308,Scratch,9,바벨/덤벨,5,False,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,맨몸 운동,D,교체(다른 그룹 배경),309,Scratch,5,기구,5,True,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,바벨/덤벨,D,교체(다른 그룹 배경),310,Scratch,2,바벨/덤벨,5,False,True
+fitness_a8900a2e23446b82dc6f7f77,11,기구,기구,D,대조(같은 그룹 배경),311,Scratch,5,기구,5,True,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,맨몸 운동,B,배경 복원,312,Scratch,4,맨몸 운동,1,False,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),313,Scratch,4,맨몸 운동,1,False,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),314,Scratch,9,바벨/덤벨,1,False,True
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,기구,B,교체(다른 그룹 배경),315,Scratch,6,기구,1,False,True
+fitness_a8e20c22ab8fea6354f187d0,5,기구,기구,D,배경 복원,316,Scratch,5,기구,5,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,맨몸 운동,D,교체(다른 그룹 배경),317,Scratch,5,기구,5,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),318,Scratch,9,바벨/덤벨,5,False,True
+fitness_a8e20c22ab8fea6354f187d0,5,기구,기구,D,대조(같은 그룹 배경),319,Scratch,5,기구,5,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,기구,D,배경 복원,320,Scratch,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,맨몸 운동,D,교체(다른 그룹 배경),321,Scratch,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),322,Scratch,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,기구,D,대조(같은 그룹 배경),323,Scratch,3,기구,3,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,바벨/덤벨,D,배경 복원,324,Scratch,9,바벨/덤벨,7,False,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),325,Scratch,7,바벨/덤벨,7,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),326,Scratch,9,바벨/덤벨,7,False,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),327,Scratch,7,바벨/덤벨,7,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,맨몸 운동,B,배경 복원,328,Scratch,10,맨몸 운동,10,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),329,Scratch,10,맨몸 운동,10,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),330,Scratch,9,바벨/덤벨,10,False,True
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,기구,B,교체(다른 그룹 배경),331,Scratch,7,바벨/덤벨,10,False,False
+fitness_bb28257853f7fd34a51738f4,3,기구,기구,A,배경 복원,332,Scratch,3,기구,3,True,False
+fitness_bb28257853f7fd34a51738f4,3,기구,맨몸 운동,A,교체(다른 그룹 배경),333,Scratch,6,기구,3,False,False
+fitness_bb28257853f7fd34a51738f4,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),334,Scratch,9,바벨/덤벨,3,False,True
+fitness_bb28257853f7fd34a51738f4,3,기구,기구,A,대조(같은 그룹 배경),335,Scratch,7,바벨/덤벨,3,False,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,맨몸 운동,C,배경 복원,336,Scratch,4,맨몸 운동,0,False,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),337,Scratch,4,맨몸 운동,0,False,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),338,Scratch,11,기구,0,False,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,기구,C,교체(다른 그룹 배경),339,Scratch,6,기구,0,False,True
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,바벨/덤벨,C,배경 복원,340,Scratch,9,바벨/덤벨,8,False,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),341,Scratch,0,맨몸 운동,8,False,True
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),342,Scratch,9,바벨/덤벨,8,False,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),343,Scratch,3,기구,8,False,True
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,바벨/덤벨,E,배경 복원,344,Scratch,7,바벨/덤벨,7,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),345,Scratch,7,바벨/덤벨,7,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),346,Scratch,7,바벨/덤벨,7,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),347,Scratch,7,바벨/덤벨,7,True,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,바벨/덤벨,D,배경 복원,348,Scratch,9,바벨/덤벨,2,False,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),349,Scratch,0,맨몸 운동,2,False,True
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),350,Scratch,9,바벨/덤벨,2,False,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,기구,D,교체(다른 그룹 배경),351,Scratch,2,바벨/덤벨,2,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,바벨/덤벨,A,배경 복원,352,Scratch,7,바벨/덤벨,7,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),353,Scratch,0,맨몸 운동,7,False,True
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),354,Scratch,7,바벨/덤벨,7,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,기구,A,교체(다른 그룹 배경),355,Scratch,7,바벨/덤벨,7,True,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,바벨/덤벨,D,배경 복원,356,Scratch,9,바벨/덤벨,8,False,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),357,Scratch,8,바벨/덤벨,8,True,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),358,Scratch,9,바벨/덤벨,8,False,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,기구,D,교체(다른 그룹 배경),359,Scratch,9,바벨/덤벨,8,False,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,바벨/덤벨,B,배경 복원,360,Scratch,9,바벨/덤벨,7,False,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),361,Scratch,7,바벨/덤벨,7,True,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),362,Scratch,9,바벨/덤벨,7,False,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),363,Scratch,7,바벨/덤벨,7,True,False
+fitness_d1f10c49120010f0505e6161,5,기구,기구,B,배경 복원,364,Scratch,11,기구,5,False,False
+fitness_d1f10c49120010f0505e6161,5,기구,맨몸 운동,B,교체(다른 그룹 배경),365,Scratch,5,기구,5,True,False
+fitness_d1f10c49120010f0505e6161,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),366,Scratch,9,바벨/덤벨,5,False,True
+fitness_d1f10c49120010f0505e6161,5,기구,기구,B,대조(같은 그룹 배경),367,Scratch,5,기구,5,True,False
+fitness_d2fd29891bad82d4a483978a,3,기구,기구,E,배경 복원,368,Scratch,3,기구,3,True,False
+fitness_d2fd29891bad82d4a483978a,3,기구,맨몸 운동,E,교체(다른 그룹 배경),369,Scratch,5,기구,3,False,False
+fitness_d2fd29891bad82d4a483978a,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),370,Scratch,7,바벨/덤벨,3,False,True
+fitness_d2fd29891bad82d4a483978a,3,기구,기구,E,대조(같은 그룹 배경),371,Scratch,5,기구,3,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,바벨/덤벨,C,배경 복원,372,Scratch,9,바벨/덤벨,8,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),373,Scratch,6,기구,8,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),374,Scratch,9,바벨/덤벨,8,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),375,Scratch,9,바벨/덤벨,8,False,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,기구,B,배경 복원,376,Scratch,7,바벨/덤벨,6,False,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,맨몸 운동,B,교체(다른 그룹 배경),377,Scratch,6,기구,6,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),378,Scratch,9,바벨/덤벨,6,False,True
+fitness_d44d7a61f47e014a80fe88e1,6,기구,기구,B,대조(같은 그룹 배경),379,Scratch,7,바벨/덤벨,6,False,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,바벨/덤벨,E,배경 복원,380,Scratch,9,바벨/덤벨,8,False,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),381,Scratch,8,바벨/덤벨,8,True,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),382,Scratch,9,바벨/덤벨,8,False,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,기구,E,교체(다른 그룹 배경),383,Scratch,8,바벨/덤벨,8,True,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,맨몸 운동,A,배경 복원,384,Scratch,4,맨몸 운동,1,False,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),385,Scratch,4,맨몸 운동,1,False,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),386,Scratch,9,바벨/덤벨,1,False,True
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,기구,A,교체(다른 그룹 배경),387,Scratch,11,기구,1,False,True
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,기구,D,배경 복원,388,Scratch,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,맨몸 운동,D,교체(다른 그룹 배경),389,Scratch,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),390,Scratch,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,기구,D,대조(같은 그룹 배경),391,Scratch,3,기구,3,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,기구,A,배경 복원,392,Scratch,7,바벨/덤벨,6,False,False
+fitness_db19a3d0d0107930b16837c4,6,기구,맨몸 운동,A,교체(다른 그룹 배경),393,Scratch,6,기구,6,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),394,Scratch,2,바벨/덤벨,6,False,True
+fitness_db19a3d0d0107930b16837c4,6,기구,기구,A,대조(같은 그룹 배경),395,Scratch,7,바벨/덤벨,6,False,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,바벨/덤벨,C,배경 복원,396,Scratch,2,바벨/덤벨,2,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),397,Scratch,2,바벨/덤벨,2,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),398,Scratch,2,바벨/덤벨,2,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),399,Scratch,3,기구,2,False,True
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,맨몸 운동,C,배경 복원,400,Scratch,10,맨몸 운동,10,True,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),401,Scratch,10,맨몸 운동,10,True,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),402,Scratch,10,맨몸 운동,10,True,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,기구,C,교체(다른 그룹 배경),403,Scratch,11,기구,10,False,True
+fitness_e0abfa42936356f194ac7cf7,5,기구,기구,D,배경 복원,404,Scratch,5,기구,5,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,맨몸 운동,D,교체(다른 그룹 배경),405,Scratch,5,기구,5,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),406,Scratch,9,바벨/덤벨,5,False,True
+fitness_e0abfa42936356f194ac7cf7,5,기구,기구,D,대조(같은 그룹 배경),407,Scratch,5,기구,5,True,False
+fitness_e165797e5e00ae8303fb763b,5,기구,기구,E,배경 복원,408,Scratch,5,기구,5,True,False
+fitness_e165797e5e00ae8303fb763b,5,기구,맨몸 운동,E,교체(다른 그룹 배경),409,Scratch,6,기구,5,False,False
+fitness_e165797e5e00ae8303fb763b,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),410,Scratch,7,바벨/덤벨,5,False,True
+fitness_e165797e5e00ae8303fb763b,5,기구,기구,E,대조(같은 그룹 배경),411,Scratch,7,바벨/덤벨,5,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,바벨/덤벨,B,배경 복원,412,Scratch,9,바벨/덤벨,2,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),413,Scratch,6,기구,2,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),414,Scratch,2,바벨/덤벨,2,True,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),415,Scratch,7,바벨/덤벨,2,False,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,바벨/덤벨,B,배경 복원,416,Scratch,2,바벨/덤벨,2,True,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),417,Scratch,0,맨몸 운동,2,False,True
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),418,Scratch,2,바벨/덤벨,2,True,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),419,Scratch,0,맨몸 운동,2,False,False
+fitness_e96d1929fc059f0d852790a2,3,기구,기구,B,배경 복원,420,Scratch,3,기구,3,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,맨몸 운동,B,교체(다른 그룹 배경),421,Scratch,3,기구,3,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),422,Scratch,3,기구,3,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,기구,B,대조(같은 그룹 배경),423,Scratch,3,기구,3,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,기구,D,배경 복원,424,Scratch,9,바벨/덤벨,6,False,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,맨몸 운동,D,교체(다른 그룹 배경),425,Scratch,1,맨몸 운동,6,False,True
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,바벨/덤벨,D,교체(다른 그룹 배경),426,Scratch,9,바벨/덤벨,6,False,True
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,기구,D,대조(같은 그룹 배경),427,Scratch,9,바벨/덤벨,6,False,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,기구,E,배경 복원,428,Scratch,7,바벨/덤벨,5,False,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,맨몸 운동,E,교체(다른 그룹 배경),429,Scratch,5,기구,5,True,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,바벨/덤벨,E,교체(다른 그룹 배경),430,Scratch,2,바벨/덤벨,5,False,True
+fitness_ee7d88beecc444ad615e6e2d,11,기구,기구,E,대조(같은 그룹 배경),431,Scratch,11,기구,5,False,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,맨몸 운동,E,배경 복원,432,Scratch,4,맨몸 운동,4,True,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),433,Scratch,4,맨몸 운동,4,True,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),434,Scratch,9,바벨/덤벨,4,False,True
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,기구,E,교체(다른 그룹 배경),435,Scratch,9,바벨/덤벨,4,False,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,바벨/덤벨,B,배경 복원,436,Scratch,9,바벨/덤벨,9,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),437,Scratch,9,바벨/덤벨,9,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),438,Scratch,9,바벨/덤벨,9,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),439,Scratch,7,바벨/덤벨,9,False,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,맨몸 운동,E,배경 복원,440,Scratch,10,맨몸 운동,4,False,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),441,Scratch,10,맨몸 운동,4,False,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),442,Scratch,9,바벨/덤벨,4,False,True
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,기구,E,교체(다른 그룹 배경),443,Scratch,9,바벨/덤벨,4,False,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,맨몸 운동,C,배경 복원,444,Scratch,4,맨몸 운동,0,False,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),445,Scratch,4,맨몸 운동,0,False,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),446,Scratch,0,맨몸 운동,0,True,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,기구,C,교체(다른 그룹 배경),447,Scratch,6,기구,0,False,True
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,바벨/덤벨,B,배경 복원,448,Scratch,2,바벨/덤벨,2,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),449,Scratch,2,바벨/덤벨,2,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),450,Scratch,2,바벨/덤벨,2,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),451,Scratch,5,기구,2,False,True
+fitness_fa5053ddca5d610cbbef17fc,6,기구,기구,E,배경 복원,452,Scratch,6,기구,6,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,맨몸 운동,E,교체(다른 그룹 배경),453,Scratch,1,맨몸 운동,6,False,True
+fitness_fa5053ddca5d610cbbef17fc,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),454,Scratch,9,바벨/덤벨,6,False,True
+fitness_fa5053ddca5d610cbbef17fc,6,기구,기구,E,대조(같은 그룹 배경),455,Scratch,7,바벨/덤벨,6,False,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,기구,A,배경 복원,456,Scratch,7,바벨/덤벨,6,False,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,맨몸 운동,A,교체(다른 그룹 배경),457,Scratch,4,맨몸 운동,6,False,True
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),458,Scratch,2,바벨/덤벨,6,False,True
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,기구,A,대조(같은 그룹 배경),459,Scratch,7,바벨/덤벨,6,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,바벨/덤벨,C,배경 복원,460,Scratch,9,바벨/덤벨,8,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),461,Scratch,0,맨몸 운동,8,False,True
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),462,Scratch,9,바벨/덤벨,8,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),463,Scratch,3,기구,8,False,True
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,맨몸 운동,C,배경 복원,464,Scratch,1,맨몸 운동,1,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),465,Scratch,5,기구,1,False,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),466,Scratch,9,바벨/덤벨,1,False,True
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,기구,C,교체(다른 그룹 배경),467,Scratch,3,기구,1,False,True
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,바벨/덤벨,B,배경 복원,468,Scratch,9,바벨/덤벨,7,False,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),469,Scratch,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),470,Scratch,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),471,Scratch,7,바벨/덤벨,7,True,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,기구,E,배경 복원,472,Scratch,3,기구,3,True,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,맨몸 운동,E,교체(다른 그룹 배경),473,Scratch,5,기구,3,False,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),474,Scratch,7,바벨/덤벨,3,False,True
+fitness_fd4059c44ab322992a9c6f1d,3,기구,기구,E,대조(같은 그룹 배경),475,Scratch,5,기구,3,False,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,맨몸 운동,C,배경 복원,476,Scratch,4,맨몸 운동,0,False,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),477,Scratch,4,맨몸 운동,0,False,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),478,Scratch,11,기구,0,False,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,기구,C,교체(다른 그룹 배경),479,Scratch,6,기구,0,False,True
+fitness_027c0eb568d57dd5d1743769,11,기구,기구,B,배경 복원,0,Feature Extraction,11,기구,11,True,False
+fitness_027c0eb568d57dd5d1743769,11,기구,맨몸 운동,B,교체(다른 그룹 배경),1,Feature Extraction,7,바벨/덤벨,11,False,False
+fitness_027c0eb568d57dd5d1743769,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),2,Feature Extraction,11,기구,11,True,False
+fitness_027c0eb568d57dd5d1743769,11,기구,기구,B,대조(같은 그룹 배경),3,Feature Extraction,7,바벨/덤벨,11,False,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,맨몸 운동,A,배경 복원,4,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),5,Feature Extraction,10,맨몸 운동,4,False,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),6,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_0945202ed7a8dff335d1fee4,4,맨몸 운동,기구,A,교체(다른 그룹 배경),7,Feature Extraction,1,맨몸 운동,4,False,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,기구,B,배경 복원,8,Feature Extraction,11,기구,5,False,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,맨몸 운동,B,교체(다른 그룹 배경),9,Feature Extraction,5,기구,5,True,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),10,Feature Extraction,5,기구,5,True,False
+fitness_0b143c91ca552e9c5a8f72aa,5,기구,기구,B,대조(같은 그룹 배경),11,Feature Extraction,7,바벨/덤벨,5,False,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,기구,C,배경 복원,12,Feature Extraction,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,맨몸 운동,C,교체(다른 그룹 배경),13,Feature Extraction,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,바벨/덤벨,C,교체(다른 그룹 배경),14,Feature Extraction,3,기구,3,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,기구,기구,C,대조(같은 그룹 배경),15,Feature Extraction,3,기구,3,True,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,바벨/덤벨,E,배경 복원,16,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),17,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),18,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_0cea39cf3eacdf5b5c9013da,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),19,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,맨몸 운동,B,배경 복원,20,Feature Extraction,4,맨몸 운동,0,False,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),21,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),22,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_0e1155a039470dca7063c6a6,0,맨몸 운동,기구,B,교체(다른 그룹 배경),23,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,맨몸 운동,B,배경 복원,24,Feature Extraction,4,맨몸 운동,1,False,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),25,Feature Extraction,10,맨몸 운동,1,False,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),26,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_0e28ae316c2319ca2d613bcc,1,맨몸 운동,기구,B,교체(다른 그룹 배경),27,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,바벨/덤벨,E,배경 복원,28,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),29,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),30,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_0fe781a59c66e43242c5aae5,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),31,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,맨몸 운동,E,배경 복원,32,Feature Extraction,4,맨몸 운동,10,False,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),33,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),34,Feature Extraction,11,기구,10,False,False
+fitness_10c0696b941c90dc56623e27,10,맨몸 운동,기구,E,교체(다른 그룹 배경),35,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,맨몸 운동,A,배경 복원,36,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),37,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),38,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_128791c4f1f6ae2207006ba2,10,맨몸 운동,기구,A,교체(다른 그룹 배경),39,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,기구,C,배경 복원,40,Feature Extraction,5,기구,5,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,맨몸 운동,C,교체(다른 그룹 배경),41,Feature Extraction,5,기구,5,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,바벨/덤벨,C,교체(다른 그룹 배경),42,Feature Extraction,5,기구,5,True,False
+fitness_12bb659bcb2bb150846a107f,5,기구,기구,C,대조(같은 그룹 배경),43,Feature Extraction,5,기구,5,True,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,맨몸 운동,D,배경 복원,44,Feature Extraction,10,맨몸 운동,4,False,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),45,Feature Extraction,10,맨몸 운동,4,False,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),46,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_1328c6ecc9697549f77e3163,10,맨몸 운동,기구,D,교체(다른 그룹 배경),47,Feature Extraction,0,맨몸 운동,4,False,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,바벨/덤벨,B,배경 복원,48,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),49,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),50,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_14215169c1537790a713abf8,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),51,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,맨몸 운동,C,배경 복원,52,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),53,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),54,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_16a8e459d8ecc8c13209e41f,0,맨몸 운동,기구,C,교체(다른 그룹 배경),55,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,맨몸 운동,D,배경 복원,56,Feature Extraction,4,맨몸 운동,0,False,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),57,Feature Extraction,7,바벨/덤벨,0,False,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),58,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_1f9c9d1360ff688b16ccc748,0,맨몸 운동,기구,D,교체(다른 그룹 배경),59,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,맨몸 운동,D,배경 복원,60,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),61,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),62,Feature Extraction,4,맨몸 운동,10,False,False
+fitness_1fc1eeeb26b3083c9c73d779,10,맨몸 운동,기구,D,교체(다른 그룹 배경),63,Feature Extraction,4,맨몸 운동,10,False,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,맨몸 운동,A,배경 복원,64,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),65,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),66,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_2065d084a26007b5e5b9cc83,4,맨몸 운동,기구,A,교체(다른 그룹 배경),67,Feature Extraction,1,맨몸 운동,4,False,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,바벨/덤벨,B,배경 복원,68,Feature Extraction,11,기구,8,False,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),69,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),70,Feature Extraction,11,기구,8,False,False
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),71,Feature Extraction,11,기구,8,False,True
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,맨몸 운동,B,배경 복원,72,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),73,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),74,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_289f13c2fb90df9c9d8e325e,4,맨몸 운동,기구,B,교체(다른 그룹 배경),75,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,기구,C,배경 복원,76,Feature Extraction,11,기구,11,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,맨몸 운동,C,교체(다른 그룹 배경),77,Feature Extraction,11,기구,11,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,바벨/덤벨,C,교체(다른 그룹 배경),78,Feature Extraction,11,기구,11,True,False
+fitness_29b7334f6a238e6be71a33f6,11,기구,기구,C,대조(같은 그룹 배경),79,Feature Extraction,11,기구,11,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,맨몸 운동,D,배경 복원,80,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),81,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),82,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_2b1f2acd117369a309652d80,1,맨몸 운동,기구,D,교체(다른 그룹 배경),83,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,맨몸 운동,D,배경 복원,84,Feature Extraction,4,맨몸 운동,0,False,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),85,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),86,Feature Extraction,1,맨몸 운동,0,False,False
+fitness_2bf6f9965c60a7a5b583900a,0,맨몸 운동,기구,D,교체(다른 그룹 배경),87,Feature Extraction,4,맨몸 운동,0,False,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,바벨/덤벨,D,배경 복원,88,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),89,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),90,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),91,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,맨몸 운동,E,배경 복원,92,Feature Extraction,1,맨몸 운동,0,False,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),93,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),94,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_2cce2ca009446933139ae246,0,맨몸 운동,기구,E,교체(다른 그룹 배경),95,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,기구,B,배경 복원,96,Feature Extraction,11,기구,11,True,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,맨몸 운동,B,교체(다른 그룹 배경),97,Feature Extraction,11,기구,11,True,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),98,Feature Extraction,11,기구,11,True,False
+fitness_2d67392fc8410fc4204fdc1d,11,기구,기구,B,대조(같은 그룹 배경),99,Feature Extraction,11,기구,11,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,기구,B,배경 복원,100,Feature Extraction,6,기구,6,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,맨몸 운동,B,교체(다른 그룹 배경),101,Feature Extraction,6,기구,6,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),102,Feature Extraction,6,기구,6,True,False
+fitness_2d9740c93d474db0aede05c0,6,기구,기구,B,대조(같은 그룹 배경),103,Feature Extraction,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,기구,B,배경 복원,104,Feature Extraction,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,맨몸 운동,B,교체(다른 그룹 배경),105,Feature Extraction,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),106,Feature Extraction,6,기구,6,True,False
+fitness_2f66fdd26528c004bce3a32a,6,기구,기구,B,대조(같은 그룹 배경),107,Feature Extraction,6,기구,6,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,맨몸 운동,A,배경 복원,108,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),109,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),110,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_30b028f933bd077c71dfc885,1,맨몸 운동,기구,A,교체(다른 그룹 배경),111,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_34fed8d8d44086fe028854cc,5,기구,기구,E,배경 복원,112,Feature Extraction,11,기구,5,False,False
+fitness_34fed8d8d44086fe028854cc,5,기구,맨몸 운동,E,교체(다른 그룹 배경),113,Feature Extraction,7,바벨/덤벨,5,False,False
+fitness_34fed8d8d44086fe028854cc,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),114,Feature Extraction,11,기구,5,False,False
+fitness_34fed8d8d44086fe028854cc,5,기구,기구,E,대조(같은 그룹 배경),115,Feature Extraction,7,바벨/덤벨,5,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,바벨/덤벨,A,배경 복원,116,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),117,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),118,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_36391d55eaa5cec0d51a6b50,9,바벨/덤벨,기구,A,교체(다른 그룹 배경),119,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,바벨/덤벨,E,배경 복원,120,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),121,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),122,Feature Extraction,11,기구,7,False,False
+fitness_38f4685f5880568e18f8dfd1,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),123,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,바벨/덤벨,B,배경 복원,124,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),125,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),126,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3b048ce475dc06fe8e54ec48,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),127,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,맨몸 운동,C,배경 복원,128,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),129,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),130,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_3d04d2868731fcf8c472a719,4,맨몸 운동,기구,C,교체(다른 그룹 배경),131,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,바벨/덤벨,E,배경 복원,132,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),133,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),134,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3dcca45fb5a3950ba8b03854,9,바벨/덤벨,기구,E,교체(다른 그룹 배경),135,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,바벨/덤벨,D,배경 복원,136,Feature Extraction,11,기구,7,False,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),137,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),138,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_3e9a8118682d4d05644438f4,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),139,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,맨몸 운동,E,배경 복원,140,Feature Extraction,1,맨몸 운동,4,False,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),141,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),142,Feature Extraction,1,맨몸 운동,4,False,False
+fitness_418d4985d7914fd8c0c6c4ed,4,맨몸 운동,기구,E,교체(다른 그룹 배경),143,Feature Extraction,0,맨몸 운동,4,False,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,기구,A,배경 복원,144,Feature Extraction,11,기구,11,True,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,맨몸 운동,A,교체(다른 그룹 배경),145,Feature Extraction,11,기구,11,True,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),146,Feature Extraction,11,기구,11,True,False
+fitness_4517cd6f9e2710e70abc53c9,11,기구,기구,A,대조(같은 그룹 배경),147,Feature Extraction,11,기구,11,True,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,바벨/덤벨,E,배경 복원,148,Feature Extraction,11,기구,2,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),149,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),150,Feature Extraction,11,기구,2,False,False
+fitness_4b47f96f163a398a71871825,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),151,Feature Extraction,11,기구,2,False,True
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,맨몸 운동,D,배경 복원,152,Feature Extraction,10,맨몸 운동,4,False,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),153,Feature Extraction,10,맨몸 운동,4,False,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),154,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_4cac66d32037230d7b91f7fb,10,맨몸 운동,기구,D,교체(다른 그룹 배경),155,Feature Extraction,0,맨몸 운동,4,False,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,기구,A,배경 복원,156,Feature Extraction,6,기구,6,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,맨몸 운동,A,교체(다른 그룹 배경),157,Feature Extraction,6,기구,6,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),158,Feature Extraction,6,기구,6,True,False
+fitness_4f011dbe41ac3c4630b760ff,6,기구,기구,A,대조(같은 그룹 배경),159,Feature Extraction,6,기구,6,True,False
+fitness_50b3142797008179a6d4974a,3,기구,기구,A,배경 복원,160,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_50b3142797008179a6d4974a,3,기구,맨몸 운동,A,교체(다른 그룹 배경),161,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_50b3142797008179a6d4974a,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),162,Feature Extraction,7,바벨/덤벨,7,True,True
+fitness_50b3142797008179a6d4974a,3,기구,기구,A,대조(같은 그룹 배경),163,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_5281a6668733b93553f4bbff,5,기구,기구,B,배경 복원,164,Feature Extraction,11,기구,5,False,False
+fitness_5281a6668733b93553f4bbff,5,기구,맨몸 운동,B,교체(다른 그룹 배경),165,Feature Extraction,7,바벨/덤벨,5,False,False
+fitness_5281a6668733b93553f4bbff,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),166,Feature Extraction,7,바벨/덤벨,5,False,True
+fitness_5281a6668733b93553f4bbff,5,기구,기구,B,대조(같은 그룹 배경),167,Feature Extraction,7,바벨/덤벨,5,False,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,바벨/덤벨,A,배경 복원,168,Feature Extraction,8,바벨/덤벨,8,True,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),169,Feature Extraction,8,바벨/덤벨,8,True,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),170,Feature Extraction,2,바벨/덤벨,8,False,False
+fitness_53bc77108fcae418c74516a3,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),171,Feature Extraction,11,기구,8,False,True
+fitness_5a67a1eabbb48370e1396a73,5,기구,기구,A,배경 복원,172,Feature Extraction,11,기구,5,False,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,맨몸 운동,A,교체(다른 그룹 배경),173,Feature Extraction,5,기구,5,True,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,바벨/덤벨,A,교체(다른 그룹 배경),174,Feature Extraction,11,기구,5,False,False
+fitness_5a67a1eabbb48370e1396a73,5,기구,기구,A,대조(같은 그룹 배경),175,Feature Extraction,11,기구,5,False,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,기구,B,배경 복원,176,Feature Extraction,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,맨몸 운동,B,교체(다른 그룹 배경),177,Feature Extraction,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),178,Feature Extraction,3,기구,3,True,False
+fitness_5a6c5774a7292c161a2259a1,3,기구,기구,B,대조(같은 그룹 배경),179,Feature Extraction,3,기구,3,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,기구,E,배경 복원,180,Feature Extraction,11,기구,5,False,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,맨몸 운동,E,교체(다른 그룹 배경),181,Feature Extraction,5,기구,5,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),182,Feature Extraction,5,기구,5,True,False
+fitness_5bacd3d1ce846419c79f9bd1,5,기구,기구,E,대조(같은 그룹 배경),183,Feature Extraction,7,바벨/덤벨,5,False,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,맨몸 운동,B,배경 복원,184,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),185,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),186,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5d004d8eb79d18dc21ba0712,1,맨몸 운동,기구,B,교체(다른 그룹 배경),187,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,맨몸 운동,C,배경 복원,188,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),189,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),190,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,1,맨몸 운동,기구,C,교체(다른 그룹 배경),191,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,맨몸 운동,E,배경 복원,192,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),193,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),194,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_5f20b94de02b8ea08f96dade,10,맨몸 운동,기구,E,교체(다른 그룹 배경),195,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,기구,E,배경 복원,196,Feature Extraction,6,기구,6,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,맨몸 운동,E,교체(다른 그룹 배경),197,Feature Extraction,6,기구,6,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),198,Feature Extraction,6,기구,6,True,False
+fitness_5f38fccb86c03c6513bea21b,6,기구,기구,E,대조(같은 그룹 배경),199,Feature Extraction,6,기구,6,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,바벨/덤벨,E,배경 복원,200,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),201,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),202,Feature Extraction,11,기구,7,False,False
+fitness_6197ea32676696be54725b6c,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),203,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,맨몸 운동,A,배경 복원,204,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),205,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),206,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_6702227cc90e4ff230c314c7,4,맨몸 운동,기구,A,교체(다른 그룹 배경),207,Feature Extraction,1,맨몸 운동,4,False,False
+fitness_6a10503133934e5d5db7f390,3,기구,기구,D,배경 복원,208,Feature Extraction,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,맨몸 운동,D,교체(다른 그룹 배경),209,Feature Extraction,3,기구,3,True,False
+fitness_6a10503133934e5d5db7f390,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),210,Feature Extraction,7,바벨/덤벨,3,False,True
+fitness_6a10503133934e5d5db7f390,3,기구,기구,D,대조(같은 그룹 배경),211,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,기구,A,배경 복원,212,Feature Extraction,11,기구,11,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,맨몸 운동,A,교체(다른 그룹 배경),213,Feature Extraction,11,기구,11,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),214,Feature Extraction,11,기구,11,True,False
+fitness_6c58176f06b2de6f63e49f82,11,기구,기구,A,대조(같은 그룹 배경),215,Feature Extraction,11,기구,11,True,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,바벨/덤벨,B,배경 복원,216,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),217,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),218,Feature Extraction,11,기구,2,False,False
+fitness_6d8939d132d463891fd348ae,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),219,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,바벨/덤벨,B,배경 복원,220,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),221,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),222,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_703278fa1b8bba415b118990,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),223,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,바벨/덤벨,C,배경 복원,224,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),225,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),226,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_70b135c717691dca1bf73679,9,바벨/덤벨,기구,C,교체(다른 그룹 배경),227,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,바벨/덤벨,A,배경 복원,228,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),229,Feature Extraction,11,기구,8,False,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),230,Feature Extraction,11,기구,8,False,False
+fitness_74a4a9d567116777de93f9fa,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),231,Feature Extraction,11,기구,8,False,True
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,바벨/덤벨,D,배경 복원,232,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),233,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),234,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_778cfd797f86603e6cf9ee15,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),235,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,맨몸 운동,B,배경 복원,236,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),237,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),238,Feature Extraction,4,맨몸 운동,10,False,False
+fitness_78762c3ee6d75ebd1e7d951b,10,맨몸 운동,기구,B,교체(다른 그룹 배경),239,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,바벨/덤벨,B,배경 복원,240,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),241,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),242,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_804a2363fa62100d47df81e4,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),243,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,바벨/덤벨,B,배경 복원,244,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),245,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),246,Feature Extraction,9,바벨/덤벨,9,True,False
+fitness_80c305501f18ebdd649799d3,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),247,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,맨몸 운동,E,배경 복원,248,Feature Extraction,4,맨몸 운동,0,False,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),249,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),250,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_85d4cd439b771bc23f75d206,0,맨몸 운동,기구,E,교체(다른 그룹 배경),251,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,바벨/덤벨,C,배경 복원,252,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),253,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),254,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_8795e158a7e9955fb2b6bb51,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),255,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,바벨/덤벨,B,배경 복원,256,Feature Extraction,11,기구,8,False,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),257,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),258,Feature Extraction,11,기구,8,False,False
+fitness_87af713c17298418b82593fc,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),259,Feature Extraction,11,기구,8,False,True
+fitness_8d5dcb056f4e748b8db86a39,11,기구,기구,B,배경 복원,260,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,맨몸 운동,B,교체(다른 그룹 배경),261,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_8d5dcb056f4e748b8db86a39,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),262,Feature Extraction,7,바벨/덤벨,7,True,True
+fitness_8d5dcb056f4e748b8db86a39,11,기구,기구,B,대조(같은 그룹 배경),263,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,맨몸 운동,D,배경 복원,264,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),265,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),266,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_8ea41dfbaffb828a87cccfbc,1,맨몸 운동,기구,D,교체(다른 그룹 배경),267,Feature Extraction,4,맨몸 운동,1,False,False
+fitness_96f8952755f0347c32b2592b,6,기구,기구,A,배경 복원,268,Feature Extraction,7,바벨/덤벨,6,False,False
+fitness_96f8952755f0347c32b2592b,6,기구,맨몸 운동,A,교체(다른 그룹 배경),269,Feature Extraction,6,기구,6,True,False
+fitness_96f8952755f0347c32b2592b,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),270,Feature Extraction,6,기구,6,True,False
+fitness_96f8952755f0347c32b2592b,6,기구,기구,A,대조(같은 그룹 배경),271,Feature Extraction,7,바벨/덤벨,6,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,바벨/덤벨,B,배경 복원,272,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),273,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),274,Feature Extraction,11,기구,7,False,False
+fitness_9bd45f7d005e0a7e0293242a,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),275,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,맨몸 운동,A,배경 복원,276,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),277,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),278,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_9d284a32527ff927a6a6404c,4,맨몸 운동,기구,A,교체(다른 그룹 배경),279,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,맨몸 운동,E,배경 복원,280,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),281,Feature Extraction,0,맨몸 운동,1,False,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),282,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_9d41600cdebecff73d7aacdb,1,맨몸 운동,기구,E,교체(다른 그룹 배경),283,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,맨몸 운동,A,배경 복원,284,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),285,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),286,Feature Extraction,4,맨몸 운동,10,False,False
+fitness_9eb6994dad12f4d36e370044,4,맨몸 운동,기구,A,교체(다른 그룹 배경),287,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,맨몸 운동,A,배경 복원,288,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),289,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),290,Feature Extraction,0,맨몸 운동,1,False,False
+fitness_9fee9bba3df4c80b6cfd6c4f,0,맨몸 운동,기구,A,교체(다른 그룹 배경),291,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,바벨/덤벨,B,배경 복원,292,Feature Extraction,0,맨몸 운동,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),293,Feature Extraction,11,기구,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),294,Feature Extraction,11,기구,8,False,False
+fitness_a17cbbf37081e62f44414b65,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),295,Feature Extraction,11,기구,8,False,True
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,기구,A,배경 복원,296,Feature Extraction,11,기구,11,True,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,맨몸 운동,A,교체(다른 그룹 배경),297,Feature Extraction,11,기구,11,True,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),298,Feature Extraction,11,기구,11,True,False
+fitness_a1fdc73d6faf7c281df75dbc,11,기구,기구,A,대조(같은 그룹 배경),299,Feature Extraction,11,기구,11,True,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,맨몸 운동,B,배경 복원,300,Feature Extraction,7,바벨/덤벨,4,False,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),301,Feature Extraction,7,바벨/덤벨,4,False,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),302,Feature Extraction,11,기구,4,False,False
+fitness_a2b8886e78a18629a495c6a4,4,맨몸 운동,기구,B,교체(다른 그룹 배경),303,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,기구,B,배경 복원,304,Feature Extraction,11,기구,7,False,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,맨몸 운동,B,교체(다른 그룹 배경),305,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),306,Feature Extraction,7,바벨/덤벨,7,True,True
+fitness_a7fa27acbe39251a5d0ca0ab,11,기구,기구,B,대조(같은 그룹 배경),307,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,기구,D,배경 복원,308,Feature Extraction,11,기구,11,True,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,맨몸 운동,D,교체(다른 그룹 배경),309,Feature Extraction,11,기구,11,True,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,바벨/덤벨,D,교체(다른 그룹 배경),310,Feature Extraction,11,기구,11,True,False
+fitness_a8900a2e23446b82dc6f7f77,11,기구,기구,D,대조(같은 그룹 배경),311,Feature Extraction,7,바벨/덤벨,11,False,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,맨몸 운동,B,배경 복원,312,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),313,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),314,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_a8a72bf842c7e108ec039e62,1,맨몸 운동,기구,B,교체(다른 그룹 배경),315,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,기구,D,배경 복원,316,Feature Extraction,5,기구,5,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,맨몸 운동,D,교체(다른 그룹 배경),317,Feature Extraction,5,기구,5,True,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),318,Feature Extraction,11,기구,5,False,False
+fitness_a8e20c22ab8fea6354f187d0,5,기구,기구,D,대조(같은 그룹 배경),319,Feature Extraction,5,기구,5,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,기구,D,배경 복원,320,Feature Extraction,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,맨몸 운동,D,교체(다른 그룹 배경),321,Feature Extraction,3,기구,3,True,False
+fitness_af53de1c65f6dc326d3b979f,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),322,Feature Extraction,7,바벨/덤벨,3,False,True
+fitness_af53de1c65f6dc326d3b979f,3,기구,기구,D,대조(같은 그룹 배경),323,Feature Extraction,3,기구,3,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,바벨/덤벨,D,배경 복원,324,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),325,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),326,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_b0320631e1da8c736781b9af,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),327,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,맨몸 운동,B,배경 복원,328,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),329,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),330,Feature Extraction,0,맨몸 운동,10,False,False
+fitness_b48d944c9afba0fc2bfcaed6,10,맨몸 운동,기구,B,교체(다른 그룹 배경),331,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_bb28257853f7fd34a51738f4,3,기구,기구,A,배경 복원,332,Feature Extraction,3,기구,3,True,False
+fitness_bb28257853f7fd34a51738f4,3,기구,맨몸 운동,A,교체(다른 그룹 배경),333,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_bb28257853f7fd34a51738f4,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),334,Feature Extraction,7,바벨/덤벨,3,False,True
+fitness_bb28257853f7fd34a51738f4,3,기구,기구,A,대조(같은 그룹 배경),335,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,맨몸 운동,C,배경 복원,336,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),337,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),338,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_c0c5baae0ba506ff8288d84f,0,맨몸 운동,기구,C,교체(다른 그룹 배경),339,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,바벨/덤벨,C,배경 복원,340,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),341,Feature Extraction,8,바벨/덤벨,8,True,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),342,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_c13c980390b4960646a57be5,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),343,Feature Extraction,11,기구,8,False,True
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,바벨/덤벨,E,배경 복원,344,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),345,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),346,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_c620f06b573da6d62e2d3926,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),347,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,바벨/덤벨,D,배경 복원,348,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),349,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),350,Feature Extraction,11,기구,2,False,False
+fitness_c6d6ac1e5132f5aba3f07143,2,바벨/덤벨,기구,D,교체(다른 그룹 배경),351,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,바벨/덤벨,A,배경 복원,352,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),353,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),354,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_c833684f2ae275033086acf6,2,바벨/덤벨,기구,A,교체(다른 그룹 배경),355,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,바벨/덤벨,D,배경 복원,356,Feature Extraction,0,맨몸 운동,8,False,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),357,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),358,Feature Extraction,11,기구,8,False,False
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨/덤벨,기구,D,교체(다른 그룹 배경),359,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,바벨/덤벨,B,배경 복원,360,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),361,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),362,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_cf78e831401c32ce7a1e71fa,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),363,Feature Extraction,7,바벨/덤벨,9,False,False
+fitness_d1f10c49120010f0505e6161,5,기구,기구,B,배경 복원,364,Feature Extraction,11,기구,5,False,False
+fitness_d1f10c49120010f0505e6161,5,기구,맨몸 운동,B,교체(다른 그룹 배경),365,Feature Extraction,5,기구,5,True,False
+fitness_d1f10c49120010f0505e6161,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),366,Feature Extraction,11,기구,5,False,False
+fitness_d1f10c49120010f0505e6161,5,기구,기구,B,대조(같은 그룹 배경),367,Feature Extraction,7,바벨/덤벨,5,False,False
+fitness_d2fd29891bad82d4a483978a,3,기구,기구,E,배경 복원,368,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_d2fd29891bad82d4a483978a,3,기구,맨몸 운동,E,교체(다른 그룹 배경),369,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_d2fd29891bad82d4a483978a,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),370,Feature Extraction,7,바벨/덤벨,3,False,True
+fitness_d2fd29891bad82d4a483978a,3,기구,기구,E,대조(같은 그룹 배경),371,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,바벨/덤벨,C,배경 복원,372,Feature Extraction,11,기구,8,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),373,Feature Extraction,8,바벨/덤벨,8,True,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),374,Feature Extraction,11,기구,8,False,False
+fitness_d44492c71512208561581821,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),375,Feature Extraction,11,기구,8,False,True
+fitness_d44d7a61f47e014a80fe88e1,6,기구,기구,B,배경 복원,376,Feature Extraction,6,기구,6,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,맨몸 운동,B,교체(다른 그룹 배경),377,Feature Extraction,6,기구,6,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),378,Feature Extraction,6,기구,6,True,False
+fitness_d44d7a61f47e014a80fe88e1,6,기구,기구,B,대조(같은 그룹 배경),379,Feature Extraction,6,기구,6,True,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,바벨/덤벨,E,배경 복원,380,Feature Extraction,11,기구,8,False,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),381,Feature Extraction,11,기구,8,False,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),382,Feature Extraction,11,기구,8,False,False
+fitness_d4cafc5559b0707523bf8d51,8,바벨/덤벨,기구,E,교체(다른 그룹 배경),383,Feature Extraction,11,기구,8,False,True
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,맨몸 운동,A,배경 복원,384,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),385,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),386,Feature Extraction,0,맨몸 운동,1,False,False
+fitness_d6a760f9b31c14114327c944,1,맨몸 운동,기구,A,교체(다른 그룹 배경),387,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,기구,D,배경 복원,388,Feature Extraction,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,맨몸 운동,D,교체(다른 그룹 배경),389,Feature Extraction,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),390,Feature Extraction,3,기구,3,True,False
+fitness_d847f7ceac50b8bbde5e37f9,3,기구,기구,D,대조(같은 그룹 배경),391,Feature Extraction,3,기구,3,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,기구,A,배경 복원,392,Feature Extraction,6,기구,6,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,맨몸 운동,A,교체(다른 그룹 배경),393,Feature Extraction,6,기구,6,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),394,Feature Extraction,6,기구,6,True,False
+fitness_db19a3d0d0107930b16837c4,6,기구,기구,A,대조(같은 그룹 배경),395,Feature Extraction,6,기구,6,True,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,바벨/덤벨,C,배경 복원,396,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),397,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),398,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_db19b8243d64ce74715be1a3,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),399,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,맨몸 운동,C,배경 복원,400,Feature Extraction,7,바벨/덤벨,10,False,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),401,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),402,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_e0a04ab47d05653967c1132b,10,맨몸 운동,기구,C,교체(다른 그룹 배경),403,Feature Extraction,10,맨몸 운동,10,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,기구,D,배경 복원,404,Feature Extraction,5,기구,5,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,맨몸 운동,D,교체(다른 그룹 배경),405,Feature Extraction,5,기구,5,True,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),406,Feature Extraction,11,기구,5,False,False
+fitness_e0abfa42936356f194ac7cf7,5,기구,기구,D,대조(같은 그룹 배경),407,Feature Extraction,5,기구,5,True,False
+fitness_e165797e5e00ae8303fb763b,5,기구,기구,E,배경 복원,408,Feature Extraction,11,기구,6,False,False
+fitness_e165797e5e00ae8303fb763b,5,기구,맨몸 운동,E,교체(다른 그룹 배경),409,Feature Extraction,7,바벨/덤벨,6,False,False
+fitness_e165797e5e00ae8303fb763b,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),410,Feature Extraction,7,바벨/덤벨,6,False,True
+fitness_e165797e5e00ae8303fb763b,5,기구,기구,E,대조(같은 그룹 배경),411,Feature Extraction,11,기구,6,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,바벨/덤벨,B,배경 복원,412,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),413,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),414,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e66f5742686d0e35c4f68451,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),415,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,바벨/덤벨,B,배경 복원,416,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),417,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),418,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e74650115b9d38fe80f6c785,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),419,Feature Extraction,7,바벨/덤벨,2,False,False
+fitness_e96d1929fc059f0d852790a2,3,기구,기구,B,배경 복원,420,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_e96d1929fc059f0d852790a2,3,기구,맨몸 운동,B,교체(다른 그룹 배경),421,Feature Extraction,3,기구,3,True,False
+fitness_e96d1929fc059f0d852790a2,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),422,Feature Extraction,4,맨몸 운동,3,False,False
+fitness_e96d1929fc059f0d852790a2,3,기구,기구,B,대조(같은 그룹 배경),423,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,기구,D,배경 복원,424,Feature Extraction,6,기구,6,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,맨몸 운동,D,교체(다른 그룹 배경),425,Feature Extraction,6,기구,6,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,바벨/덤벨,D,교체(다른 그룹 배경),426,Feature Extraction,6,기구,6,True,False
+fitness_e9a02b73f004b5a574cc6cb9,6,기구,기구,D,대조(같은 그룹 배경),427,Feature Extraction,6,기구,6,True,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,기구,E,배경 복원,428,Feature Extraction,7,바벨/덤벨,11,False,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,맨몸 운동,E,교체(다른 그룹 배경),429,Feature Extraction,7,바벨/덤벨,11,False,False
+fitness_ee7d88beecc444ad615e6e2d,11,기구,바벨/덤벨,E,교체(다른 그룹 배경),430,Feature Extraction,7,바벨/덤벨,11,False,True
+fitness_ee7d88beecc444ad615e6e2d,11,기구,기구,E,대조(같은 그룹 배경),431,Feature Extraction,7,바벨/덤벨,11,False,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,맨몸 운동,E,배경 복원,432,Feature Extraction,1,맨몸 운동,4,False,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),433,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),434,Feature Extraction,1,맨몸 운동,4,False,False
+fitness_f3ee46870a5b3da2dbd72220,4,맨몸 운동,기구,E,교체(다른 그룹 배경),435,Feature Extraction,4,맨몸 운동,4,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,바벨/덤벨,B,배경 복원,436,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),437,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),438,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_f55ad23315e34fa13e4c2525,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),439,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,맨몸 운동,E,배경 복원,440,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),441,Feature Extraction,4,맨몸 운동,10,False,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),442,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_f642a1bd69838ae6e42c40ce,10,맨몸 운동,기구,E,교체(다른 그룹 배경),443,Feature Extraction,1,맨몸 운동,10,False,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,맨몸 운동,C,배경 복원,444,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),445,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),446,Feature Extraction,1,맨몸 운동,0,False,False
+fitness_f7d2f91d591ac38ef70e64e1,0,맨몸 운동,기구,C,교체(다른 그룹 배경),447,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,바벨/덤벨,B,배경 복원,448,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),449,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),450,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_f9e8801d0e055c352a7b42ba,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),451,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,기구,E,배경 복원,452,Feature Extraction,6,기구,6,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,맨몸 운동,E,교체(다른 그룹 배경),453,Feature Extraction,6,기구,6,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),454,Feature Extraction,6,기구,6,True,False
+fitness_fa5053ddca5d610cbbef17fc,6,기구,기구,E,대조(같은 그룹 배경),455,Feature Extraction,6,기구,6,True,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,기구,A,배경 복원,456,Feature Extraction,7,바벨/덤벨,6,False,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,맨몸 운동,A,교체(다른 그룹 배경),457,Feature Extraction,7,바벨/덤벨,6,False,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),458,Feature Extraction,6,기구,6,True,False
+fitness_fbcdb1b7659f0fd3820361e2,6,기구,기구,A,대조(같은 그룹 배경),459,Feature Extraction,7,바벨/덤벨,6,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,바벨/덤벨,C,배경 복원,460,Feature Extraction,7,바벨/덤벨,8,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),461,Feature Extraction,8,바벨/덤벨,8,True,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),462,Feature Extraction,9,바벨/덤벨,8,False,False
+fitness_fc64d53be68a153120ef923f,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),463,Feature Extraction,11,기구,8,False,True
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,맨몸 운동,C,배경 복원,464,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),465,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),466,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_fcc02038591b3cfbf4310bef,1,맨몸 운동,기구,C,교체(다른 그룹 배경),467,Feature Extraction,1,맨몸 운동,1,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,바벨/덤벨,B,배경 복원,468,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),469,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),470,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),471,Feature Extraction,7,바벨/덤벨,7,True,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,기구,E,배경 복원,472,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,맨몸 운동,E,교체(다른 그룹 배경),473,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_fd4059c44ab322992a9c6f1d,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),474,Feature Extraction,7,바벨/덤벨,3,False,True
+fitness_fd4059c44ab322992a9c6f1d,3,기구,기구,E,대조(같은 그룹 배경),475,Feature Extraction,7,바벨/덤벨,3,False,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,맨몸 운동,C,배경 복원,476,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),477,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),478,Feature Extraction,0,맨몸 운동,0,True,False
+fitness_fdd87d5da8d348e12a5085eb,0,맨몸 운동,기구,C,교체(다른 그룹 배경),479,Feature Extraction,0,맨몸 운동,0,True,False

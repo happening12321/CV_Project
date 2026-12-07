@@ -1,0 +1,3 @@
+﻿특징,Val Accuracy,Val Macro F1
+ImageNet 사전학습,0.7104,0.6731
+무작위 초기화,0.6806,0.634

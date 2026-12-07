@@ -1,0 +1,4 @@
+﻿strategy,배치당 학습 시간(s),Train 25% 예상 Epoch 시간(분),Train 50% 예상 Epoch 시간(분),Train 100% 예상 Epoch 시간(분)
+scratch,0.05,0.1,0.1,0.2
+feature_extraction,0.016,0.0,0.0,0.1
+full_finetune,0.053,0.1,0.1,0.2
