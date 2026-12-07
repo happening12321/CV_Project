@@ -1,0 +1,4 @@
+﻿strategy,train_pct,class_weight,aug,img_size,trainable_scope,n_seeds,f1_mean,f1_std,acc_mean,time_mean_s
+feature,100,False,geo_color,224,fc,1,0.7528951888845864,,0.8,479.1702633999521
+finetune,100,False,geo_color,224,conv1+bn1+layer1+layer2+layer3+layer4+fc,1,0.9021626181365862,,0.9145833333333333,621.9398743000347
+scratch,100,False,geo_color,224,conv1+bn1+layer1+layer2+layer3+layer4+fc,1,0.8152675076714151,,0.8444444444444444,1415.2229347999673
