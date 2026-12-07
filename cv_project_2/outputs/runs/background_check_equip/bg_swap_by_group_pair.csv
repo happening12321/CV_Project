@@ -1,0 +1,10 @@
+﻿모델,사람 그룹,기구,맨몸 운동,바벨/덤벨
+Feature Extraction,기구,,0.175,0.475
+Feature Extraction,맨몸 운동,1.0,,1.0
+Feature Extraction,바벨/덤벨,0.975,0.8,
+Full Fine-tuning,기구,,0.175,0.4
+Full Fine-tuning,맨몸 운동,0.55,,0.975
+Full Fine-tuning,바벨/덤벨,0.675,0.525,
+Scratch,기구,,0.5,0.95
+Scratch,맨몸 운동,0.975,,1.0
+Scratch,바벨/덤벨,0.925,0.775,

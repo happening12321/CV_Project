@@ -1,0 +1,1081 @@
+﻿이미지 ID,운동,target_id,사람 그룹,배경 그룹,카메라,종류,모델,예측 클래스,예측 그룹,확신도,운동 유지,사람 그룹 유지,배경 그룹으로 이동
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.43427718,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.95406395,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.99140453,True,True,False
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.98256105,True,True,False
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.7824455,False,False,True
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.8404832,False,False,True
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.688091,True,True,False
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.7531982,True,True,False
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.9997676,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.99686927,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.7388941,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,기구,C,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.99999297,True,True,False
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.9751033,False,False,True
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9990238,True,True,False
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.5790079,False,False,True
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.98164797,True,True,False
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.7352483,False,False,True
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.4575469,False,False,True
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.9977775,True,True,False
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.89515257,True,True,False
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.95972884,True,True,False
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.98991114,False,True,False
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9760473,True,True,False
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.5922915,False,False,True
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.9935761,True,True,False
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.41055763,False,False,True
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.87627256,False,False,True
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.9975333,True,True,False
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.5015072,False,False,True
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.97486955,False,False,True
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.98771673,True,True,False
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.88358414,False,False,True
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,기구,C,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.99979097,True,True,False
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.6690211,False,True,False
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.7388755,False,False,True
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.74564743,False,True,False
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.8018079,False,True,False
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.6038409,False,True,False
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.8617436,False,False,True
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9999379,True,True,False
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9903503,False,False,True
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.6254763,False,False,False
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.41035563,False,True,False
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.7869002,False,False,True
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,기구,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.36545506,False,True,False
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.93417954,True,True,False
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.6899186,False,False,True
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.44083023,False,True,False
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.99643964,True,True,False
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.7212136,False,False,True
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.92742866,False,False,True
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.39253846,False,False,False
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.6588432,True,True,False
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9960985,False,False,True
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.98817956,True,True,False
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.6887643,False,False,True
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.45926654,False,False,True
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.46686032,False,False,True
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9622295,False,False,True
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,기구,C,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9876022,True,True,False
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.9880845,True,True,False
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.54186153,False,False,True
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,기구,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.43382525,False,True,False
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.99998546,True,True,False
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.7212163,False,False,True
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,기구,D,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.7113668,True,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.5951066,False,False,True
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.85264456,False,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.8655959,True,True,False
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9991817,True,True,False
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.5381591,True,True,False
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.43680453,False,False,False
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.4466827,False,False,True
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.99204564,False,False,True
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9175084,True,True,False
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.71893203,False,False,True
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.41986537,False,False,False
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9998503,True,True,False
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.8487999,False,False,True
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.7074266,False,False,False
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9998161,True,True,False
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.8635007,False,True,False
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.46573135,False,False,True
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.93074733,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.5714873,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.7518121,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.9995148,True,True,False
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.86361176,False,False,True
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.98256487,False,True,False
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,기구,A,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.73126733,False,False,True
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.9322344,False,True,False
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.82844585,True,True,False
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.49837613,True,True,False
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.6126586,False,False,True
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9999393,True,True,False
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.989076,True,True,False
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.9624835,True,True,False
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.8399747,False,False,True
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.8896942,False,False,True
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.4658219,False,False,True
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.89689606,False,True,False
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.890515,False,False,True
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.4313924,True,True,False
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9459329,True,True,False
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.5535576,True,True,False
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.99999917,True,True,False
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.8308412,False,False,True
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.9243063,True,True,False
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9929797,True,True,False
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.5407474,False,False,True
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9999542,True,True,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.57247496,False,True,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.8566892,True,True,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.8152628,False,False,True
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.58695436,False,True,False
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.48593667,False,False,True
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.9775344,False,True,False
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.972529,True,True,False
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.7478377,True,True,False
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.99997735,True,True,False
+fitness_50b3142797008179a6d4974a,딥스,3,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.35585138,False,False,True
+fitness_50b3142797008179a6d4974a,딥스,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9496902,False,False,True
+fitness_50b3142797008179a6d4974a,딥스,3,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.9998727,True,True,False
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.48127213,False,False,True
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.91701186,False,False,True
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.8999061,True,True,False
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.34556478,False,False,True
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9993783,True,True,False
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.9033622,False,False,True
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.999584,True,True,False
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.9885512,True,True,False
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.9999957,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.9946378,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.8710571,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.9999455,True,True,False
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.61770713,False,False,True
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.36766672,False,False,True
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.9983889,True,True,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.99956876,True,True,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.865396,True,True,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.94002116,True,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.9999118,True,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.6203579,False,False,True
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.67443645,True,True,False
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.5202434,True,True,False
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.54273766,False,False,True
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.5201441,False,False,True
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9466867,True,True,False
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.96824604,True,True,False
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9999856,True,True,False
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.8912587,False,True,False
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.6996439,False,True,False
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.8805904,False,False,True
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.86383736,True,True,False
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.67087954,False,False,True
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.90626496,False,False,True
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.98847044,True,True,False
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.55416363,False,False,True
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,기구,D,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.99994683,True,True,False
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9874072,True,True,False
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9445938,False,False,True
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9995303,True,True,False
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.6253625,False,False,True
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9504723,True,True,False
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.99825305,False,False,True
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.44788718,True,True,False
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.99994624,True,True,False
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.8643721,True,True,False
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.29564953,False,True,False
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.96844965,True,True,False
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,기구,C,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.5999405,False,False,True
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.4194434,True,True,False
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9998056,True,True,False
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.33767042,False,False,True
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.7627242,False,False,True
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.98563516,False,True,False
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.5180584,False,False,True
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.56526774,True,True,False
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.7537291,False,False,True
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.7694293,False,True,False
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.48557466,True,True,False
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9881202,True,True,False
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9651316,True,True,False
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.7825704,False,False,True
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.50846493,False,True,False
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.8365395,False,False,True
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9999393,True,True,False
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9154647,True,True,False
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.57078654,True,True,False
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.43020368,False,False,True
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.99987483,True,True,False
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.8927814,False,False,True
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.2583555,False,False,False
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.98561585,True,True,False
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.985019,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.44032636,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9990006,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.6607151,True,True,False
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9430788,False,True,False
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.73073024,False,False,True
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,기구,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.6238959,False,True,False
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.91191036,False,False,True
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.8080508,False,False,True
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9417982,True,True,False
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.42239535,False,False,True
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.99975294,True,True,False
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.98879784,False,False,True
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.93959415,True,True,False
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.49356163,False,False,True
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.9699395,False,False,True
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.89507204,False,True,False
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.4533374,False,True,False
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.84226656,False,False,True
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.99959606,True,True,False
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.6283487,False,False,True
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.7371743,False,False,True
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9999893,True,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.4701724,False,False,True
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.6557751,False,False,True
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.65669143,False,False,True
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.90085185,True,True,False
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9914233,False,False,True
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9934181,True,True,False
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9391106,False,False,True
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.99992657,True,True,False
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.9999181,True,True,False
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.44132692,False,False,True
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.45223606,True,True,False
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.31790107,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9281599,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9976864,True,True,False
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.94416875,False,False,False
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.7002868,False,False,True
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,기구,D,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9245053,True,True,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.9997241,True,True,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.9664537,True,True,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.9915494,True,True,False
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.62987167,True,True,False
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.80610484,True,True,False
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,기구,D,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.999985,True,True,False
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.9956351,True,True,False
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.52169377,False,False,True
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,기구,D,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.9999589,True,True,False
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.35200804,False,True,False
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.999005,False,True,False
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.91090894,False,True,False
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.99839705,True,True,False
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.8818042,False,False,True
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,기구,B,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.90724003,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.8026558,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.98444265,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.9939615,True,True,False
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.99999726,True,True,False
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9712242,False,False,True
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.7639745,False,False,True
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9898896,True,True,False
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9999982,True,True,False
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9282295,False,False,True
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.49231607,False,True,False
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.6884029,True,True,False
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.6919083,True,True,False
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.7272156,False,False,True
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.99984634,True,True,False
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,기구,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.7729266,True,True,False
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.62379336,False,False,True
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9907885,True,True,False
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.86070824,False,False,True
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.66319484,False,False,True
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.99993527,True,True,False
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,기구,D,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.93539494,False,False,True
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.3201817,False,False,True
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.6313471,True,True,False
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.93219084,True,True,False
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.4378868,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.49601477,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.990476,True,True,False
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.7780996,False,False,True
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.51104647,False,False,True
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.9981223,True,True,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9009605,True,True,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9976349,True,True,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.9894755,False,False,True
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.60636884,False,False,True
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.62595147,True,True,False
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9997124,True,True,False
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.98997915,True,True,False
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9999994,True,True,False
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,기구,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.9577764,True,True,False
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.5003245,False,True,False
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9175677,False,False,True
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,기구,A,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.884231,False,False,True
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.9653215,True,True,False
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.86912227,False,False,True
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,기구,D,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.9996166,True,True,False
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.9878628,False,False,True
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.540511,False,False,True
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.52779585,False,False,False
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.6638119,False,False,True
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9999291,True,True,False
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.5915686,False,False,True
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.9615102,True,True,False
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.6700196,False,False,True
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.99570787,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.66168445,True,True,False
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.53963447,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,기구,D,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.99999464,True,True,False
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.3612554,False,False,True
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9972088,False,False,True
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.99908674,True,True,False
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.95284575,False,False,True
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9996805,False,True,False
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.91096735,False,False,True
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.33086458,False,False,True
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9999658,True,True,False
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.95739675,True,True,False
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.99630153,True,True,False
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.83791745,True,True,False
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,기구,B,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.99998415,True,True,False
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,맨몸 운동,D,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.4657415,True,True,False
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,바벨/덤벨,D,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.82918674,False,False,True
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,기구,D,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.99997973,True,True,False
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.66927284,False,False,True
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9328587,False,False,True
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.46114594,True,True,False
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.9991447,True,True,False
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.74846935,False,False,True
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.7884263,False,False,True
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.39636168,True,True,False
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.51691806,True,True,False
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9288851,True,True,False
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.94864684,False,True,False
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9724663,False,False,True
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Full Fine-tuning,딥스,기구,0.8461753,False,False,True
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9999547,True,True,False
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.94337994,False,False,True
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.5255005,False,False,False
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.8603781,False,False,True
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.9965306,True,True,False
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,랫풀 다운,기구,0.9433719,False,False,True
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9146725,True,True,False
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9630528,True,True,False
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.9999863,True,True,False
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Full Fine-tuning,바이시클 크런치,맨몸 운동,0.82213086,False,False,True
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Full Fine-tuning,덤벨 벤트오버 로우,바벨/덤벨,0.5945621,False,False,True
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Full Fine-tuning,로잉머신,기구,0.73373747,True,True,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.99762577,True,True,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Full Fine-tuning,바벨 런지,바벨/덤벨,0.99999917,True,True,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Full Fine-tuning,케이블 크런치,기구,0.84629637,False,False,True
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.99970466,True,True,False
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.47793156,True,True,False
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,니푸쉬업,맨몸 운동,0.78820384,True,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.35659596,False,False,True
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.90505165,False,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.9563399,True,True,False
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,맨몸 운동,E,교체(다른 그룹 배경),Full Fine-tuning,라잉 레그 레이즈,맨몸 운동,0.84965265,False,False,True
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),Full Fine-tuning,바벨 로우,바벨/덤벨,0.5915326,False,False,True
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,기구,E,대조(같은 그룹 배경),Full Fine-tuning,딥스,기구,0.994764,True,True,False
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Full Fine-tuning,Y - Exercise,맨몸 운동,0.9999919,True,True,False
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Full Fine-tuning,바벨 데드리프트,바벨/덤벨,0.98758405,False,False,True
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Full Fine-tuning,로잉머신,기구,0.6951805,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9598511,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9387093,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.6856113,True,True,False
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.97261286,True,True,False
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9104204,False,False,True
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.9530813,False,False,True
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.485155,True,True,False
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9654047,False,False,True
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.99962866,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,맨몸 운동,C,교체(다른 그룹 배경),Scratch,딥스,기구,0.64269465,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.3296599,False,False,True
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,기구,C,대조(같은 그룹 배경),Scratch,딥스,기구,0.9999989,True,True,False
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9887,False,False,True
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.991774,True,True,False
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.74880934,False,False,True
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.99993265,True,True,False
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.55038106,False,False,True
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.81096035,False,False,True
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.999828,True,True,False
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.90378773,False,False,True
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.9411171,True,True,False
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.8060276,False,False,True
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9656184,True,True,False
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.8259747,False,False,True
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.97893244,True,True,False
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9953311,False,False,True
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.9700224,False,False,True
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.9932284,True,True,False
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.44802314,False,False,True
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.799887,False,False,True
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,맨몸 운동,C,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.97564256,True,True,False
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9973653,False,False,True
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,기구,C,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.9927711,True,True,False
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9997094,False,True,False
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.57621205,False,False,True
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.95677227,False,False,True
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.8754415,False,False,True
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.7446158,False,True,False
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.99680555,False,False,True
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.58883953,False,True,False
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9578316,False,False,True
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.8927929,False,False,True
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9372009,False,True,False
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.5871167,False,False,True
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,기구,D,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.96488535,False,False,True
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.7644352,False,True,False
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.95493853,False,False,True
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9799717,False,False,True
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.97283465,True,True,False
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9550079,False,False,True
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.9326625,False,False,True
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.7764311,False,False,True
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.70855665,False,True,False
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.99685293,False,False,True
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9997595,True,True,False
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.93025255,False,False,True
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.5571671,False,False,True
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,맨몸 운동,C,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9035458,False,True,False
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.46809813,False,True,False
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,기구,C,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.9995421,False,True,False
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.999967,True,True,False
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.782703,False,False,True
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,기구,D,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.4912808,False,False,True
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.9994734,True,True,False
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.96050006,False,False,True
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,기구,D,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.84704125,False,False,False
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.7817522,False,False,True
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9434989,True,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.6971182,True,True,False
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.99999535,True,True,False
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.7868361,False,False,True
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.34149885,False,False,False
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9599787,False,False,True
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.8821245,False,False,True
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.9611124,True,True,False
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.97265244,False,False,True
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9812469,False,False,True
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Scratch,로잉머신,기구,0.99884856,True,True,False
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.82394993,False,False,True
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.42486036,False,False,True
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Scratch,로잉머신,기구,0.9976688,True,True,False
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.5529499,False,True,False
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.8424594,False,False,True
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.9661502,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.9155621,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.89599365,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.99456906,True,True,False
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.6969936,False,False,True
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.6696839,False,True,False
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,기구,A,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.61732227,False,False,True
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.93791264,False,False,True
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.99331737,True,True,False
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.89125776,False,False,True
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.83512986,True,True,False
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.99803835,True,True,False
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9183758,True,True,False
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.61935544,True,True,False
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.5078056,False,False,True
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.9933693,False,False,True
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.3972039,True,True,False
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.45788825,False,True,False
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,딥스,기구,0.6338879,False,False,True
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.39859164,False,False,True
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.5308724,True,True,False
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.49364644,False,False,True
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9320802,True,True,False
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.7102106,False,False,True
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.5012873,False,False,True
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.38707316,True,True,False
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.98575926,False,False,True
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.99660707,True,True,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.53539485,False,False,True
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9669111,False,True,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.89094615,False,False,True
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9331411,False,True,False
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.7192627,False,False,True
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9030904,False,False,True
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.8433993,True,True,False
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.73445636,False,False,True
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Scratch,로잉머신,기구,0.9999864,True,True,False
+fitness_50b3142797008179a6d4974a,딥스,3,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9669867,False,False,True
+fitness_50b3142797008179a6d4974a,딥스,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.97214127,False,False,True
+fitness_50b3142797008179a6d4974a,딥스,3,기구,기구,A,대조(같은 그룹 배경),Scratch,딥스,기구,0.99862313,True,True,False
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.8906266,False,False,True
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9987853,False,False,True
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.9995716,True,True,False
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.6865681,False,False,True
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.45913744,False,True,False
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9977864,False,False,True
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.8675279,True,True,False
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.87914395,False,False,True
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,기구,A,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.9999229,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,딥스,기구,0.9385006,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.503977,False,False,True
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,기구,B,대조(같은 그룹 배경),Scratch,딥스,기구,0.99999976,True,True,False
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.41931242,False,False,True
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9765771,False,False,True
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.9956201,True,True,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.99999905,True,True,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.65398145,False,False,True
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.996167,True,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.9999963,True,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.6637985,False,False,True
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9430035,False,False,True
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.7668149,True,True,False
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.5588131,False,False,True
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.9990958,False,False,True
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.7380466,False,False,True
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.5021774,False,False,True
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,기구,E,대조(같은 그룹 배경),Scratch,로잉머신,기구,0.9886291,True,True,False
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.63762903,False,False,True
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.79816926,True,True,False
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.75972563,False,False,True
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.8794248,True,True,False
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.8201957,False,False,True
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.8269452,False,False,True
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.8545541,False,False,True
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.973238,False,False,True
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,기구,D,대조(같은 그룹 배경),Scratch,딥스,기구,0.9999988,True,True,False
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.5610562,True,True,False
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.61546975,False,False,True
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.9822289,True,True,False
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.82407635,False,False,True
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.4228296,True,True,False
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.7124478,False,False,True
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.38178065,True,True,False
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.96790665,True,True,False
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.53733563,False,False,True
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.6450824,False,False,False
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.90921515,True,True,False
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,기구,C,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.9978211,False,False,True
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.72280055,False,False,True
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.8327155,False,True,False
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.99983084,False,False,True
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.8856691,False,False,True
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9878099,False,True,False
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.6339803,False,False,True
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.5505958,False,True,False
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.6545125,False,False,True
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.8536855,False,False,True
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.77606803,False,False,True
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.98802793,True,True,False
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.62685865,False,False,True
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.6570568,False,False,True
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.52757525,True,True,False
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.8576002,False,False,True
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.999985,True,True,False
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.5467429,False,False,True
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.4502163,False,False,True
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.4286102,False,False,False
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.8429439,False,True,False
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.9789195,False,False,True
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.88991445,False,False,True
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.6108713,True,True,False
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.999124,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.94733244,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.54876107,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.8614522,True,True,False
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.99902296,False,True,False
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9222287,False,False,True
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,기구,D,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.2610594,False,False,False
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.8774172,False,False,True
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.991413,False,False,True
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Scratch,딥스,기구,0.9688428,False,True,False
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.682693,False,False,True
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.39095044,False,True,False
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.970014,False,False,True
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.92842126,True,True,False
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9314321,False,False,True
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.9574228,False,False,True
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.89338773,False,True,False
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.43437368,False,False,True
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.99799937,False,False,True
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9755269,True,True,False
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.96258605,False,False,True
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.9602642,False,False,True
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.37561607,False,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9650714,False,False,True
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.97775316,False,False,True
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.9771992,False,False,True
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.99981576,True,True,False
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.84706473,False,False,True
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.5389353,False,True,False
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9205012,False,False,True
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.9980787,True,True,False
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.99979085,True,True,False
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.8089413,False,False,True
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.9833951,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.99241924,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.6214205,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.97034454,True,True,False
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.99153554,False,False,True
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9955936,False,False,True
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,기구,D,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.98634315,False,True,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.99997985,True,True,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.8962753,False,False,True
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.984171,True,True,False
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.95507556,False,False,True
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.72507584,False,False,True
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,기구,D,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.97257924,True,True,False
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.90897995,False,False,True
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9697911,False,False,True
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,기구,D,대조(같은 그룹 배경),Scratch,딥스,기구,0.9999982,True,True,False
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.43460822,False,False,True
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.96664965,False,True,False
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.8103503,False,True,False
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.9980444,True,True,False
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.909725,False,False,True
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,기구,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.52458674,False,False,False
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9957041,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9477415,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,기구,A,대조(같은 그룹 배경),Scratch,딥스,기구,0.88036036,True,True,False
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.62376034,False,True,False
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9438496,False,False,True
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.9464875,False,False,True
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.669875,False,False,False
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.85780984,True,True,False
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9531468,False,False,True
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.972137,False,False,True
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9980895,True,True,False
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.89754623,False,False,True
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.3907885,False,False,True
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.98951495,True,True,False
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,기구,D,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9858045,False,False,True
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.93824655,False,False,True
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.98620284,True,True,False
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.98405486,False,False,True
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.6446084,False,False,True
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9999912,True,True,False
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,기구,D,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.99999464,False,False,True
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.7586043,False,True,False
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 로우,바벨/덤벨,0.5602412,False,True,False
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.9104538,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.66973907,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.7078846,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.99968684,True,True,False
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9584216,False,False,True
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.8544708,False,False,True
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,기구,E,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.8796855,False,True,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.40836468,False,False,True
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.4933629,False,True,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.9599069,False,False,True
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.96854335,False,False,True
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.8983774,False,False,True
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Scratch,로잉머신,기구,0.99864954,True,True,False
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.7833001,False,False,True
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9985715,True,True,False
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.96859854,False,False,True
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.6870566,False,True,False
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.81793994,False,False,True
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,기구,A,교체(다른 그룹 배경),Scratch,딥스,기구,0.9238888,False,False,True
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.88563603,False,False,True
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9737412,False,False,True
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,기구,D,대조(같은 그룹 배경),Scratch,딥스,기구,0.99999845,True,True,False
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.84651715,False,False,True
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9073093,False,False,True
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Scratch,딥스,기구,0.9763892,False,True,False
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.3388041,True,True,False
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.99960524,True,True,False
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),Scratch,딥스,기구,0.6428527,False,False,True
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.9617475,True,True,False
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9848856,False,False,True
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.9999211,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9581779,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9940513,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,기구,D,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.99991024,True,True,False
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.9880817,False,False,True
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.9831955,False,False,True
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.99203885,True,True,False
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9617924,False,True,False
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9991392,False,True,False
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.7802015,False,True,False
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.5972463,True,True,False
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.99186134,True,True,False
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.69075996,True,True,False
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,맨몸 운동,B,교체(다른 그룹 배경),Scratch,딥스,기구,0.7792855,True,True,False
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.7527924,False,False,True
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,기구,B,대조(같은 그룹 배경),Scratch,딥스,기구,0.9999988,True,True,False
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,맨몸 운동,D,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.9936487,False,False,True
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,바벨/덤벨,D,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.99973196,False,False,True
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,기구,D,대조(같은 그룹 배경),Scratch,로잉머신,기구,0.99782526,True,True,False
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.97921264,False,False,True
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.99008244,False,False,True
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,기구,E,대조(같은 그룹 배경),Scratch,케이블 크런치,기구,0.9542196,True,True,False
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.8730177,True,True,False
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.5675609,False,False,True
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.5632058,False,False,True
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.83089906,False,False,True
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9527214,True,True,False
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.98139775,False,False,True
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.97432613,False,True,False
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.99605775,False,False,True
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.83580595,False,False,True
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,바이시클 크런치,맨몸 운동,0.7103257,False,True,False
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.95450056,False,False,True
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.52883667,False,False,True
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.5860714,False,False,True
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9950047,True,True,False
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.91239065,False,False,True
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.7609004,False,False,True
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.9700513,False,False,True
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,기구,E,대조(같은 그룹 배경),Scratch,로잉머신,기구,0.9475441,True,True,False
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.56587523,False,False,True
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.7719643,False,False,True
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Scratch,딥스,기구,0.93713045,False,True,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Scratch,랫풀 다운,기구,0.71037865,False,False,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.97566354,True,True,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Scratch,케이블 크런치,기구,0.6212808,False,False,True
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.99999785,True,True,False
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,덤벨 벤트오버 로우,바벨/덤벨,0.91726935,False,False,True
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,니푸쉬업,맨몸 운동,0.5118472,True,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.76500225,False,False,True
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.97769266,True,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.5052015,True,True,False
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,맨몸 운동,E,교체(다른 그룹 배경),Scratch,라잉 레그 레이즈,맨몸 운동,0.97389394,False,False,True
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),Scratch,바벨 런지,바벨/덤벨,0.87161607,False,False,True
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,기구,E,대조(같은 그룹 배경),Scratch,랫풀 다운,기구,0.955597,False,True,False
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Scratch,Y - Exercise,맨몸 운동,0.44234058,True,True,False
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Scratch,바벨 데드리프트,바벨/덤벨,0.9002451,False,False,True
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Scratch,로잉머신,기구,0.9327883,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.46370524,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.49894246,False,False,True
+fitness_027c0eb568d57dd5d1743769,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.9839458,True,True,False
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.51689816,False,True,False
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.5403621,False,False,True
+fitness_0945202ed7a8dff335d1fee4,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.5005966,False,False,True
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.8904923,False,False,True
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.516335,False,False,True
+fitness_0b143c91ca552e9c5a8f72aa,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.94929,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.9988682,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.9357619,True,True,False
+fitness_0bb0b8b7bcbdb3a6235a67ed,딥스,3,기구,기구,C,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.99997914,True,True,False
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.5096616,False,False,True
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.38373825,False,True,False
+fitness_0cea39cf3eacdf5b5c9013da,덤벨 벤트오버 로우,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.5361797,False,False,True
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.68512625,True,True,False
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.7805443,False,False,True
+fitness_0e1155a039470dca7063c6a6,Y - Exercise,0,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.5421296,False,False,True
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.80287755,True,True,False
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.55336714,False,False,False
+fitness_0e28ae316c2319ca2d613bcc,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.85749996,False,False,True
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.5690472,False,False,False
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.5270859,True,True,False
+fitness_0fe781a59c66e43242c5aae5,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.82729757,False,False,True
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.5396181,True,True,False
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.687244,False,False,True
+fitness_10c0696b941c90dc56623e27,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.8313267,False,False,True
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.9670245,True,True,False
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.49383044,False,False,True
+fitness_128791c4f1f6ae2207006ba2,바이시클 크런치,10,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.9246074,False,False,True
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.6731108,True,True,False
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.8241594,False,False,True
+fitness_12bb659bcb2bb150846a107f,랫풀 다운,5,기구,기구,C,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.99904805,True,True,False
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.80534655,True,True,False
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.6024318,False,False,False
+fitness_1328c6ecc9697549f77e3163,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.98871607,False,False,True
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.37781602,False,False,False
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.4072483,False,True,False
+fitness_14215169c1537790a713abf8,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.48634213,False,False,True
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.6415459,False,True,False
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.8292534,False,False,True
+fitness_16a8e459d8ecc8c13209e41f,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.87738276,False,False,True
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.6723876,False,True,False
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.42052853,False,False,True
+fitness_1f9c9d1360ff688b16ccc748,Y - Exercise,0,맨몸 운동,기구,D,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.89711785,False,False,True
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.8824289,True,True,False
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.41887316,False,False,True
+fitness_1fc1eeeb26b3083c9c73d779,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.63852614,False,False,True
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.6691441,True,True,False
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.42039403,False,False,True
+fitness_2065d084a26007b5e5b9cc83,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.5854107,False,False,True
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.88470393,False,False,True
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.47925305,False,True,False
+fitness_26168cd4f74f9a4116dbb9a0,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.78995997,False,False,True
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.9767379,True,True,False
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.5347844,False,False,True
+fitness_289f13c2fb90df9c9d8e325e,라잉 레그 레이즈,4,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.6989297,False,False,True
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5173169,False,False,True
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.42252684,False,False,True
+fitness_29b7334f6a238e6be71a33f6,케이블 크런치,11,기구,기구,C,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.7727188,False,True,False
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.9318628,True,True,False
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.5098306,False,False,True
+fitness_2b1f2acd117369a309652d80,니푸쉬업,1,맨몸 운동,기구,D,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.59533036,False,False,True
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.9542368,True,True,False
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.6158257,False,False,True
+fitness_2bf6f9965c60a7a5b583900a,Y - Exercise,0,맨몸 운동,기구,D,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.5221233,False,False,True
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.5260443,False,False,True
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Feature Extraction,바벨 로우,바벨/덤벨,0.43177503,False,True,False
+fitness_2c7b3ae8b2d542c437b5c5f3,바벨 데드리프트,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.9593068,False,False,True
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.8190114,True,True,False
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.20805393,False,False,True
+fitness_2cce2ca009446933139ae246,Y - Exercise,0,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.45239362,False,False,True
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.49147245,False,False,True
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.5133128,False,False,True
+fitness_2d67392fc8410fc4204fdc1d,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.92248476,True,True,False
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.79420036,True,True,False
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.90049696,True,True,False
+fitness_2d9740c93d474db0aede05c0,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.99813664,True,True,False
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.6367461,True,True,False
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.9766331,True,True,False
+fitness_2f66fdd26528c004bce3a32a,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.9966635,True,True,False
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.96479225,False,True,False
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.43010354,False,False,True
+fitness_30b028f933bd077c71dfc885,니푸쉬업,1,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.6957999,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.4207091,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.4283166,False,False,True
+fitness_34fed8d8d44086fe028854cc,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.94716984,True,True,False
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.618608,False,False,True
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.47723392,False,True,False
+fitness_36391d55eaa5cec0d51a6b50,바벨 로우,9,바벨/덤벨,기구,A,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.4905453,False,False,True
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.3869184,False,False,False
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.661734,True,True,False
+fitness_38f4685f5880568e18f8dfd1,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.59683406,False,False,True
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.43066216,False,False,True
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.75362086,True,True,False
+fitness_3b048ce475dc06fe8e54ec48,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.68644935,False,False,True
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.8349609,True,True,False
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.43949363,False,False,True
+fitness_3d04d2868731fcf8c472a719,라잉 레그 레이즈,4,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.8593656,False,False,True
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.35778284,False,False,True
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.43394402,False,True,False
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,9,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.6786171,False,False,True
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5629746,False,False,True
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.74503034,True,True,False
+fitness_3e9a8118682d4d05644438f4,바벨 데드리프트,7,바벨/덤벨,기구,D,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.451171,False,False,True
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.89271003,True,True,False
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.33367506,False,False,True
+fitness_418d4985d7914fd8c0c6c4ed,라잉 레그 레이즈,4,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.91759926,False,False,True
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.6063018,True,True,False
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.62200946,False,False,True
+fitness_4517cd6f9e2710e70abc53c9,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.7552556,True,True,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.38091263,False,False,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.4409544,False,True,False
+fitness_4b47f96f163a398a71871825,덤벨 벤트오버 로우,2,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.48619154,False,False,True
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.63259864,True,True,False
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.4481069,False,False,False
+fitness_4cac66d32037230d7b91f7fb,바이시클 크런치,10,맨몸 운동,기구,D,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.98511076,False,False,True
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.9828615,True,True,False
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.96774185,True,True,False
+fitness_4f011dbe41ac3c4630b760ff,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.99975175,True,True,False
+fitness_50b3142797008179a6d4974a,딥스,3,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.60406166,False,False,True
+fitness_50b3142797008179a6d4974a,딥스,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.7035054,False,False,True
+fitness_50b3142797008179a6d4974a,딥스,3,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.9582113,True,True,False
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.41030923,False,False,True
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.58622503,False,False,True
+fitness_5281a6668733b93553f4bbff,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.84727687,True,True,False
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.35051006,False,False,False
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.42137724,False,True,False
+fitness_53bc77108fcae418c74516a3,바벨 런지,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.58319,False,False,True
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.9071223,True,True,False
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.68656695,True,True,False
+fitness_5a67a1eabbb48370e1396a73,랫풀 다운,5,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.8929865,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.9752178,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.98688495,True,True,False
+fitness_5a6c5774a7292c161a2259a1,딥스,3,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.9986902,True,True,False
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.56680346,False,False,True
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.45872888,False,False,True
+fitness_5bacd3d1ce846419c79f9bd1,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.97804457,True,True,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.9984308,True,True,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.39223912,False,False,False
+fitness_5d004d8eb79d18dc21ba0712,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.42740262,False,False,True
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.99846965,True,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.4873257,True,True,False
+fitness_5ec7071a2692c9beb6d1ae2e,니푸쉬업,1,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.57020843,False,False,True
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.7908733,True,True,False
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.44426903,False,False,True
+fitness_5f20b94de02b8ea08f96dade,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.53835994,False,False,True
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.7351902,True,True,False
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.80375457,True,True,False
+fitness_5f38fccb86c03c6513bea21b,로잉머신,6,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.9919349,True,True,False
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.3634233,False,False,True
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.6201719,True,True,False
+fitness_6197ea32676696be54725b6c,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.6154859,False,False,True
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.55999595,True,True,False
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.39207798,False,False,True
+fitness_6702227cc90e4ff230c314c7,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.6038005,False,False,True
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.9937534,True,True,False
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.8131266,False,False,True
+fitness_6a10503133934e5d5db7f390,딥스,3,기구,기구,D,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.99692863,True,True,False
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.5957893,True,True,False
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.5208806,False,False,True
+fitness_6c58176f06b2de6f63e49f82,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.72894716,True,True,False
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.608233,False,False,True
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.39577955,False,True,False
+fitness_6d8939d132d463891fd348ae,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.80431616,False,False,True
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5827471,False,False,True
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.6400446,False,True,False
+fitness_703278fa1b8bba415b118990,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.71735257,False,False,True
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5688658,False,False,True
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.45526683,False,True,False
+fitness_70b135c717691dca1bf73679,바벨 로우,9,바벨/덤벨,기구,C,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.90875536,False,False,True
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.4095395,False,False,True
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.42937058,True,True,False
+fitness_74a4a9d567116777de93f9fa,바벨 런지,8,바벨/덤벨,기구,A,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.5453521,False,False,True
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.68840396,False,False,True
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.47278857,False,True,False
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.5396702,False,False,True
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.6146387,False,True,False
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.73174655,False,False,False
+fitness_78762c3ee6d75ebd1e7d951b,바이시클 크런치,10,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.35091907,False,False,True
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.49555063,False,False,True
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.35662952,True,True,False
+fitness_804a2363fa62100d47df81e4,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.38326046,False,False,True
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.63696164,False,False,True
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.7160895,False,True,False
+fitness_80c305501f18ebdd649799d3,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.7844267,False,False,True
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.95133126,True,True,False
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.23333877,False,False,True
+fitness_85d4cd439b771bc23f75d206,Y - Exercise,0,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.7105179,False,False,True
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.3473626,False,False,True
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.5721308,False,True,False
+fitness_8795e158a7e9955fb2b6bb51,덤벨 벤트오버 로우,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.47938535,False,False,True
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.68116564,False,False,True
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.5263461,False,True,False
+fitness_87af713c17298418b82593fc,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.66446435,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.6232056,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.5465974,False,False,True
+fitness_8d5dcb056f4e748b8db86a39,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.9119566,True,True,False
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,맨몸 운동,D,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.51902187,False,True,False
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.54211247,False,False,True
+fitness_8ea41dfbaffb828a87cccfbc,니푸쉬업,1,맨몸 운동,기구,D,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.8483592,False,False,True
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.4419508,False,True,False
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.7292694,False,False,True
+fitness_96f8952755f0347c32b2592b,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.77816004,True,True,False
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5285777,False,False,True
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.46913984,True,True,False
+fitness_9bd45f7d005e0a7e0293242a,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.50498,False,False,True
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.5030042,False,True,False
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.33624536,False,False,True
+fitness_9d284a32527ff927a6a6404c,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.4882896,False,False,True
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.9591783,False,True,False
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.75587755,False,False,False
+fitness_9d41600cdebecff73d7aacdb,니푸쉬업,1,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.5901685,False,False,True
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.5931624,False,True,False
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.5580216,False,False,True
+fitness_9eb6994dad12f4d36e370044,라잉 레그 레이즈,4,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.49063233,False,False,True
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.7659968,False,True,False
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.6449401,False,False,True
+fitness_9fee9bba3df4c80b6cfd6c4f,Y - Exercise,0,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.41626602,False,False,True
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.75438994,False,False,True
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.43195102,True,True,False
+fitness_a17cbbf37081e62f44414b65,바벨 런지,8,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.6814694,False,False,True
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.507391,False,True,False
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.69169515,False,False,True
+fitness_a1fdc73d6faf7c281df75dbc,케이블 크런치,11,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.71028805,True,True,False
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.791922,True,True,False
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.45630416,False,False,True
+fitness_a2b8886e78a18629a495c6a4,라잉 레그 레이즈,4,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.39712748,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.43047816,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.5027207,False,False,True
+fitness_a7fa27acbe39251a5d0ca0ab,케이블 크런치,11,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.9429692,True,True,False
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.60273916,False,False,True
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.3477272,False,False,True
+fitness_a8900a2e23446b82dc6f7f77,케이블 크런치,11,기구,기구,D,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.44428232,False,True,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.99893516,True,True,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.83947,False,False,False
+fitness_a8a72bf842c7e108ec039e62,니푸쉬업,1,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.4509809,True,True,False
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.60105675,False,False,True
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.3588716,False,False,True
+fitness_a8e20c22ab8fea6354f187d0,랫풀 다운,5,기구,기구,D,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.9806167,True,True,False
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.96288687,True,True,False
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.63923615,False,False,True
+fitness_af53de1c65f6dc326d3b979f,딥스,3,기구,기구,D,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.998877,True,True,False
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.45176318,False,False,True
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.5066143,False,True,False
+fitness_b0320631e1da8c736781b9af,바벨 로우,9,바벨/덤벨,기구,D,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.5964659,False,False,True
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,맨몸 운동,B,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.6697894,True,True,False
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.39973643,False,False,True
+fitness_b48d944c9afba0fc2bfcaed6,바이시클 크런치,10,맨몸 운동,기구,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.5353468,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5064898,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.8274521,False,False,True
+fitness_bb28257853f7fd34a51738f4,딥스,3,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.983266,True,True,False
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.576187,False,True,False
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.90123993,False,False,True
+fitness_c0c5baae0ba506ff8288d84f,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.9033199,False,False,True
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.35066548,False,False,True
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.4580576,True,True,False
+fitness_c13c980390b4960646a57be5,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.4723029,False,False,True
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.706296,False,False,True
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.57973045,True,True,False
+fitness_c620f06b573da6d62e2d3926,바벨 데드리프트,7,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.5264523,False,False,True
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.46996012,False,False,True
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.42630717,False,True,False
+fitness_c6d6ac1e5132f5aba3f07143,덤벨 벤트오버 로우,2,바벨/덤벨,기구,D,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.33158702,False,False,True
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.7911747,False,False,True
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,A,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.38193673,False,True,False
+fitness_c833684f2ae275033086acf6,덤벨 벤트오버 로우,2,바벨/덤벨,기구,A,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.53046954,False,False,True
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.36246812,False,False,True
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,바벨/덤벨,D,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.9494445,True,True,False
+fitness_ce8bfbebed75dd4b879adbc5,바벨 런지,8,바벨/덤벨,기구,D,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.7862219,False,False,True
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.74764043,False,False,True
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.6724841,False,True,False
+fitness_cf78e831401c32ce7a1e71fa,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.5448166,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.84789145,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.5540939,False,False,True
+fitness_d1f10c49120010f0505e6161,랫풀 다운,5,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.9254461,True,True,False
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.8112065,False,False,True
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.6606183,False,False,True
+fitness_d2fd29891bad82d4a483978a,딥스,3,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.9762607,True,True,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.26657572,False,False,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.36402366,True,True,False
+fitness_d44492c71512208561581821,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.90576416,False,False,True
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.69629043,True,True,False
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.94598085,True,True,False
+fitness_d44d7a61f47e014a80fe88e1,로잉머신,6,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.99721515,True,True,False
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.54167664,False,False,True
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,바벨/덤벨,E,대조(같은 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.9357156,True,True,False
+fitness_d4cafc5559b0707523bf8d51,바벨 런지,8,바벨/덤벨,기구,E,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.53540343,False,False,True
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,맨몸 운동,A,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.69907826,False,True,False
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.5789773,False,False,True
+fitness_d6a760f9b31c14114327c944,니푸쉬업,1,맨몸 운동,기구,A,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.8389156,False,False,True
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.98881465,True,True,False
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.7888247,False,False,True
+fitness_d847f7ceac50b8bbde5e37f9,딥스,3,기구,기구,D,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.99224114,True,True,False
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.5167539,False,False,True
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.60322255,False,False,True
+fitness_db19a3d0d0107930b16837c4,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.7985262,True,True,False
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.2755261,False,False,True
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.58315194,True,True,False
+fitness_db19b8243d64ce74715be1a3,덤벨 벤트오버 로우,2,바벨/덤벨,기구,C,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.56269467,False,False,True
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.60566944,False,True,False
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.64813274,False,False,True
+fitness_e0a04ab47d05653967c1132b,바이시클 크런치,10,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.95028484,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.42341128,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.32203466,False,False,True
+fitness_e0abfa42936356f194ac7cf7,랫풀 다운,5,기구,기구,D,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.9947448,True,True,False
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.68422836,False,False,True
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,바벨 런지,바벨/덤벨,0.5325564,False,False,True
+fitness_e165797e5e00ae8303fb763b,랫풀 다운,5,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,랫풀 다운,기구,0.8962887,True,True,False
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5607295,False,False,True
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.74252987,False,True,False
+fitness_e66f5742686d0e35c4f68451,바벨 로우,9,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.91761684,False,False,True
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.6024029,False,False,True
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.8566979,True,True,False
+fitness_e74650115b9d38fe80f6c785,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,케이블 크런치,기구,0.63068247,False,False,True
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.91263723,True,True,False
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,바벨/덤벨,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.9314383,True,True,False
+fitness_e96d1929fc059f0d852790a2,딥스,3,기구,기구,B,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.9865443,True,True,False
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,맨몸 운동,D,교체(다른 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.5104733,False,False,True
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,바벨/덤벨,D,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.7530449,False,False,True
+fitness_e9a02b73f004b5a574cc6cb9,로잉머신,6,기구,기구,D,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.9994281,True,True,False
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.60119385,False,False,True
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.61021966,False,False,True
+fitness_ee7d88beecc444ad615e6e2d,케이블 크런치,11,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,케이블 크런치,기구,0.9432145,True,True,False
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.85206795,True,True,False
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.45191875,False,False,True
+fitness_f3ee46870a5b3da2dbd72220,라잉 레그 레이즈,4,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.8783423,False,False,True
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5744311,False,False,True
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.47851738,False,True,False
+fitness_f55ad23315e34fa13e4c2525,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.82276666,False,False,True
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,맨몸 운동,E,대조(같은 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.6359443,True,True,False
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.47212908,False,False,True
+fitness_f642a1bd69838ae6e42c40ce,바이시클 크런치,10,맨몸 운동,기구,E,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.53533375,False,False,True
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.6072066,True,True,False
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.7976545,False,False,True
+fitness_f7d2f91d591ac38ef70e64e1,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.9092176,False,False,True
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.5158422,False,False,True
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.46402717,True,True,False
+fitness_f9e8801d0e055c352a7b42ba,덤벨 벤트오버 로우,2,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,딥스,기구,0.6977622,False,False,True
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.8182792,True,True,False
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.79939896,True,True,False
+fitness_fa5053ddca5d610cbbef17fc,로잉머신,6,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.99659866,True,True,False
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,맨몸 운동,A,교체(다른 그룹 배경),Feature Extraction,바이시클 크런치,맨몸 운동,0.6837019,False,False,True
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,바벨/덤벨,A,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.69158864,False,False,True
+fitness_fbcdb1b7659f0fd3820361e2,로잉머신,6,기구,기구,A,대조(같은 그룹 배경),Feature Extraction,로잉머신,기구,0.5543778,True,True,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,맨몸 운동,C,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.4064341,False,False,True
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,바벨/덤벨,C,대조(같은 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.33340245,False,True,False
+fitness_fc64d53be68a153120ef923f,바벨 런지,8,바벨/덤벨,기구,C,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.8301413,False,False,True
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,니푸쉬업,맨몸 운동,0.9826246,True,True,False
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.41412145,False,False,True
+fitness_fcc02038591b3cfbf4310bef,니푸쉬업,1,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.54653984,False,False,True
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,맨몸 운동,B,교체(다른 그룹 배경),Feature Extraction,Y - Exercise,맨몸 운동,0.8082397,False,False,True
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,바벨/덤벨,B,대조(같은 그룹 배경),Feature Extraction,바벨 로우,바벨/덤벨,0.43493766,False,True,False
+fitness_fd1fa56a0c3c68708a0b68b6,바벨 데드리프트,7,바벨/덤벨,기구,B,교체(다른 그룹 배경),Feature Extraction,랫풀 다운,기구,0.26970008,False,False,True
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,맨몸 운동,E,교체(다른 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.8310745,False,False,True
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,바벨/덤벨,E,교체(다른 그룹 배경),Feature Extraction,덤벨 벤트오버 로우,바벨/덤벨,0.696081,False,False,True
+fitness_fd4059c44ab322992a9c6f1d,딥스,3,기구,기구,E,대조(같은 그룹 배경),Feature Extraction,딥스,기구,0.93134403,True,True,False
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,맨몸 운동,C,대조(같은 그룹 배경),Feature Extraction,라잉 레그 레이즈,맨몸 운동,0.6728389,False,True,False
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,바벨/덤벨,C,교체(다른 그룹 배경),Feature Extraction,바벨 데드리프트,바벨/덤벨,0.81518394,False,False,True
+fitness_fdd87d5da8d348e12a5085eb,Y - Exercise,0,맨몸 운동,기구,C,교체(다른 그룹 배경),Feature Extraction,로잉머신,기구,0.90606236,False,False,True

@@ -1,0 +1,48 @@
+﻿모델,실제,흑백 예측,건수
+Feature Extraction,바벨 데드리프트,덤벨 벤트오버 로우,45
+Feature Extraction,Y - Exercise,라잉 레그 레이즈,29
+Feature Extraction,바벨 런지,덤벨 벤트오버 로우,29
+Feature Extraction,바이시클 크런치,라잉 레그 레이즈,13
+Feature Extraction,케이블 크런치,랫풀 다운,13
+Feature Extraction,라잉 레그 레이즈,바이시클 크런치,12
+Feature Extraction,바벨 데드리프트,바벨 런지,5
+Feature Extraction,바벨 런지,바벨 데드리프트,4
+Feature Extraction,바벨 데드리프트,바벨 로우,1
+Feature Extraction,바벨 로우,덤벨 벤트오버 로우,1
+Full Fine-tuning,라잉 레그 레이즈,바이시클 크런치,98
+Full Fine-tuning,바벨 데드리프트,바벨 로우,47
+Full Fine-tuning,바벨 데드리프트,덤벨 벤트오버 로우,22
+Full Fine-tuning,덤벨 벤트오버 로우,바벨 로우,21
+Full Fine-tuning,바벨 로우,덤벨 벤트오버 로우,17
+Full Fine-tuning,딥스,케이블 크런치,16
+Full Fine-tuning,Y - Exercise,바이시클 크런치,14
+Full Fine-tuning,바벨 런지,덤벨 벤트오버 로우,12
+Full Fine-tuning,니푸쉬업,바이시클 크런치,7
+Full Fine-tuning,딥스,로잉머신,7
+Full Fine-tuning,덤벨 벤트오버 로우,바벨 데드리프트,6
+Full Fine-tuning,바벨 런지,바벨 로우,4
+Full Fine-tuning,랫풀 다운,케이블 크런치,3
+Full Fine-tuning,바벨 런지,바벨 데드리프트,3
+Full Fine-tuning,딥스,덤벨 벤트오버 로우,1
+Full Fine-tuning,딥스,랫풀 다운,1
+Full Fine-tuning,바벨 런지,케이블 크런치,1
+Full Fine-tuning,바벨 로우,로잉머신,1
+Scratch,덤벨 벤트오버 로우,바벨 데드리프트,31
+Scratch,바벨 런지,바벨 데드리프트,28
+Scratch,딥스,로잉머신,18
+Scratch,라잉 레그 레이즈,바이시클 크런치,15
+Scratch,덤벨 벤트오버 로우,바벨 로우,14
+Scratch,딥스,랫풀 다운,10
+Scratch,바이시클 크런치,라잉 레그 레이즈,8
+Scratch,바벨 로우,바벨 데드리프트,6
+Scratch,라잉 레그 레이즈,니푸쉬업,5
+Scratch,바벨 런지,바벨 로우,4
+Scratch,Y - Exercise,바이시클 크런치,2
+Scratch,덤벨 벤트오버 로우,바벨 런지,2
+Scratch,Y - Exercise,라잉 레그 레이즈,1
+Scratch,딥스,케이블 크런치,1
+Scratch,라잉 레그 레이즈,Y - Exercise,1
+Scratch,바벨 데드리프트,덤벨 벤트오버 로우,1
+Scratch,바벨 데드리프트,바벨 로우,1
+Scratch,바벨 로우,바벨 런지,1
+Scratch,바이시클 크런치,Y - Exercise,1

@@ -1,0 +1,44 @@
+﻿image_id,true_name,person_id,clip_id,camera,frame_no,image_path,예측_Scratch,예측_Feature Extraction,예측_Full Fine-tuning
+fitness_0379b4948255bc8122c61de5,바벨 로우,Z23,clip_a68ba561065e73815f704b33,D,3,images/val/fitness_0379b4948255bc8122c61de5.jpg,바벨 데드리프트,바벨 데드리프트,바벨 데드리프트
+fitness_14215169c1537790a713abf8,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,B,31,images/val/fitness_14215169c1537790a713abf8.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_154b3be07feea8c54799cf3b,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,A,31,images/val/fitness_154b3be07feea8c54799cf3b.jpg,덤벨 벤트오버 로우,덤벨 벤트오버 로우,바벨 로우
+fitness_164a253c358da44e342ddb98,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,E,1,images/val/fitness_164a253c358da44e342ddb98.jpg,바벨 데드리프트,바벨 데드리프트,바벨 로우
+fitness_16dc72cf9a78dd6c139feed0,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,B,11,images/val/fitness_16dc72cf9a78dd6c139feed0.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_17928a31ff38a00263fc15a6,바벨 로우,Z23,clip_a68ba561065e73815f704b33,C,19,images/val/fitness_17928a31ff38a00263fc15a6.jpg,바벨 데드리프트,바벨 데드리프트,바벨 데드리프트
+fitness_22afb0eecf8f875cd34a33f6,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,A,31,images/val/fitness_22afb0eecf8f875cd34a33f6.jpg,바벨 런지,바벨 런지,덤벨 벤트오버 로우
+fitness_2423096ac38243bc1a74d661,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,E,19,images/val/fitness_2423096ac38243bc1a74d661.jpg,바벨 런지,바벨 데드리프트,바벨 로우
+fitness_252738ef3e39dd47705c13bd,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,A,11,images/val/fitness_252738ef3e39dd47705c13bd.jpg,덤벨 벤트오버 로우,바벨 런지,덤벨 벤트오버 로우
+fitness_2892895ed1f29becc083dec6,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,D,11,images/val/fitness_2892895ed1f29becc083dec6.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_321438d9b8f9e6a498c220a4,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,A,13,images/val/fitness_321438d9b8f9e6a498c220a4.jpg,덤벨 벤트오버 로우,바벨 런지,바벨 로우
+fitness_33e2812df1e03026e1679956,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,A,19,images/val/fitness_33e2812df1e03026e1679956.jpg,바벨 로우,바벨 런지,바벨 로우
+fitness_35871a64b37e1c2b289bfb2f,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,A,11,images/val/fitness_35871a64b37e1c2b289bfb2f.jpg,바벨 런지,바벨 런지,바벨 런지
+fitness_3dcca45fb5a3950ba8b03854,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,E,31,images/val/fitness_3dcca45fb5a3950ba8b03854.jpg,덤벨 벤트오버 로우,바벨 데드리프트,덤벨 벤트오버 로우
+fitness_446a8f9132e2c855d264f9b5,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,B,1,images/val/fitness_446a8f9132e2c855d264f9b5.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_505baeb273871b7ba8acca48,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,C,11,images/val/fitness_505baeb273871b7ba8acca48.jpg,덤벨 벤트오버 로우,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_53803c2138c0ce36c613c4af,바벨 로우,Z23,clip_a68ba561065e73815f704b33,A,27,images/val/fitness_53803c2138c0ce36c613c4af.jpg,바벨 런지,바벨 런지,덤벨 벤트오버 로우
+fitness_554e1211a2660962c3d925ea,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,D,1,images/val/fitness_554e1211a2660962c3d925ea.jpg,라잉 레그 레이즈,라잉 레그 레이즈,라잉 레그 레이즈
+fitness_5a07515bf77b817ed44e1f6d,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,E,1,images/val/fitness_5a07515bf77b817ed44e1f6d.jpg,바벨 데드리프트,바벨 데드리프트,바벨 데드리프트
+fitness_5eb0579db79abc4d6c488202,바벨 로우,Z23,clip_794731d524c333358c49a8f2,B,29,images/val/fitness_5eb0579db79abc4d6c488202.jpg,바벨 데드리프트,바벨 데드리프트,바벨 데드리프트
+fitness_6641cb902e8577e0e5464e35,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,B,31,images/val/fitness_6641cb902e8577e0e5464e35.jpg,바벨 로우,바벨 데드리프트,덤벨 벤트오버 로우
+fitness_66ebf68d9722fb960d9c4d22,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,C,11,images/val/fitness_66ebf68d9722fb960d9c4d22.jpg,바벨 데드리프트,바벨 데드리프트,바벨 데드리프트
+fitness_6fd8c7a83eb8e27b4942fdfb,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,B,31,images/val/fitness_6fd8c7a83eb8e27b4942fdfb.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_778cfd797f86603e6cf9ee15,바벨 로우,Z23,clip_a68ba561065e73815f704b33,D,19,images/val/fitness_778cfd797f86603e6cf9ee15.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_790cf7251cf0c9552f49729b,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,D,11,images/val/fitness_790cf7251cf0c9552f49729b.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_7f94ff9a873838b7a3102ed7,바벨 로우,Z23,clip_a68ba561065e73815f704b33,E,3,images/val/fitness_7f94ff9a873838b7a3102ed7.jpg,덤벨 벤트오버 로우,바벨 데드리프트,바벨 데드리프트
+fitness_83f3b159ec39ee14fd551af0,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,D,21,images/val/fitness_83f3b159ec39ee14fd551af0.jpg,라잉 레그 레이즈,라잉 레그 레이즈,라잉 레그 레이즈
+fitness_8b0550afe3c0a35162d37df2,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,A,1,images/val/fitness_8b0550afe3c0a35162d37df2.jpg,덤벨 벤트오버 로우,바벨 런지,덤벨 벤트오버 로우
+fitness_8c7df4d7c2ca432e071e1b72,바벨 로우,Z23,clip_794731d524c333358c49a8f2,B,3,images/val/fitness_8c7df4d7c2ca432e071e1b72.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_8fef91e03c5f710e2530872f,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,A,21,images/val/fitness_8fef91e03c5f710e2530872f.jpg,바벨 런지,바벨 런지,덤벨 벤트오버 로우
+fitness_94fbc4dd2e86bbaa263ea893,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,E,11,images/val/fitness_94fbc4dd2e86bbaa263ea893.jpg,바벨 데드리프트,바벨 데드리프트,바벨 데드리프트
+fitness_9b06f56e7a1055ca036fccb9,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,D,1,images/val/fitness_9b06f56e7a1055ca036fccb9.jpg,라잉 레그 레이즈,라잉 레그 레이즈,라잉 레그 레이즈
+fitness_9b4117268683565caf94485d,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,C,29,images/val/fitness_9b4117268683565caf94485d.jpg,바벨 로우,바벨 데드리프트,바벨 로우
+fitness_9c0a876f67f3507f1f76b2c5,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,C,19,images/val/fitness_9c0a876f67f3507f1f76b2c5.jpg,바벨 로우,바벨 런지,바벨 로우
+fitness_ada0b417532f93948eeee7c3,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,E,1,images/val/fitness_ada0b417532f93948eeee7c3.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_ae1dec45b1f396bea37ad8dd,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,A,31,images/val/fitness_ae1dec45b1f396bea37ad8dd.jpg,케이블 크런치,케이블 크런치,케이블 크런치
+fitness_b0320631e1da8c736781b9af,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,D,29,images/val/fitness_b0320631e1da8c736781b9af.jpg,바벨 데드리프트,바벨 데드리프트,바벨 데드리프트
+fitness_b9d8b186b3403376f6513bc1,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,E,21,images/val/fitness_b9d8b186b3403376f6513bc1.jpg,Y - Exercise,Y - Exercise,Y - Exercise
+fitness_c6257d1b5f75e6929eb29a64,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,E,21,images/val/fitness_c6257d1b5f75e6929eb29a64.jpg,덤벨 벤트오버 로우,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_e0f55b73f68bb229430d2174,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,B,1,images/val/fitness_e0f55b73f68bb229430d2174.jpg,바벨 데드리프트,덤벨 벤트오버 로우,바벨 데드리프트
+fitness_e2646a2c51d5c8bdfa1bbfd5,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,A,1,images/val/fitness_e2646a2c51d5c8bdfa1bbfd5.jpg,바벨 로우,바벨 런지,덤벨 벤트오버 로우
+fitness_e4e385fb2e830f391b99d108,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,A,31,images/val/fitness_e4e385fb2e830f391b99d108.jpg,덤벨 벤트오버 로우,바벨 런지,덤벨 벤트오버 로우
+fitness_f83b925fbea5ada28fb751b6,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,A,7,images/val/fitness_f83b925fbea5ada28fb751b6.jpg,덤벨 벤트오버 로우,바벨 런지,바벨 로우
