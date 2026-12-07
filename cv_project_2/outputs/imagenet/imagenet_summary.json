@@ -1,0 +1,28 @@
+{
+  "ImageNet 클래스 수": 1000,
+  "관련 클래스": [
+    "barbell",
+    "dumbbell",
+    "parallel bars",
+    "horizontal bar",
+    "balance beam",
+    "punching bag",
+    "sweatshirt",
+    "jersey",
+    "swimming trunks",
+    "maillot",
+    "running shoe",
+    "sock",
+    "jean",
+    "miniskirt",
+    "prayer rug",
+    "pole",
+    "chain"
+  ],
+  "샘플 이미지 수": 480,
+  "1순위 평균 확률": 0.5059488415718079,
+  "상위5에 관련 클래스 포함 비율": 0.9645833333333333,
+  "중심 분류 정확도(학습 없음)": 0.5916666666666667,
+  "중심 분류 Macro F1(학습 없음)": 0.5503315903632948,
+  "해석 안내": "1순위 확률이 낮고 예측이 운동과 무관한 사물이면 '사전학습 데이터와 다름'에 가깝습니다. 중심 분류 성능이 높으면 사전학습 특징만으로도 구분이 되므로 Feature Extraction 이 유리하고, 낮으면 백본까지 조정하는 Fine-tuning 이 필요하다는 가설의 근거가 됩니다."
+}

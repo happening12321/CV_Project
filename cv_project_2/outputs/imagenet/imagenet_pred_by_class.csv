@@ -1,0 +1,13 @@
+﻿운동,이미지 수,가장 많은 ImageNet 예측,1순위 평균 확률,관련 클래스 포함 비율
+Y - Exercise,40,"horizontal bar(42%), stretcher(18%), bow(10%)",0.3039375,0.875
+니푸쉬업,40,"barbell(25%), guillotine(20%), horizontal bar(20%)",0.330935,0.925
+덤벨 벤트오버 로우,40,"barbell(88%), prayer rug(5%), doormat(5%)",0.54834,1.0
+딥스,40,"barbell(75%), parallel bars(10%), swab(10%)",0.52726495,1.0
+라잉 레그 레이즈,40,"horizontal bar(45%), swing(15%), dumbbell(10%)",0.28416246,0.875
+랫풀 다운,40,"barbell(82%), stage(8%), submarine(2%)",0.5810075,1.0
+로잉머신,40,"barbell(98%), parallel bars(2%)",0.68734753,1.0
+바벨 데드리프트,40,"barbell(85%), doormat(5%), stage(2%)",0.6209775,1.0
+바벨 런지,40,"barbell(90%), stage(5%), prayer rug(5%)",0.6236325,1.0
+바벨 로우,40,"barbell(90%), prayer rug(5%), dumbbell(2%)",0.634125,1.0
+바이시클 크런치,40,"barbell(28%), horizontal bar(25%), swing(18%)",0.2864825,0.9
+케이블 크런치,40,"barbell(75%), forklift(12%), stage(5%)",0.6431325,1.0

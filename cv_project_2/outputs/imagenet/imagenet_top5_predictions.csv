@@ -1,0 +1,481 @@
+﻿이미지 ID,이미지 경로,분할,운동,카메라,예측 1,확률 1,예측 2,확률 2,예측 3,확률 3,예측 4,확률 4,예측 5,확률 5,관련 클래스 포함(상위5)
+fitness_ea7635b7afd5ddbd445fb158,images/train/fitness_ea7635b7afd5ddbd445fb158.jpg,학습,바벨 로우,B,barbell,0.6572,stage,0.0643,dumbbell,0.0316,punching bag,0.0286,patio,0.028,True
+fitness_0f5d46d4355ad0a244b16d17,images/train/fitness_0f5d46d4355ad0a244b16d17.jpg,학습,랫풀 다운,E,barbell,0.6047,projector,0.0814,forklift,0.0523,spotlight,0.0407,electric fan,0.0335,True
+fitness_eee576eef7402d9eb948b9b8,images/train/fitness_eee576eef7402d9eb948b9b8.jpg,학습,덤벨 벤트오버 로우,B,barbell,0.5468,dumbbell,0.0836,horizontal bar,0.0388,unicycle,0.0237,stage,0.0214,True
+fitness_8d2eda1c6a2cf4ff3b8ec535,images/train/fitness_8d2eda1c6a2cf4ff3b8ec535.jpg,학습,바벨 런지,A,barbell,0.5736,dumbbell,0.1721,stage,0.0784,volleyball,0.0631,horizontal bar,0.0191,True
+fitness_7e2a778a0b20ccec5699e0ed,images/train/fitness_7e2a778a0b20ccec5699e0ed.jpg,학습,케이블 크런치,B,barbell,0.9287,horizontal bar,0.0221,forklift,0.0135,dumbbell,0.0062,stage,0.0047,True
+fitness_701209cefb659f3518ae1a18,images/train/fitness_701209cefb659f3518ae1a18.jpg,학습,로잉머신,D,barbell,0.1636,parallel bars,0.1263,solar dish,0.0801,guillotine,0.0442,stage,0.0388,True
+fitness_60d51c76d65f6f7a1ba916b9,images/train/fitness_60d51c76d65f6f7a1ba916b9.jpg,학습,바벨 런지,E,barbell,0.6894,stage,0.1021,dumbbell,0.0235,sliding door,0.0154,punching bag,0.0127,True
+fitness_c1e378459e9750d5fa488edb,images/train/fitness_c1e378459e9750d5fa488edb.jpg,학습,라잉 레그 레이즈,C,dumbbell,0.1167,miniskirt,0.0977,maillot,0.0372,barbell,0.0371,studio couch,0.0282,True
+fitness_ba77070429acdb1cbfe99e6b,images/train/fitness_ba77070429acdb1cbfe99e6b.jpg,학습,바벨 로우,D,barbell,0.706,four-poster,0.1112,stage,0.0639,horizontal bar,0.0245,dumbbell,0.0133,True
+fitness_a9020657844eb7a05eb1facf,images/train/fitness_a9020657844eb7a05eb1facf.jpg,학습,덤벨 벤트오버 로우,C,prayer rug,0.345,maze,0.2462,doormat,0.1263,barbell,0.0611,racket,0.0408,True
+fitness_fdd7fde2bad0e8b929d40b06,images/train/fitness_fdd7fde2bad0e8b929d40b06.jpg,학습,바이시클 크런치,B,swing,0.4276,barbell,0.1194,horizontal bar,0.1016,tricycle,0.0314,vacuum,0.03,True
+fitness_d1f49fc4d3c64fcfe9b4419a,images/train/fitness_d1f49fc4d3c64fcfe9b4419a.jpg,학습,딥스,A,barbell,0.7322,dumbbell,0.1438,parallel bars,0.0506,horizontal bar,0.0328,unicycle,0.0103,True
+fitness_08ad7f47f0e7b2cb25358eb6,images/train/fitness_08ad7f47f0e7b2cb25358eb6.jpg,학습,라잉 레그 레이즈,D,horizontal bar,0.6928,parallel bars,0.0824,barbell,0.0582,pole,0.0246,swing,0.0218,True
+fitness_21df24a34ce8aa1d22b4d4e2,images/train/fitness_21df24a34ce8aa1d22b4d4e2.jpg,학습,케이블 크런치,E,barbell,0.8097,forklift,0.078,dumbbell,0.016,stage,0.014,steel drum,0.0086,True
+fitness_07e1a2344494e9e5ec65fb2f,images/train/fitness_07e1a2344494e9e5ec65fb2f.jpg,학습,케이블 크런치,A,stage,0.2706,barbell,0.0913,forklift,0.0897,turnstile,0.0535,garbage truck,0.0483,True
+fitness_3290148d47f92e3f6c9494a6,images/train/fitness_3290148d47f92e3f6c9494a6.jpg,학습,랫풀 다운,B,submarine,0.1767,traffic light,0.1487,barbell,0.1406,forklift,0.0946,trailer truck,0.0675,True
+fitness_8826b30fcfbcb1b0ce06e9b7,images/train/fitness_8826b30fcfbcb1b0ce06e9b7.jpg,학습,케이블 크런치,E,barbell,0.6422,dumbbell,0.0384,parallel bars,0.0355,horizontal bar,0.0299,Rottweiler,0.0199,True
+fitness_b5d2f3531e76e2ecd23c05ce,images/train/fitness_b5d2f3531e76e2ecd23c05ce.jpg,학습,라잉 레그 레이즈,A,punching bag,0.1629,swing,0.1073,dumbbell,0.0881,barbell,0.0837,horizontal bar,0.0482,True
+fitness_8510da7ee72be9eb3d36d7ca,images/train/fitness_8510da7ee72be9eb3d36d7ca.jpg,학습,덤벨 벤트오버 로우,C,barbell,0.2204,maze,0.1789,dumbbell,0.1702,prayer rug,0.1481,basketball,0.042,True
+fitness_a4fc81f803ab2889ff4d25c8,images/train/fitness_a4fc81f803ab2889ff4d25c8.jpg,학습,라잉 레그 레이즈,D,crutch,0.1081,horizontal bar,0.1026,sleeping bag,0.0929,spotlight,0.0688,pole,0.0511,True
+fitness_31a9c8ab52d9fd2655921ad2,images/train/fitness_31a9c8ab52d9fd2655921ad2.jpg,학습,랫풀 다운,C,dumbbell,0.3185,barbell,0.263,balance beam,0.0671,racket,0.057,unicycle,0.0406,True
+fitness_cb2c507e039cece8704a1461,images/train/fitness_cb2c507e039cece8704a1461.jpg,학습,바이시클 크런치,D,barbell,0.3396,dumbbell,0.1325,pole,0.125,horizontal bar,0.0814,swing,0.0452,True
+fitness_d76045d784329ba0e36037c6,images/train/fitness_d76045d784329ba0e36037c6.jpg,학습,Y - Exercise,B,horizontal bar,0.662,parallel bars,0.0682,barbell,0.0675,punching bag,0.0345,sleeping bag,0.0277,True
+fitness_fd3233f4a1c9f6562f2abf42,images/train/fitness_fd3233f4a1c9f6562f2abf42.jpg,학습,라잉 레그 레이즈,A,dumbbell,0.1847,barbell,0.1451,punching bag,0.1289,swing,0.0882,Loafer,0.0659,True
+fitness_d634eb8493fb3e0d922fe6d7,images/train/fitness_d634eb8493fb3e0d922fe6d7.jpg,학습,로잉머신,B,barbell,0.4884,jinrikisha,0.0618,drum,0.0338,dumbbell,0.0323,stage,0.0213,True
+fitness_3db9dd9921cde4c4e1cbdf7f,images/train/fitness_3db9dd9921cde4c4e1cbdf7f.jpg,학습,바벨 로우,D,barbell,0.4878,four-poster,0.1529,stage,0.1341,prayer rug,0.0259,dumbbell,0.0233,True
+fitness_ebc9714c2c18aba8e1814623,images/train/fitness_ebc9714c2c18aba8e1814623.jpg,학습,바벨 런지,B,barbell,0.3784,stage,0.2087,punching bag,0.0632,dumbbell,0.0505,patio,0.0168,True
+fitness_0a6e51e762c3476a63e86a90,images/train/fitness_0a6e51e762c3476a63e86a90.jpg,학습,바벨 런지,D,barbell,0.5116,stage,0.2479,four-poster,0.0493,punching bag,0.0353,dumbbell,0.0349,True
+fitness_cc0dafb91616d7e5a2f20e41,images/train/fitness_cc0dafb91616d7e5a2f20e41.jpg,학습,케이블 크런치,B,forklift,0.475,barbell,0.2615,moving van,0.073,trailer truck,0.0438,traffic light,0.0271,True
+fitness_fc9c3b4e731d9c5026f25184,images/train/fitness_fc9c3b4e731d9c5026f25184.jpg,학습,바벨 데드리프트,E,barbell,0.419,stage,0.1848,prayer rug,0.0703,crossword puzzle,0.0218,four-poster,0.0214,True
+fitness_a35d2654354b33cbe71e444a,images/train/fitness_a35d2654354b33cbe71e444a.jpg,학습,케이블 크런치,D,forklift,0.2489,guillotine,0.0756,assault rifle,0.0528,parallel bars,0.0402,rifle,0.0328,True
+fitness_c03765c83438cb0c7be90200,images/train/fitness_c03765c83438cb0c7be90200.jpg,학습,바벨 로우,A,barbell,0.166,patio,0.1467,stage,0.0715,prayer rug,0.0592,sliding door,0.0569,True
+fitness_dec2b7c444d5a4370a6de54d,images/train/fitness_dec2b7c444d5a4370a6de54d.jpg,학습,바벨 데드리프트,A,barbell,0.7022,volleyball,0.0992,dumbbell,0.0611,horizontal bar,0.0338,stage,0.0251,True
+fitness_68c6b45b992fdf7557fc57e4,images/train/fitness_68c6b45b992fdf7557fc57e4.jpg,학습,로잉머신,D,barbell,0.5474,dumbbell,0.0518,jinrikisha,0.0293,horizontal bar,0.0281,parallel bars,0.0204,True
+fitness_b11174e4b6242e0142d07bd0,images/train/fitness_b11174e4b6242e0142d07bd0.jpg,학습,바벨 런지,E,barbell,0.7779,stage,0.0614,dumbbell,0.0288,punching bag,0.0167,four-poster,0.0084,True
+fitness_106c14f8552caaba6609d1ab,images/train/fitness_106c14f8552caaba6609d1ab.jpg,학습,랫풀 다운,E,barbell,0.9448,forklift,0.0231,dumbbell,0.0197,horizontal bar,0.0022,stage,0.001,True
+fitness_8e24f8e81385891db4367fb7,images/train/fitness_8e24f8e81385891db4367fb7.jpg,학습,라잉 레그 레이즈,C,dumbbell,0.14,miniskirt,0.0782,maillot,0.0535,barbell,0.048,studio couch,0.0293,True
+fitness_c0068a22b6d98a2164de72a5,images/train/fitness_c0068a22b6d98a2164de72a5.jpg,학습,로잉머신,E,barbell,0.9776,dumbbell,0.0124,horizontal bar,0.0022,parallel bars,0.0016,forklift,0.0012,True
+fitness_fb1de56334ef28f0cf36757d,images/train/fitness_fb1de56334ef28f0cf36757d.jpg,학습,바벨 런지,D,barbell,0.9213,dumbbell,0.0577,stage,0.007,punching bag,0.0027,four-poster,0.0018,True
+fitness_2509d0f01b8c5129c2035d32,images/train/fitness_2509d0f01b8c5129c2035d32.jpg,학습,니푸쉬업,E,barbell,0.4064,dumbbell,0.1082,stretcher,0.0908,horizontal bar,0.0775,guillotine,0.0521,True
+fitness_74ced3801ba6be291978ab30,images/train/fitness_74ced3801ba6be291978ab30.jpg,학습,바벨 데드리프트,D,barbell,0.4161,four-poster,0.2465,stage,0.1223,punching bag,0.0576,dumbbell,0.0145,True
+fitness_676fd2622ae50e497bb0a826,images/train/fitness_676fd2622ae50e497bb0a826.jpg,학습,케이블 크런치,C,warplane,0.1363,balance beam,0.0915,aircraft carrier,0.0809,horizontal bar,0.0688,barbell,0.0686,True
+fitness_289d7fb3d69d778d8fff3c24,images/train/fitness_289d7fb3d69d778d8fff3c24.jpg,학습,딥스,D,parallel bars,0.4722,barbell,0.2056,balance beam,0.1018,swab,0.0725,broom,0.0422,True
+fitness_77716e83da13a2b0c2109582,images/train/fitness_77716e83da13a2b0c2109582.jpg,학습,라잉 레그 레이즈,B,swing,0.1335,barbell,0.0927,vacuum,0.066,doormat,0.033,racket,0.0316,True
+fitness_91705997490ab927aeef0eee,images/train/fitness_91705997490ab927aeef0eee.jpg,학습,로잉머신,A,barbell,0.6811,dumbbell,0.3013,stage,0.0067,punching bag,0.0017,forklift,0.0008,True
+fitness_beb034a40f309c8a40ae9d2c,images/train/fitness_beb034a40f309c8a40ae9d2c.jpg,학습,로잉머신,B,barbell,0.8896,rotisserie,0.0159,jinrikisha,0.0088,solar dish,0.0087,dumbbell,0.0077,True
+fitness_238b74de0cdfdb8bedd3771f,images/train/fitness_238b74de0cdfdb8bedd3771f.jpg,학습,바벨 데드리프트,E,stage,0.257,sea lion,0.1319,crossword puzzle,0.0611,patio,0.056,barbell,0.0416,True
+fitness_1fa9a722c95cf3ad26862f13,images/train/fitness_1fa9a722c95cf3ad26862f13.jpg,학습,라잉 레그 레이즈,D,horizontal bar,0.7532,parallel bars,0.0434,barbell,0.0401,pole,0.0214,balance beam,0.0192,True
+fitness_35d1a1f14f97b9e5791b1b72,images/train/fitness_35d1a1f14f97b9e5791b1b72.jpg,학습,랫풀 다운,A,stage,0.4266,barbell,0.3142,forklift,0.0297,dumbbell,0.022,grand piano,0.0108,True
+fitness_c6a4eb317ba2bed707f1a04c,images/train/fitness_c6a4eb317ba2bed707f1a04c.jpg,학습,라잉 레그 레이즈,B,horizontal bar,0.1417,barbell,0.131,boxer,0.056,soft-coated wheaten terrier,0.0493,Staffordshire bullterrier,0.0443,True
+fitness_d829d7b8e308ad886bbd0609,images/train/fitness_d829d7b8e308ad886bbd0609.jpg,학습,바이시클 크런치,C,horizontal bar,0.2534,barbell,0.1311,dumbbell,0.13,bow,0.0419,theater curtain,0.0413,True
+fitness_5decfd4731bac874e15188f7,images/train/fitness_5decfd4731bac874e15188f7.jpg,학습,덤벨 벤트오버 로우,D,barbell,0.272,four-poster,0.0931,Boston bull,0.0547,sliding door,0.0531,toy poodle,0.0431,True
+fitness_7041ccdd799edd28306f8fa4,images/train/fitness_7041ccdd799edd28306f8fa4.jpg,학습,덤벨 벤트오버 로우,A,barbell,0.6256,dumbbell,0.1288,volleyball,0.049,horizontal bar,0.043,stage,0.036,True
+fitness_fbceccc143d5eaea513ee22e,images/train/fitness_fbceccc143d5eaea513ee22e.jpg,학습,바이시클 크런치,E,barbell,0.3881,dumbbell,0.3162,horizontal bar,0.0461,punching bag,0.0449,studio couch,0.0197,True
+fitness_96765617ddc2deb863be3678,images/train/fitness_96765617ddc2deb863be3678.jpg,학습,바벨 데드리프트,B,barbell,0.796,dumbbell,0.0628,stage,0.0286,punching bag,0.0284,racket,0.0061,True
+fitness_1292dc1a15fdab295c6b76d3,images/train/fitness_1292dc1a15fdab295c6b76d3.jpg,학습,딥스,E,barbell,0.7576,dumbbell,0.0616,parallel bars,0.0351,horizontal bar,0.0334,stage,0.0302,True
+fitness_ab97ed1fdb45f973d3dd5938,images/train/fitness_ab97ed1fdb45f973d3dd5938.jpg,학습,덤벨 벤트오버 로우,D,barbell,0.6794,four-poster,0.143,stage,0.0415,horizontal bar,0.0147,prayer rug,0.0137,True
+fitness_a4664742cc9c4b6a2060dfd1,images/train/fitness_a4664742cc9c4b6a2060dfd1.jpg,학습,라잉 레그 레이즈,C,horizontal bar,0.1447,dumbbell,0.0746,balance beam,0.0566,studio couch,0.0425,barbell,0.0384,True
+fitness_39c36a3c95a08e5be0636064,images/train/fitness_39c36a3c95a08e5be0636064.jpg,학습,니푸쉬업,A,guillotine,0.4352,swing,0.4144,barbell,0.0374,horizontal bar,0.0202,pole,0.0159,True
+fitness_ac699eb9b73de97137e6355e,images/train/fitness_ac699eb9b73de97137e6355e.jpg,학습,딥스,D,parallel bars,0.3158,horizontal bar,0.0988,broom,0.0897,swab,0.0754,stage,0.0478,True
+fitness_fac59ca35eb73125f9b51f65,images/train/fitness_fac59ca35eb73125f9b51f65.jpg,학습,케이블 크런치,B,forklift,0.6565,barbell,0.244,moving van,0.0107,garbage truck,0.0074,horizontal bar,0.0074,True
+fitness_e49c33087acb7d121ddc8b4a,images/train/fitness_e49c33087acb7d121ddc8b4a.jpg,학습,케이블 크런치,B,forklift,0.5663,barbell,0.2904,moving van,0.0121,vacuum,0.0105,barber chair,0.007,True
+fitness_c69d99ef9818048722bd38d4,images/train/fitness_c69d99ef9818048722bd38d4.jpg,학습,로잉머신,C,barbell,0.2762,balance beam,0.1222,dumbbell,0.0975,golfcart,0.0929,horizontal bar,0.0485,True
+fitness_575f6aef93a5cc26c40f1d75,images/train/fitness_575f6aef93a5cc26c40f1d75.jpg,학습,딥스,D,parallel bars,0.3323,unicycle,0.1194,horizontal bar,0.0742,swab,0.0723,vacuum,0.0629,True
+fitness_8d5f3aa79b710acc6e37185e,images/train/fitness_8d5f3aa79b710acc6e37185e.jpg,학습,니푸쉬업,C,trimaran,0.2329,horizontal bar,0.1289,bow,0.1245,barbell,0.0827,swing,0.0823,True
+fitness_30b5a791d7c87d7ab9db48f4,images/train/fitness_30b5a791d7c87d7ab9db48f4.jpg,학습,덤벨 벤트오버 로우,D,barbell,0.3094,stage,0.1866,four-poster,0.1295,prayer rug,0.0278,punching bag,0.0276,True
+fitness_b8029c56f5a0e4d3fd5dae28,images/train/fitness_b8029c56f5a0e4d3fd5dae28.jpg,학습,니푸쉬업,E,guillotine,0.3121,barbell,0.1677,stretcher,0.1243,dumbbell,0.0859,swing,0.0374,True
+fitness_547918d4b66bee1f4288c1c6,images/train/fitness_547918d4b66bee1f4288c1c6.jpg,학습,Y - Exercise,B,horizontal bar,0.4316,barbell,0.2105,parallel bars,0.0504,swing,0.0452,sleeping bag,0.0428,True
+fitness_189957d68855e49433e39adf,images/train/fitness_189957d68855e49433e39adf.jpg,학습,니푸쉬업,A,swing,0.3891,barbell,0.3614,guillotine,0.0455,horizontal bar,0.0148,dumbbell,0.0144,True
+fitness_28b994b8fce1e593f6afd964,images/train/fitness_28b994b8fce1e593f6afd964.jpg,학습,바벨 데드리프트,C,barbell,0.2162,prayer rug,0.1984,dumbbell,0.1907,maze,0.1643,basketball,0.045,True
+fitness_7d6cc874c76bc0fd182d3c68,images/train/fitness_7d6cc874c76bc0fd182d3c68.jpg,학습,바벨 런지,B,barbell,0.4712,stage,0.1932,punching bag,0.0364,forklift,0.0201,dumbbell,0.018,True
+fitness_47035896951024721c0be3af,images/train/fitness_47035896951024721c0be3af.jpg,학습,딥스,B,barbell,0.6228,parallel bars,0.0526,horizontal bar,0.0513,forklift,0.0316,punching bag,0.03,True
+fitness_abf76bf8a7d0c931f427aa3b,images/train/fitness_abf76bf8a7d0c931f427aa3b.jpg,학습,랫풀 다운,C,barbell,0.3582,dumbbell,0.2995,balance beam,0.0862,racket,0.0438,horizontal bar,0.0276,True
+fitness_369bc9224d2571dc6da1135c,images/train/fitness_369bc9224d2571dc6da1135c.jpg,학습,로잉머신,E,barbell,0.9191,dumbbell,0.0253,spotlight,0.0064,forklift,0.006,solar dish,0.0041,True
+fitness_f94743c0291feff5e16b639f,images/train/fitness_f94743c0291feff5e16b639f.jpg,학습,바벨 런지,B,stage,0.3375,barbell,0.1625,punching bag,0.0561,horizontal bar,0.0411,maze,0.0271,True
+fitness_df90f087a12035ad944910d6,images/train/fitness_df90f087a12035ad944910d6.jpg,학습,바벨 런지,E,barbell,0.743,stage,0.1505,dumbbell,0.0222,horizontal bar,0.0064,punching bag,0.0053,True
+fitness_7ab1304650229184b485852c,images/train/fitness_7ab1304650229184b485852c.jpg,학습,케이블 크런치,A,barbell,0.3794,stage,0.1442,dumbbell,0.0544,espresso maker,0.046,projector,0.0416,True
+fitness_b0a2f135282c2a1ff2e7e0b9,images/train/fitness_b0a2f135282c2a1ff2e7e0b9.jpg,학습,바벨 런지,B,barbell,0.4206,stage,0.2227,punching bag,0.0442,forklift,0.022,four-poster,0.0177,True
+fitness_351a155ee5998eeb9bb405cf,images/train/fitness_351a155ee5998eeb9bb405cf.jpg,학습,바이시클 크런치,E,warplane,0.3493,wing,0.2122,projectile,0.1293,missile,0.128,stretcher,0.037,False
+fitness_07ccb914f4ae2721901a459b,images/train/fitness_07ccb914f4ae2721901a459b.jpg,학습,케이블 크런치,A,barbell,0.7747,dumbbell,0.0614,stage,0.0515,forklift,0.0167,horizontal bar,0.0127,True
+fitness_92ea7d8c16f0d757c910c794,images/train/fitness_92ea7d8c16f0d757c910c794.jpg,학습,바벨 데드리프트,D,barbell,0.4686,stage,0.2228,four-poster,0.0428,dumbbell,0.0359,theater curtain,0.0317,True
+fitness_0a6dfdb60aef478561a5109f,images/train/fitness_0a6dfdb60aef478561a5109f.jpg,학습,라잉 레그 레이즈,D,horizontal bar,0.4616,barbell,0.1128,parallel bars,0.0337,pole,0.033,swimming trunks,0.0323,True
+fitness_f0203c85790a37063bace9d6,images/train/fitness_f0203c85790a37063bace9d6.jpg,학습,로잉머신,B,barbell,0.6096,jinrikisha,0.0574,dumbbell,0.0244,solar dish,0.0195,stage,0.0132,True
+fitness_e125aa871dca0b0ae46fd137,images/train/fitness_e125aa871dca0b0ae46fd137.jpg,학습,케이블 크런치,B,barbell,0.9506,horizontal bar,0.0121,dumbbell,0.0121,forklift,0.0027,punching bag,0.0023,True
+fitness_8908a7bfbd37fd573bd9abca,images/train/fitness_8908a7bfbd37fd573bd9abca.jpg,학습,바벨 데드리프트,A,barbell,0.3464,patio,0.1612,stage,0.0648,pool table,0.055,sliding door,0.0468,True
+fitness_b885148803d829d8a354b151,images/train/fitness_b885148803d829d8a354b151.jpg,학습,랫풀 다운,E,barbell,0.7351,forklift,0.0501,stage,0.0424,horizontal bar,0.0197,spotlight,0.0178,True
+fitness_38abc6bb5613239a0005e31a,images/train/fitness_38abc6bb5613239a0005e31a.jpg,학습,랫풀 다운,A,stage,0.3301,barbell,0.2146,forklift,0.0587,punching bag,0.0277,garbage truck,0.0215,True
+fitness_75eb8f231a197d695a0415aa,images/train/fitness_75eb8f231a197d695a0415aa.jpg,학습,로잉머신,E,barbell,0.7229,dumbbell,0.0631,solar dish,0.0497,spotlight,0.0345,warplane,0.0194,True
+fitness_9b37a95d473074a4ba5fa3e3,images/train/fitness_9b37a95d473074a4ba5fa3e3.jpg,학습,바벨 런지,D,barbell,0.9228,dumbbell,0.0497,stage,0.0041,four-poster,0.0038,punching bag,0.003,True
+fitness_4f8b7b837327d6d1f579e263,images/train/fitness_4f8b7b837327d6d1f579e263.jpg,학습,바이시클 크런치,B,barbell,0.2564,horizontal bar,0.1274,studio couch,0.0885,dumbbell,0.0775,swing,0.0432,True
+fitness_faff9413fa163943c7e5cd2d,images/train/fitness_faff9413fa163943c7e5cd2d.jpg,학습,바벨 런지,C,prayer rug,0.2889,maze,0.1414,barbell,0.0772,prison,0.0605,dumbbell,0.0386,True
+fitness_c74c977c99224145cdb6a3cc,images/train/fitness_c74c977c99224145cdb6a3cc.jpg,학습,바벨 런지,A,barbell,0.5014,horizontal bar,0.165,dumbbell,0.0712,stage,0.0634,volleyball,0.0579,True
+fitness_ff14caef12e0f40d2ef7f6d7,images/train/fitness_ff14caef12e0f40d2ef7f6d7.jpg,학습,케이블 크런치,D,barbell,0.3226,forklift,0.1605,parallel bars,0.1326,guillotine,0.0457,scale,0.0235,True
+fitness_1aa47c7a1a1a8bddef03f3ff,images/train/fitness_1aa47c7a1a1a8bddef03f3ff.jpg,학습,Y - Exercise,C,bow,0.2149,horizontal bar,0.0677,sliding door,0.0387,wing,0.0374,sleeping bag,0.0278,True
+fitness_95ce61beb81142e6b7aceabf,images/train/fitness_95ce61beb81142e6b7aceabf.jpg,학습,니푸쉬업,B,guillotine,0.3224,horizontal bar,0.0851,pole,0.0823,barbell,0.0544,balance beam,0.046,True
+fitness_99d333d444e0eaa184d79e97,images/train/fitness_99d333d444e0eaa184d79e97.jpg,학습,바이시클 크런치,E,barbell,0.3737,dumbbell,0.1515,wing,0.043,washer,0.0329,desk,0.0175,True
+fitness_5a4a4e81d1a3615f05c79c92,images/train/fitness_5a4a4e81d1a3615f05c79c92.jpg,학습,딥스,A,barbell,0.7087,dumbbell,0.084,horizontal bar,0.0718,parallel bars,0.039,balance beam,0.0229,True
+fitness_0e93c4b44b5ef7a43c230ec0,images/train/fitness_0e93c4b44b5ef7a43c230ec0.jpg,학습,랫풀 다운,A,barbell,0.2813,stage,0.268,forklift,0.0792,grand piano,0.0359,punching bag,0.0245,True
+fitness_ca6ceb175ecb6c0727dd439b,images/train/fitness_ca6ceb175ecb6c0727dd439b.jpg,학습,바이시클 크런치,A,swing,0.2544,barbell,0.1176,horizontal bar,0.0795,dumbbell,0.06,tripod,0.051,True
+fitness_56883c40bf964c6ec3fc6c2c,images/train/fitness_56883c40bf964c6ec3fc6c2c.jpg,학습,바벨 로우,E,barbell,0.2744,stage,0.2278,prayer rug,0.0611,forklift,0.0434,vacuum,0.0319,True
+fitness_897f8ed25f11970824b0fc65,images/train/fitness_897f8ed25f11970824b0fc65.jpg,학습,니푸쉬업,C,horizontal bar,0.27,barbell,0.0836,bow,0.0816,flagpole,0.0475,wardrobe,0.0454,True
+fitness_2f80d31a01f939a9f89cbb85,images/train/fitness_2f80d31a01f939a9f89cbb85.jpg,학습,바벨 런지,D,barbell,0.4403,four-poster,0.203,stage,0.202,horizontal bar,0.0398,dumbbell,0.0164,True
+fitness_4856a5d52e884d01529e2022,images/train/fitness_4856a5d52e884d01529e2022.jpg,학습,라잉 레그 레이즈,C,horizontal bar,0.128,studio couch,0.0668,barbell,0.0631,dumbbell,0.0571,theater curtain,0.0411,True
+fitness_27ac21f9274a38a9dabf2335,images/train/fitness_27ac21f9274a38a9dabf2335.jpg,학습,라잉 레그 레이즈,A,dumbbell,0.1822,barbell,0.1201,tricycle,0.0982,tripod,0.0827,swing,0.073,True
+fitness_e7c1de60ff5b375f8462f877,images/train/fitness_e7c1de60ff5b375f8462f877.jpg,학습,바벨 데드리프트,D,four-poster,0.5701,stage,0.1325,barbell,0.0578,prison,0.0324,theater curtain,0.0291,True
+fitness_ef8def9d00dc14f488eec8b6,images/train/fitness_ef8def9d00dc14f488eec8b6.jpg,학습,바벨 로우,E,barbell,0.8894,stage,0.0287,dumbbell,0.0238,prayer rug,0.0053,pool table,0.0035,True
+fitness_496cb0ac805d6121bc5cc1b0,images/train/fitness_496cb0ac805d6121bc5cc1b0.jpg,학습,바벨 데드리프트,C,doormat,0.1718,prayer rug,0.1398,barbell,0.0777,sliding door,0.0737,Saint Bernard,0.0727,True
+fitness_b3e81e13db2773f7a04bad21,images/train/fitness_b3e81e13db2773f7a04bad21.jpg,학습,로잉머신,D,barbell,0.5427,parallel bars,0.0599,dumbbell,0.0576,horizontal bar,0.0313,unicycle,0.0298,True
+fitness_d60a3caa2c95ab474ec897ec,images/train/fitness_d60a3caa2c95ab474ec897ec.jpg,학습,로잉머신,D,barbell,0.1947,balance beam,0.0707,dumbbell,0.0673,solar dish,0.0638,horizontal bar,0.0506,True
+fitness_f2fafedc9d12b842160d3a3f,images/train/fitness_f2fafedc9d12b842160d3a3f.jpg,학습,바벨 데드리프트,D,barbell,0.7348,four-poster,0.1655,stage,0.0385,prayer rug,0.0127,dumbbell,0.0098,True
+fitness_c86b821b589938c8ac95185b,images/train/fitness_c86b821b589938c8ac95185b.jpg,학습,Y - Exercise,C,bow,0.1412,horizontal bar,0.0632,sliding door,0.0468,studio couch,0.045,abaya,0.0401,True
+fitness_9fa8d66701f384a1991ef421,images/train/fitness_9fa8d66701f384a1991ef421.jpg,학습,덤벨 벤트오버 로우,A,barbell,0.8385,dumbbell,0.0624,horizontal bar,0.0188,stage,0.0176,parallel bars,0.0137,True
+fitness_194e1ef41c8fbf1b4d27d7c6,images/train/fitness_194e1ef41c8fbf1b4d27d7c6.jpg,학습,바벨 데드리프트,E,barbell,0.913,stage,0.0275,dumbbell,0.0178,prayer rug,0.006,patio,0.0041,True
+fitness_e9e0dab43b3d5a0e638f63cb,images/train/fitness_e9e0dab43b3d5a0e638f63cb.jpg,학습,바벨 로우,C,dumbbell,0.2378,barbell,0.2321,prayer rug,0.1156,maze,0.1105,basketball,0.0541,True
+fitness_2ce8b27c0053b004e377e766,images/train/fitness_2ce8b27c0053b004e377e766.jpg,학습,케이블 크런치,A,stage,0.264,barbell,0.233,garbage truck,0.0471,dumbbell,0.0429,forklift,0.021,True
+fitness_7f09089350ada0eb54fb6f41,images/train/fitness_7f09089350ada0eb54fb6f41.jpg,학습,니푸쉬업,D,guillotine,0.6551,horizontal bar,0.2048,barbell,0.0345,pole,0.032,dumbbell,0.01,True
+fitness_5255669c8620c726e74a39d4,images/train/fitness_5255669c8620c726e74a39d4.jpg,학습,바벨 로우,C,barbell,0.2844,prayer rug,0.2011,dumbbell,0.1633,maze,0.1019,doormat,0.0326,True
+fitness_2c450d160194d939a4887a71,images/train/fitness_2c450d160194d939a4887a71.jpg,학습,딥스,E,barbell,0.7073,stage,0.0619,dumbbell,0.0457,unicycle,0.0312,horizontal bar,0.0195,True
+fitness_0ec9aa74b0d3f23f89eb83c8,images/train/fitness_0ec9aa74b0d3f23f89eb83c8.jpg,학습,로잉머신,E,barbell,0.9785,dumbbell,0.0188,unicycle,0.0003,stage,0.0003,parallel bars,0.0002,True
+fitness_df307cabd6ed551c907579ad,images/train/fitness_df307cabd6ed551c907579ad.jpg,학습,바벨 데드리프트,A,barbell,0.4947,stage,0.166,dumbbell,0.0426,horizontal bar,0.0327,parallel bars,0.0273,True
+fitness_2cac282dfb225855b33702c4,images/train/fitness_2cac282dfb225855b33702c4.jpg,학습,로잉머신,A,barbell,0.8117,dumbbell,0.1781,stage,0.0023,punching bag,0.001,forklift,0.0009,True
+fitness_e091f4dc12d2ed58e9f121bd,images/train/fitness_e091f4dc12d2ed58e9f121bd.jpg,학습,덤벨 벤트오버 로우,C,doormat,0.2576,prayer rug,0.1542,patio,0.0977,barbell,0.079,soccer ball,0.0769,True
+fitness_b5a6d3011771cf18a21d5642,images/train/fitness_b5a6d3011771cf18a21d5642.jpg,학습,랫풀 다운,B,barbell,0.9257,forklift,0.0213,dumbbell,0.0094,moving van,0.0045,vacuum,0.004,True
+fitness_479d887503e0591e96d74d62,images/train/fitness_479d887503e0591e96d74d62.jpg,학습,바벨 로우,E,barbell,0.5709,stage,0.0964,prayer rug,0.0605,four-poster,0.0538,sliding door,0.0326,True
+fitness_dbe7d8ce50d8ab0e9b060987,images/train/fitness_dbe7d8ce50d8ab0e9b060987.jpg,학습,덤벨 벤트오버 로우,D,barbell,0.5146,stage,0.1279,four-poster,0.0529,dumbbell,0.0458,horizontal bar,0.0345,True
+fitness_7f8ea1704c390e81c2d9410e,images/train/fitness_7f8ea1704c390e81c2d9410e.jpg,학습,랫풀 다운,E,barbell,0.625,forklift,0.2353,dumbbell,0.0187,projector,0.0155,espresso maker,0.0106,True
+fitness_d062f354e2acce079248e29b,images/train/fitness_d062f354e2acce079248e29b.jpg,학습,케이블 크런치,A,barbell,0.6169,stage,0.0892,dumbbell,0.0867,espresso maker,0.0245,punching bag,0.016,True
+fitness_41b6c1c7d1678a0dc4bd2101,images/train/fitness_41b6c1c7d1678a0dc4bd2101.jpg,학습,딥스,B,forklift,0.1766,barbell,0.1074,moving van,0.0845,parallel bars,0.0815,vacuum,0.066,True
+fitness_17c8918d45c5228d94b85b9a,images/train/fitness_17c8918d45c5228d94b85b9a.jpg,학습,딥스,A,barbell,0.5007,dumbbell,0.2308,stage,0.0979,parallel bars,0.0294,horizontal bar,0.0284,True
+fitness_0332ec37aebb8669c2f34780,images/train/fitness_0332ec37aebb8669c2f34780.jpg,학습,딥스,D,barbell,0.237,parallel bars,0.1408,swab,0.1269,broom,0.0537,stage,0.043,True
+fitness_ed9eb0f4b629c8ef6c385e3f,images/train/fitness_ed9eb0f4b629c8ef6c385e3f.jpg,학습,바벨 데드리프트,D,barbell,0.9478,dumbbell,0.0207,horizontal bar,0.0124,parallel bars,0.0027,four-poster,0.0027,True
+fitness_9ed9e9adca659d6fe0876e4f,images/train/fitness_9ed9e9adca659d6fe0876e4f.jpg,학습,바이시클 크런치,B,barbell,0.2177,go-kart,0.0741,sleeping bag,0.0551,vacuum,0.0343,horizontal bar,0.027,True
+fitness_03791d6a568c979563c3232b,images/train/fitness_03791d6a568c979563c3232b.jpg,학습,로잉머신,E,barbell,0.9665,dumbbell,0.021,solar dish,0.0014,forklift,0.0012,spotlight,0.0008,True
+fitness_8a20849cc3b871d9d546781d,images/train/fitness_8a20849cc3b871d9d546781d.jpg,학습,니푸쉬업,E,guillotine,0.2477,stretcher,0.2174,swing,0.2046,barbell,0.0589,horizontal bar,0.0526,True
+fitness_88b4ded1064f4e2e7a6cb65d,images/train/fitness_88b4ded1064f4e2e7a6cb65d.jpg,학습,바벨 런지,A,barbell,0.5696,stage,0.0994,horizontal bar,0.0521,dumbbell,0.051,sliding door,0.027,True
+fitness_518189105f5150a2f9b2804a,images/train/fitness_518189105f5150a2f9b2804a.jpg,학습,라잉 레그 레이즈,D,missile,0.1544,sleeping bag,0.1276,pole,0.1021,horizontal bar,0.0822,projectile,0.074,True
+fitness_0a6150add9d5ae5961469c91,images/train/fitness_0a6150add9d5ae5961469c91.jpg,학습,덤벨 벤트오버 로우,C,barbell,0.2562,dumbbell,0.1931,maze,0.1825,prayer rug,0.0679,racket,0.0407,True
+fitness_f78464094547b29e22cbd626,images/train/fitness_f78464094547b29e22cbd626.jpg,학습,로잉머신,E,barbell,0.9707,dumbbell,0.0109,forklift,0.0042,stage,0.0027,gong,0.0011,True
+fitness_7987c2f719116d3521720028,images/train/fitness_7987c2f719116d3521720028.jpg,학습,바벨 런지,A,barbell,0.7286,horizontal bar,0.0547,stage,0.0443,dumbbell,0.0361,sliding door,0.0124,True
+fitness_8c2fc7913ce898c66df6c97f,images/train/fitness_8c2fc7913ce898c66df6c97f.jpg,학습,로잉머신,C,barbell,0.4668,dumbbell,0.2819,balance beam,0.0809,horizontal bar,0.0408,jinrikisha,0.0279,True
+fitness_fad1e20659d34637be5f93b9,images/train/fitness_fad1e20659d34637be5f93b9.jpg,학습,덤벨 벤트오버 로우,E,barbell,0.4554,stage,0.1498,maze,0.0467,prayer rug,0.0439,dumbbell,0.0269,True
+fitness_32fd11d6e81c9526c53c4bb7,images/train/fitness_32fd11d6e81c9526c53c4bb7.jpg,학습,랫풀 다운,D,forklift,0.7208,guillotine,0.1011,barbell,0.0292,gas pump,0.0231,scale,0.0134,True
+fitness_1ffa8ae65a5097630b0ab3be,images/train/fitness_1ffa8ae65a5097630b0ab3be.jpg,학습,랫풀 다운,B,barbell,0.8629,forklift,0.0655,dumbbell,0.0109,moving van,0.0062,solar dish,0.0057,True
+fitness_1f81eb75a0612459a0a541e4,images/train/fitness_1f81eb75a0612459a0a541e4.jpg,학습,랫풀 다운,D,barbell,0.2516,forklift,0.102,guillotine,0.09,sewing machine,0.0717,parallel bars,0.0671,True
+fitness_ec625ac2be6ffc06ae08949b,images/train/fitness_ec625ac2be6ffc06ae08949b.jpg,학습,덤벨 벤트오버 로우,D,barbell,0.7594,horizontal bar,0.0666,dumbbell,0.0402,parallel bars,0.032,punching bag,0.0144,True
+fitness_c268433f440dee42b3357836,images/train/fitness_c268433f440dee42b3357836.jpg,학습,랫풀 다운,B,barbell,0.8679,forklift,0.0735,dumbbell,0.0072,punching bag,0.0056,horizontal bar,0.005,True
+fitness_1f57afdb99c6f5aa7bc47b95,images/train/fitness_1f57afdb99c6f5aa7bc47b95.jpg,학습,랫풀 다운,A,stage,0.3652,barbell,0.0555,projector,0.0416,garbage truck,0.0357,bullet train,0.0326,True
+fitness_114a1fe07aaae7f6a7c352a4,images/train/fitness_114a1fe07aaae7f6a7c352a4.jpg,학습,케이블 크런치,E,barbell,0.8001,dumbbell,0.0566,horizontal bar,0.0368,forklift,0.0302,parallel bars,0.0232,True
+fitness_e31265aa10d3262e8626a582,images/train/fitness_e31265aa10d3262e8626a582.jpg,학습,라잉 레그 레이즈,E,barbell,0.4431,dumbbell,0.2326,horizontal bar,0.0619,wing,0.0315,stretcher,0.0164,True
+fitness_3b11d857e903fcb32f493983,images/train/fitness_3b11d857e903fcb32f493983.jpg,학습,딥스,C,barbell,0.5196,dumbbell,0.3087,swab,0.0843,broom,0.0303,crutch,0.0124,True
+fitness_8c17749de5582c54fe7e5249,images/train/fitness_8c17749de5582c54fe7e5249.jpg,학습,딥스,C,swab,0.1357,dumbbell,0.1224,barbell,0.118,forklift,0.1103,broom,0.0334,True
+fitness_74d264c5df49765da6335d88,images/train/fitness_74d264c5df49765da6335d88.jpg,학습,니푸쉬업,E,barbell,0.2064,swing,0.1818,guillotine,0.1058,dumbbell,0.1036,horizontal bar,0.103,True
+fitness_436a7564bfea9b8172ec55b7,images/train/fitness_436a7564bfea9b8172ec55b7.jpg,학습,랫풀 다운,A,barbell,0.7036,stage,0.0835,dumbbell,0.0224,vacuum,0.0199,forklift,0.0183,True
+fitness_ada3219c82728d0bb837ada7,images/train/fitness_ada3219c82728d0bb837ada7.jpg,학습,라잉 레그 레이즈,A,swing,0.1843,barbell,0.1482,horizontal bar,0.1451,tricycle,0.0731,punching bag,0.0451,True
+fitness_b32cb8e5318d8feea65506aa,images/train/fitness_b32cb8e5318d8feea65506aa.jpg,학습,랫풀 다운,A,barbell,0.5323,stage,0.047,garbage truck,0.0384,dumbbell,0.0334,forklift,0.0313,True
+fitness_b3d630ac223289eea686c2b8,images/train/fitness_b3d630ac223289eea686c2b8.jpg,학습,Y - Exercise,A,horizontal bar,0.0948,tripod,0.0627,barbell,0.0612,stretcher,0.0554,warplane,0.0486,True
+fitness_543f6206f3d4027b2424e6ee,images/train/fitness_543f6206f3d4027b2424e6ee.jpg,학습,라잉 레그 레이즈,A,swing,0.389,barbell,0.3274,dumbbell,0.1864,plunger,0.0151,punching bag,0.0125,True
+fitness_765e498e11ae6a5128cdbe88,images/train/fitness_765e498e11ae6a5128cdbe88.jpg,학습,덤벨 벤트오버 로우,D,barbell,0.3119,four-poster,0.1982,stage,0.1485,punching bag,0.0274,prison,0.0255,True
+fitness_628428ee94da7b76ccf7a20e,images/train/fitness_628428ee94da7b76ccf7a20e.jpg,학습,딥스,C,swab,0.5317,broom,0.1026,vacuum,0.0571,barbell,0.0544,forklift,0.0488,True
+fitness_2903273553b26ed27a298acf,images/train/fitness_2903273553b26ed27a298acf.jpg,학습,딥스,A,barbell,0.6444,dumbbell,0.0951,stage,0.0751,horizontal bar,0.042,parallel bars,0.0264,True
+fitness_526b99883e16e0149260b1e2,images/train/fitness_526b99883e16e0149260b1e2.jpg,학습,덤벨 벤트오버 로우,B,barbell,0.2763,horizontal bar,0.1409,unicycle,0.0359,jinrikisha,0.0344,stage,0.0336,True
+fitness_25f0353b098ee0b83ed72d70,images/train/fitness_25f0353b098ee0b83ed72d70.jpg,학습,랫풀 다운,B,barbell,0.3747,forklift,0.2827,traffic light,0.0741,garbage truck,0.0561,trailer truck,0.0448,True
+fitness_983b4ee86c4d6ef7c44ca1ec,images/train/fitness_983b4ee86c4d6ef7c44ca1ec.jpg,학습,니푸쉬업,C,horizontal bar,0.1486,trimaran,0.1403,barbell,0.1119,pole,0.0598,flagpole,0.0548,True
+fitness_9469256dfa3512c17f00b8fa,images/train/fitness_9469256dfa3512c17f00b8fa.jpg,학습,랫풀 다운,B,barbell,0.8663,horizontal bar,0.0248,dumbbell,0.018,unicycle,0.0149,forklift,0.0099,True
+fitness_eeeb3483a73ead4bdf1ff53b,images/train/fitness_eeeb3483a73ead4bdf1ff53b.jpg,학습,바벨 로우,A,barbell,0.6011,dumbbell,0.1792,ping-pong ball,0.0337,volleyball,0.0245,pool table,0.0207,True
+fitness_1577e9020af2e44752128874,images/train/fitness_1577e9020af2e44752128874.jpg,학습,바벨 런지,C,barbell,0.2815,horizontal bar,0.1466,dumbbell,0.0843,unicycle,0.0626,maze,0.06,True
+fitness_df4fe99f060c8f7ad2a503ca,images/train/fitness_df4fe99f060c8f7ad2a503ca.jpg,학습,로잉머신,C,barbell,0.4571,dumbbell,0.3221,horizontal bar,0.034,balance beam,0.0301,jinrikisha,0.0258,True
+fitness_50d2306416102208b2ccb440,images/train/fitness_50d2306416102208b2ccb440.jpg,학습,로잉머신,A,barbell,0.8072,dumbbell,0.185,punching bag,0.001,forklift,0.0009,stage,0.0008,True
+fitness_77be2c7e85bb88c7d0ddedb5,images/train/fitness_77be2c7e85bb88c7d0ddedb5.jpg,학습,로잉머신,C,barbell,0.5425,dumbbell,0.307,solar dish,0.0437,jinrikisha,0.0137,vacuum,0.0118,True
+fitness_e5980cdbcef54d054a0c9c06,images/train/fitness_e5980cdbcef54d054a0c9c06.jpg,학습,바벨 데드리프트,A,grand piano,0.2708,barbell,0.1528,patio,0.0847,pool table,0.0467,dumbbell,0.0346,True
+fitness_c938b78559e607d451495c0a,images/train/fitness_c938b78559e607d451495c0a.jpg,학습,딥스,E,barbell,0.8307,dumbbell,0.0291,parallel bars,0.0133,solar dish,0.0105,swab,0.0098,True
+fitness_8bcbcd54419c7f87fa9ebebe,images/train/fitness_8bcbcd54419c7f87fa9ebebe.jpg,학습,바벨 런지,A,barbell,0.5871,stage,0.1198,horizontal bar,0.0814,dumbbell,0.0736,volleyball,0.0258,True
+fitness_8121dd6c776ee850acfd17ca,images/train/fitness_8121dd6c776ee850acfd17ca.jpg,학습,Y - Exercise,C,horizontal bar,0.1231,abaya,0.0989,bow,0.052,sleeping bag,0.0374,sliding door,0.0352,True
+fitness_7b1e2196cfff38422df94862,images/train/fitness_7b1e2196cfff38422df94862.jpg,학습,바벨 데드리프트,E,barbell,0.594,stage,0.0597,prayer rug,0.0489,maze,0.0291,sliding door,0.0269,True
+fitness_cc8279bc2114b14cc7114afd,images/train/fitness_cc8279bc2114b14cc7114afd.jpg,학습,라잉 레그 레이즈,C,horizontal bar,0.2593,balance beam,0.2498,dumbbell,0.1075,barbell,0.0688,racket,0.038,True
+fitness_5cd22f04cb91aa983cc2924a,images/train/fitness_5cd22f04cb91aa983cc2924a.jpg,학습,바벨 데드리프트,C,doormat,0.3042,prayer rug,0.2152,maze,0.1132,dumbbell,0.072,barbell,0.0515,True
+fitness_71116d6e6f99b896bf9fde19,images/train/fitness_71116d6e6f99b896bf9fde19.jpg,학습,덤벨 벤트오버 로우,A,barbell,0.4733,horizontal bar,0.1122,dumbbell,0.0912,stage,0.0599,parallel bars,0.0447,True
+fitness_ab2fe8df4f9c882ef37878ef,images/train/fitness_ab2fe8df4f9c882ef37878ef.jpg,학습,딥스,B,barbell,0.2743,swab,0.2323,parallel bars,0.1022,tricycle,0.0659,vacuum,0.0491,True
+fitness_29da6bd92c46b6d4f55969ac,images/train/fitness_29da6bd92c46b6d4f55969ac.jpg,학습,덤벨 벤트오버 로우,D,four-poster,0.38,stage,0.2452,barbell,0.2178,maze,0.0248,prayer rug,0.0199,True
+fitness_c27015a8534df12753e5ac48,images/train/fitness_c27015a8534df12753e5ac48.jpg,학습,덤벨 벤트오버 로우,A,barbell,0.5489,dumbbell,0.0647,stage,0.0566,horizontal bar,0.0518,volleyball,0.0305,True
+fitness_36cebfcf31fa2772757c9469,images/train/fitness_36cebfcf31fa2772757c9469.jpg,학습,바벨 런지,D,stage,0.3954,barbell,0.3317,four-poster,0.0949,theater curtain,0.018,punching bag,0.0151,True
+fitness_d562635f4c0a7b44eb671fe3,images/train/fitness_d562635f4c0a7b44eb671fe3.jpg,학습,바벨 런지,C,barbell,0.1855,horizontal bar,0.1126,maze,0.0849,dumbbell,0.0758,unicycle,0.0482,True
+fitness_3802311f1677ab23d3ec9334,images/train/fitness_3802311f1677ab23d3ec9334.jpg,학습,바벨 로우,C,barbell,0.5976,dumbbell,0.2467,horizontal bar,0.0437,balance beam,0.0258,prayer rug,0.0115,True
+fitness_3df0e8440ba471e5df7740b8,images/train/fitness_3df0e8440ba471e5df7740b8.jpg,학습,케이블 크런치,D,parallel bars,0.2841,barbell,0.126,horizontal bar,0.1025,balance beam,0.0543,bannister,0.0437,True
+fitness_52a8656b03805730ddabc01d,images/train/fitness_52a8656b03805730ddabc01d.jpg,학습,라잉 레그 레이즈,A,go-kart,0.1481,dumbbell,0.1177,barbell,0.1018,tricycle,0.063,punching bag,0.0503,True
+fitness_8eacd8cfa0138d0c8b206ebb,images/train/fitness_8eacd8cfa0138d0c8b206ebb.jpg,학습,Y - Exercise,B,sleeping bag,0.1456,Rottweiler,0.1448,giant schnauzer,0.0669,Appenzeller,0.0435,Bernese mountain dog,0.0333,False
+fitness_b6c7b75e7c002323fcafdd32,images/train/fitness_b6c7b75e7c002323fcafdd32.jpg,학습,니푸쉬업,E,stretcher,0.4396,wing,0.1474,guillotine,0.0907,rocking chair,0.0327,swing,0.031,False
+fitness_9221c3185a80d65d31021f1b,images/train/fitness_9221c3185a80d65d31021f1b.jpg,학습,니푸쉬업,C,horizontal bar,0.3589,barbell,0.1983,racket,0.0451,tennis ball,0.0433,pole,0.0422,True
+fitness_2b413e667e2b8c332a68530e,images/train/fitness_2b413e667e2b8c332a68530e.jpg,학습,바이시클 크런치,A,swing,0.4821,barbell,0.1157,punching bag,0.08,horizontal bar,0.0789,dumbbell,0.0396,True
+fitness_25d8768f0747eaab4260056c,images/train/fitness_25d8768f0747eaab4260056c.jpg,학습,니푸쉬업,E,stretcher,0.5736,barbell,0.0904,guillotine,0.0776,horizontal bar,0.0633,swing,0.0327,True
+fitness_a076a932facfad2080f67379,images/train/fitness_a076a932facfad2080f67379.jpg,학습,니푸쉬업,C,bow,0.1067,racket,0.0685,horizontal bar,0.0421,barbell,0.0387,sliding door,0.0327,True
+fitness_3939884c0dfa1c5d314b8a2e,images/train/fitness_3939884c0dfa1c5d314b8a2e.jpg,학습,바이시클 크런치,D,horizontal bar,0.2266,swing,0.2253,barbell,0.0943,studio couch,0.0442,rocking chair,0.0251,True
+fitness_4b51f6afec54eba3908a2c8e,images/train/fitness_4b51f6afec54eba3908a2c8e.jpg,학습,라잉 레그 레이즈,B,horizontal bar,0.2836,barbell,0.2396,balance beam,0.0448,dumbbell,0.0321,broom,0.0317,True
+fitness_ed6aa34d23fefa057df982e7,images/train/fitness_ed6aa34d23fefa057df982e7.jpg,학습,바벨 로우,E,barbell,0.377,stage,0.1773,prayer rug,0.0995,four-poster,0.0651,patio,0.026,True
+fitness_733193d1b5e65faf6ac586fd,images/train/fitness_733193d1b5e65faf6ac586fd.jpg,학습,덤벨 벤트오버 로우,B,barbell,0.601,stage,0.0941,dumbbell,0.0306,forklift,0.0288,punching bag,0.0272,True
+fitness_5c79ae76ceccb1a8e9512e0c,images/train/fitness_5c79ae76ceccb1a8e9512e0c.jpg,학습,바벨 데드리프트,A,barbell,0.6995,dumbbell,0.1666,volleyball,0.0212,horizontal bar,0.021,ping-pong ball,0.0175,True
+fitness_fb1a52621a5fa7e4a9945a88,images/train/fitness_fb1a52621a5fa7e4a9945a88.jpg,학습,덤벨 벤트오버 로우,C,doormat,0.2238,prayer rug,0.1279,patio,0.1204,Bedlington terrier,0.0907,maze,0.0757,True
+fitness_d4bbe0d54100f0023cc0ca13,images/train/fitness_d4bbe0d54100f0023cc0ca13.jpg,학습,니푸쉬업,A,swing,0.4552,barbell,0.2824,horizontal bar,0.039,crutch,0.0297,Rottweiler,0.0181,True
+fitness_982f3d10c70a49599fb24ece,images/train/fitness_982f3d10c70a49599fb24ece.jpg,학습,바벨 로우,E,barbell,0.7682,dumbbell,0.0437,stage,0.0229,prayer rug,0.0211,punching bag,0.0162,True
+fitness_f04dbdf7adcc02a6ff02a01f,images/train/fitness_f04dbdf7adcc02a6ff02a01f.jpg,학습,바벨 데드리프트,A,pool table,0.1326,barbell,0.1092,patio,0.106,grand piano,0.075,parallel bars,0.0684,True
+fitness_3712b68b0ad60d47815f26ed,images/train/fitness_3712b68b0ad60d47815f26ed.jpg,학습,케이블 크런치,E,barbell,0.9543,dumbbell,0.0185,forklift,0.0093,espresso maker,0.0035,horizontal bar,0.0024,True
+fitness_a1aed9da282e4d239a5bdd97,images/train/fitness_a1aed9da282e4d239a5bdd97.jpg,학습,딥스,B,barbell,0.4004,forklift,0.0803,moving van,0.0761,parallel bars,0.0448,swab,0.0348,True
+fitness_63f5ebafa6c3e230ab2b7bc5,images/train/fitness_63f5ebafa6c3e230ab2b7bc5.jpg,학습,니푸쉬업,A,swing,0.3636,guillotine,0.1728,horizontal bar,0.1467,pole,0.0749,barbell,0.0441,True
+fitness_46c3c242851987f4faddc3c9,images/train/fitness_46c3c242851987f4faddc3c9.jpg,학습,바벨 데드리프트,D,barbell,0.6599,stage,0.0509,four-poster,0.0449,dumbbell,0.0417,theater curtain,0.0378,True
+fitness_50ab04e50ec49c241175db71,images/train/fitness_50ab04e50ec49c241175db71.jpg,학습,딥스,C,barbell,0.5352,dumbbell,0.31,swab,0.0361,joystick,0.0176,forklift,0.0164,True
+fitness_3f29890737b7a7dca674fb75,images/train/fitness_3f29890737b7a7dca674fb75.jpg,학습,니푸쉬업,C,horizontal bar,0.2845,barbell,0.1712,racket,0.1304,tennis ball,0.0812,dumbbell,0.0515,True
+fitness_61f0666a715c0bf800fd090a,images/train/fitness_61f0666a715c0bf800fd090a.jpg,학습,딥스,C,swab,0.4631,barbell,0.1133,dumbbell,0.0629,broom,0.0579,crutch,0.055,True
+fitness_c96661b41b3a24d0b503df0e,images/train/fitness_c96661b41b3a24d0b503df0e.jpg,학습,니푸쉬업,D,horizontal bar,0.4706,guillotine,0.1717,barbell,0.1182,parallel bars,0.0708,pole,0.0414,True
+fitness_a8ac8f08dea4f9d689cc503f,images/train/fitness_a8ac8f08dea4f9d689cc503f.jpg,학습,Y - Exercise,D,horizontal bar,0.6532,barbell,0.1198,pole,0.0666,parallel bars,0.0314,dumbbell,0.0265,True
+fitness_a41a292ee30be3d0ec13d8f9,images/train/fitness_a41a292ee30be3d0ec13d8f9.jpg,학습,Y - Exercise,C,sleeping bag,0.1155,sliding door,0.0849,studio couch,0.0774,mosquito net,0.0517,theater curtain,0.043,False
+fitness_b22f7e11e524ceeef6e3e1e6,images/train/fitness_b22f7e11e524ceeef6e3e1e6.jpg,학습,니푸쉬업,B,barbell,0.785,vacuum,0.0219,dumbbell,0.0206,crutch,0.0186,broom,0.0125,True
+fitness_fde585103b742baa20dec423,images/train/fitness_fde585103b742baa20dec423.jpg,학습,바벨 로우,D,barbell,0.4802,four-poster,0.1576,stage,0.125,horizontal bar,0.0383,dumbbell,0.027,True
+fitness_9639ec0564b1e11acdc99a17,images/train/fitness_9639ec0564b1e11acdc99a17.jpg,학습,케이블 크런치,D,forklift,0.1583,parallel bars,0.1358,barbell,0.0748,bobsled,0.0435,guillotine,0.0404,True
+fitness_8e6193c427e85da9e68fc61a,images/train/fitness_8e6193c427e85da9e68fc61a.jpg,학습,바벨 로우,A,barbell,0.2247,stage,0.1802,patio,0.0605,pool table,0.0578,sliding door,0.0375,True
+fitness_ddef625aed4f5d8c7c553e14,images/train/fitness_ddef625aed4f5d8c7c553e14.jpg,학습,바벨 로우,A,barbell,0.6859,dumbbell,0.188,racket,0.0188,ping-pong ball,0.0177,volleyball,0.0162,True
+fitness_d2341e91c4651552e72fea78,images/train/fitness_d2341e91c4651552e72fea78.jpg,학습,바벨 로우,A,stage,0.1805,barbell,0.1555,horizontal bar,0.0563,sliding door,0.0558,unicycle,0.0418,True
+fitness_7393d6d051ccd0c1ac5d13a7,images/train/fitness_7393d6d051ccd0c1ac5d13a7.jpg,학습,케이블 크런치,E,barbell,0.8117,forklift,0.0523,dumbbell,0.0189,stage,0.0154,horizontal bar,0.0118,True
+fitness_2820d9ae68f184513592091a,images/train/fitness_2820d9ae68f184513592091a.jpg,학습,바이시클 크런치,A,barbell,0.2216,horizontal bar,0.1942,punching bag,0.0963,dumbbell,0.0919,swing,0.0691,True
+fitness_8efb53aea84afd05f558ab5b,images/train/fitness_8efb53aea84afd05f558ab5b.jpg,학습,바벨 로우,A,barbell,0.838,stage,0.0699,dumbbell,0.0327,horizontal bar,0.0118,parallel bars,0.0082,True
+fitness_c02ccb9c0297912a9a7aa484,images/train/fitness_c02ccb9c0297912a9a7aa484.jpg,학습,바이시클 크런치,B,swing,0.1731,barbell,0.1295,horizontal bar,0.1213,studio couch,0.0615,balance beam,0.042,True
+fitness_c8d9b6dbec65964d0bd8698a,images/train/fitness_c8d9b6dbec65964d0bd8698a.jpg,학습,Y - Exercise,A,horizontal bar,0.4395,barbell,0.1424,balance beam,0.0755,punching bag,0.0427,dumbbell,0.0242,True
+fitness_0fce98eb902667a678d58117,images/train/fitness_0fce98eb902667a678d58117.jpg,학습,Y - Exercise,B,horizontal bar,0.4238,barbell,0.1926,sleeping bag,0.1082,punching bag,0.0607,balance beam,0.057,True
+fitness_b699100f1ec7a5a822ab96b5,images/train/fitness_b699100f1ec7a5a822ab96b5.jpg,학습,바벨 로우,E,barbell,0.688,stage,0.095,forklift,0.0198,prayer rug,0.0174,vacuum,0.0101,True
+fitness_4739c765614e8b5ecc686ca7,images/train/fitness_4739c765614e8b5ecc686ca7.jpg,학습,바벨 로우,C,prayer rug,0.3255,barbell,0.1486,maze,0.1036,dumbbell,0.0848,doormat,0.0711,True
+fitness_c89cf3ed969d280b2cf7b54a,images/train/fitness_c89cf3ed969d280b2cf7b54a.jpg,학습,바이시클 크런치,B,swing,0.4169,horizontal bar,0.1795,barbell,0.1735,dumbbell,0.0367,studio couch,0.0154,True
+fitness_914b3b30b3f76d6950f8d090,images/train/fitness_914b3b30b3f76d6950f8d090.jpg,학습,바이시클 크런치,B,barbell,0.2906,swing,0.2027,horizontal bar,0.1987,dumbbell,0.0341,punching bag,0.019,True
+fitness_c8d8df0687f45442dc2e9b73,images/train/fitness_c8d8df0687f45442dc2e9b73.jpg,학습,Y - Exercise,A,horizontal bar,0.5921,barbell,0.0901,parallel bars,0.0289,Rottweiler,0.0251,dumbbell,0.0182,True
+fitness_6ef21dcbeababe3631c085e3,images/train/fitness_6ef21dcbeababe3631c085e3.jpg,학습,바이시클 크런치,D,horizontal bar,0.5837,dumbbell,0.0965,barbell,0.0895,pole,0.0363,swing,0.0238,True
+fitness_3482868a89819b51b5a00d9d,images/train/fitness_3482868a89819b51b5a00d9d.jpg,학습,Y - Exercise,B,horizontal bar,0.3394,barbell,0.2825,punching bag,0.0974,balance beam,0.0755,parallel bars,0.0568,True
+fitness_547e129d272cba79dbe03317,images/train/fitness_547e129d272cba79dbe03317.jpg,학습,바이시클 크런치,A,swing,0.3573,horizontal bar,0.0664,barbell,0.0654,dumbbell,0.042,tripod,0.0361,True
+fitness_66425123f939498e979b056d,images/train/fitness_66425123f939498e979b056d.jpg,학습,바이시클 크런치,B,boxer,0.0682,swing,0.0526,racket,0.0498,Lhasa,0.0335,Staffordshire bullterrier,0.0287,False
+fitness_d2032c54e2011b40fedef400,images/train/fitness_d2032c54e2011b40fedef400.jpg,학습,Y - Exercise,A,Cardigan,0.0532,giant schnauzer,0.0471,schipperke,0.0467,Greater Swiss Mountain dog,0.0408,Labrador retriever,0.0376,False
+fitness_706433a0469f20451427bb07,images/train/fitness_706433a0469f20451427bb07.jpg,학습,바이시클 크런치,C,dumbbell,0.1133,horizontal bar,0.0957,barbell,0.0859,swing,0.0508,bow,0.0459,True
+fitness_0ccae09fe6f840e8d09dee6c,images/train/fitness_0ccae09fe6f840e8d09dee6c.jpg,학습,Y - Exercise,C,horizontal bar,0.3092,sleeping bag,0.0545,bow,0.0534,balance beam,0.0385,barbell,0.0381,True
+fitness_d011d83bd338639e01952a1a,images/train/fitness_d011d83bd338639e01952a1a.jpg,학습,Y - Exercise,A,barbell,0.386,dumbbell,0.1163,punching bag,0.042,binoculars,0.0358,horizontal bar,0.0339,True
+fitness_daa9c1d457d531f9a5e25d62,images/train/fitness_daa9c1d457d531f9a5e25d62.jpg,학습,바이시클 크런치,E,barbell,0.4206,dumbbell,0.2183,wing,0.095,horizontal bar,0.029,punching bag,0.0232,True
+fitness_4a0ccaf2c9e91d39a6d712ac,images/train/fitness_4a0ccaf2c9e91d39a6d712ac.jpg,학습,Y - Exercise,D,horizontal bar,0.716,barbell,0.0467,parallel bars,0.0363,swing,0.0273,pole,0.0262,True
+fitness_bd27bba9e63f3a261a214e09,images/train/fitness_bd27bba9e63f3a261a214e09.jpg,학습,Y - Exercise,E,warplane,0.1605,studio couch,0.1504,wing,0.1207,sleeping bag,0.1151,stretcher,0.0864,False
+fitness_d962b424227dd17aceff7efe,images/train/fitness_d962b424227dd17aceff7efe.jpg,학습,Y - Exercise,A,stretcher,0.1222,barbell,0.1031,warplane,0.0952,tripod,0.0853,binoculars,0.0786,True
+fitness_bda4cdbc80ff39214a83ac60,images/train/fitness_bda4cdbc80ff39214a83ac60.jpg,학습,Y - Exercise,E,sleeping bag,0.2335,stretcher,0.2094,horizontal bar,0.1518,barbell,0.0612,balance beam,0.0542,True
+fitness_1e64f1e55c075d50189f28ef,images/val/fitness_1e64f1e55c075d50189f28ef.jpg,검증,딥스,C,barbell,0.299,dumbbell,0.2894,swab,0.282,broom,0.0312,crutch,0.0216,True
+fitness_6b80a6b386ccd8f45a2928a3,images/val/fitness_6b80a6b386ccd8f45a2928a3.jpg,검증,케이블 크런치,D,barbell,0.6471,parallel bars,0.1851,dumbbell,0.045,horizontal bar,0.0399,forklift,0.0075,True
+fitness_61612cde115f553f1d7b9a1e,images/val/fitness_61612cde115f553f1d7b9a1e.jpg,검증,라잉 레그 레이즈,D,horizontal bar,0.3808,parallel bars,0.0982,barbell,0.0956,pole,0.0207,dumbbell,0.0182,True
+fitness_0df222b537828b2c55950b75,images/val/fitness_0df222b537828b2c55950b75.jpg,검증,바벨 런지,C,prayer rug,0.3164,barbell,0.1767,dumbbell,0.1665,maze,0.1492,doormat,0.0215,True
+fitness_6fc17d903a6dfafc214c4dcc,images/val/fitness_6fc17d903a6dfafc214c4dcc.jpg,검증,랫풀 다운,E,barbell,0.9397,dumbbell,0.0294,espresso maker,0.0049,horizontal bar,0.003,electric fan,0.0023,True
+fitness_aab3a0e087a5736f3a2ee334,images/val/fitness_aab3a0e087a5736f3a2ee334.jpg,검증,바벨 데드리프트,D,barbell,0.7934,dumbbell,0.1115,stage,0.0195,punching bag,0.0103,four-poster,0.01,True
+fitness_f67bc0963515a85feba43b25,images/val/fitness_f67bc0963515a85feba43b25.jpg,검증,덤벨 벤트오버 로우,D,barbell,0.9024,dumbbell,0.0703,punching bag,0.0055,stage,0.0053,tennis ball,0.0023,True
+fitness_fba08c62f5e89a10f8ee16ec,images/val/fitness_fba08c62f5e89a10f8ee16ec.jpg,검증,바벨 런지,D,barbell,0.5398,stage,0.1784,dumbbell,0.129,four-poster,0.0284,maze,0.018,True
+fitness_d5ba5d18701ce3c00f176505,images/val/fitness_d5ba5d18701ce3c00f176505.jpg,검증,로잉머신,C,barbell,0.7583,dumbbell,0.1898,horizontal bar,0.0059,vacuum,0.0056,jinrikisha,0.0046,True
+fitness_2d9740c93d474db0aede05c0,images/val/fitness_2d9740c93d474db0aede05c0.jpg,검증,로잉머신,B,barbell,0.3623,proboscis monkey,0.094,Pembroke,0.0583,toaster,0.0395,Saint Bernard,0.0293,True
+fitness_67dac7048aa392d7f06d84ac,images/val/fitness_67dac7048aa392d7f06d84ac.jpg,검증,케이블 크런치,E,barbell,0.926,dumbbell,0.0152,horizontal bar,0.0142,parallel bars,0.0063,forklift,0.0029,True
+fitness_15d319ff05fdc396f36e1b45,images/val/fitness_15d319ff05fdc396f36e1b45.jpg,검증,바이시클 크런치,E,barbell,0.2376,studio couch,0.1737,stretcher,0.1031,dumbbell,0.0614,wing,0.0478,True
+fitness_d92e64c2e686360931bbdf94,images/val/fitness_d92e64c2e686360931bbdf94.jpg,검증,바벨 데드리프트,C,barbell,0.4435,dumbbell,0.2398,prayer rug,0.0995,maze,0.0328,basketball,0.024,True
+fitness_a780ada9875b5b63060243a7,images/val/fitness_a780ada9875b5b63060243a7.jpg,검증,로잉머신,A,barbell,0.6431,dumbbell,0.2931,stage,0.0115,jinrikisha,0.0054,punching bag,0.0042,True
+fitness_19c83875bac7ed0871eeec15,images/val/fitness_19c83875bac7ed0871eeec15.jpg,검증,랫풀 다운,A,barbell,0.7751,dumbbell,0.087,stage,0.0831,horizontal bar,0.0133,punching bag,0.0075,True
+fitness_e74650115b9d38fe80f6c785,images/val/fitness_e74650115b9d38fe80f6c785.jpg,검증,덤벨 벤트오버 로우,B,barbell,0.8586,dumbbell,0.0248,punching bag,0.0216,jinrikisha,0.0151,racket,0.0103,True
+fitness_7a2a6ff32f3af41ed1e7d420,images/val/fitness_7a2a6ff32f3af41ed1e7d420.jpg,검증,덤벨 벤트오버 로우,C,barbell,0.4295,dumbbell,0.1904,prayer rug,0.0955,basketball,0.0614,maze,0.0612,True
+fitness_85d4cd439b771bc23f75d206,images/val/fitness_85d4cd439b771bc23f75d206.jpg,검증,Y - Exercise,E,stretcher,0.3793,bow,0.1082,barbell,0.1051,horizontal bar,0.0765,sleeping bag,0.0601,True
+fitness_37d00ade344625fc9b274599,images/val/fitness_37d00ade344625fc9b274599.jpg,검증,니푸쉬업,B,barbell,0.311,guillotine,0.2717,stretcher,0.05,trimaran,0.0384,vacuum,0.0372,True
+fitness_3df7f9977c500313355f891d,images/val/fitness_3df7f9977c500313355f891d.jpg,검증,딥스,A,barbell,0.8211,dumbbell,0.1197,horizontal bar,0.0173,stage,0.0123,balance beam,0.005,True
+fitness_d44d7a61f47e014a80fe88e1,images/val/fitness_d44d7a61f47e014a80fe88e1.jpg,검증,로잉머신,B,barbell,0.2616,proboscis monkey,0.2282,Pembroke,0.0657,toaster,0.0591,rotisserie,0.0213,True
+fitness_b8e7d6ab258316b6c1c5bf37,images/val/fitness_b8e7d6ab258316b6c1c5bf37.jpg,검증,딥스,B,barbell,0.5274,shopping cart,0.0819,parallel bars,0.0595,tricycle,0.0256,crutch,0.0238,True
+fitness_cbb9c459a58fcbb5c37eb72b,images/val/fitness_cbb9c459a58fcbb5c37eb72b.jpg,검증,라잉 레그 레이즈,E,barbell,0.5231,dumbbell,0.134,horizontal bar,0.0286,crutch,0.0277,stretcher,0.0264,True
+fitness_6df8fb2c05921544a77bab75,images/val/fitness_6df8fb2c05921544a77bab75.jpg,검증,케이블 크런치,D,barbell,0.7918,dumbbell,0.1138,parallel bars,0.0322,horizontal bar,0.011,forklift,0.0066,True
+fitness_8ec2624414b8194609267822,images/val/fitness_8ec2624414b8194609267822.jpg,검증,덤벨 벤트오버 로우,C,barbell,0.4117,dumbbell,0.3116,basketball,0.0453,prayer rug,0.0446,maze,0.0212,True
+fitness_83dfd519c444f666179c155f,images/val/fitness_83dfd519c444f666179c155f.jpg,검증,케이블 크런치,C,barbell,0.2977,dumbbell,0.2773,balance beam,0.1004,stretcher,0.0735,parallel bars,0.018,True
+fitness_7385f524da4a51b53f93068a,images/val/fitness_7385f524da4a51b53f93068a.jpg,검증,바벨 데드리프트,D,barbell,0.8076,dumbbell,0.1017,basketball,0.0179,stage,0.0158,punching bag,0.0088,True
+fitness_4b47f96f163a398a71871825,images/val/fitness_4b47f96f163a398a71871825.jpg,검증,덤벨 벤트오버 로우,E,barbell,0.6899,stage,0.1751,dumbbell,0.0357,punching bag,0.0089,volleyball,0.0074,True
+fitness_0bb0b8b7bcbdb3a6235a67ed,images/val/fitness_0bb0b8b7bcbdb3a6235a67ed.jpg,검증,딥스,C,swab,0.4937,dumbbell,0.1722,barbell,0.1626,crutch,0.037,plunger,0.0306,True
+fitness_321438d9b8f9e6a498c220a4,images/val/fitness_321438d9b8f9e6a498c220a4.jpg,검증,바벨 데드리프트,A,barbell,0.5977,punching bag,0.0727,dumbbell,0.0648,unicycle,0.0531,pool table,0.0326,True
+fitness_9d41600cdebecff73d7aacdb,images/val/fitness_9d41600cdebecff73d7aacdb.jpg,검증,니푸쉬업,E,guillotine,0.1665,stretcher,0.1401,horizontal bar,0.0648,barbell,0.0461,sliding door,0.0413,True
+fitness_c6ff22f2eed77c394c234ca6,images/val/fitness_c6ff22f2eed77c394c234ca6.jpg,검증,로잉머신,A,barbell,0.8242,dumbbell,0.1673,jinrikisha,0.0015,stage,0.0011,punching bag,0.0009,True
+fitness_ae1dec45b1f396bea37ad8dd,images/val/fitness_ae1dec45b1f396bea37ad8dd.jpg,검증,랫풀 다운,A,barbell,0.6319,stage,0.1261,dumbbell,0.0471,punching bag,0.022,forklift,0.0095,True
+fitness_70b135c717691dca1bf73679,images/val/fitness_70b135c717691dca1bf73679.jpg,검증,바벨 로우,C,prayer rug,0.5264,barbell,0.1595,maze,0.0936,doormat,0.0527,dumbbell,0.0439,True
+fitness_5ec7071a2692c9beb6d1ae2e,images/val/fitness_5ec7071a2692c9beb6d1ae2e.jpg,검증,니푸쉬업,C,bow,0.2624,swing,0.0728,guillotine,0.0697,trimaran,0.0438,horizontal bar,0.0421,True
+fitness_9401daeddf056e64831495f2,images/val/fitness_9401daeddf056e64831495f2.jpg,검증,바벨 데드리프트,E,barbell,0.7781,dumbbell,0.1345,stage,0.0445,volleyball,0.0056,punching bag,0.0034,True
+fitness_0b9279b0c9a50a2545273910,images/val/fitness_0b9279b0c9a50a2545273910.jpg,검증,로잉머신,B,barbell,0.943,dumbbell,0.0192,stage,0.0041,toaster,0.0032,steel drum,0.0013,True
+fitness_32aff2114f1ff9a44c55e0e3,images/val/fitness_32aff2114f1ff9a44c55e0e3.jpg,검증,바벨 데드리프트,B,barbell,0.7331,dumbbell,0.1638,stage,0.0214,racket,0.0125,punching bag,0.0108,True
+fitness_ce8bfbebed75dd4b879adbc5,images/val/fitness_ce8bfbebed75dd4b879adbc5.jpg,검증,바벨 런지,D,barbell,0.8916,dumbbell,0.0885,punching bag,0.0066,stage,0.0048,four-poster,0.0013,True
+fitness_05f7a0f732b64ce19ac0c217,images/val/fitness_05f7a0f732b64ce19ac0c217.jpg,검증,Y - Exercise,E,bow,0.5123,stretcher,0.3379,barbell,0.0153,rifle,0.0131,horizontal bar,0.0122,True
+fitness_3877dbce9036c0891deec89c,images/val/fitness_3877dbce9036c0891deec89c.jpg,검증,로잉머신,C,barbell,0.6742,dumbbell,0.2525,balance beam,0.0133,iron,0.0061,jinrikisha,0.006,True
+fitness_c1c95661e50f799737a8c28d,images/val/fitness_c1c95661e50f799737a8c28d.jpg,검증,바벨 데드리프트,C,barbell,0.4455,dumbbell,0.2018,ping-pong ball,0.0665,prayer rug,0.0441,doormat,0.0339,True
+fitness_4db885541c19e46ada4368f0,images/val/fitness_4db885541c19e46ada4368f0.jpg,검증,니푸쉬업,B,pug,0.2269,horizontal bar,0.1039,boxer,0.0857,parallel bars,0.0612,barbell,0.0592,True
+fitness_330f87e35bb7a1c32ec1e53f,images/val/fitness_330f87e35bb7a1c32ec1e53f.jpg,검증,덤벨 벤트오버 로우,B,barbell,0.7654,dumbbell,0.0415,parallel bars,0.0242,horizontal bar,0.0236,stage,0.0222,True
+fitness_87a6228bcc0ae8662b16c7ab,images/val/fitness_87a6228bcc0ae8662b16c7ab.jpg,검증,Y - Exercise,B,horizontal bar,0.1389,barbell,0.1033,stretcher,0.0918,punching bag,0.0916,wing,0.0904,True
+fitness_ec91407cdad4e9a2bf0c638a,images/val/fitness_ec91407cdad4e9a2bf0c638a.jpg,검증,딥스,D,barbell,0.5125,parallel bars,0.2107,balance beam,0.0813,dumbbell,0.0376,vacuum,0.0287,True
+fitness_0e28ae316c2319ca2d613bcc,images/val/fitness_0e28ae316c2319ca2d613bcc.jpg,검증,니푸쉬업,B,Cardigan,0.1513,Samoyed,0.1239,Pekinese,0.0788,Sealyham terrier,0.0513,Great Pyrenees,0.0462,False
+fitness_2c7b3ae8b2d542c437b5c5f3,images/val/fitness_2c7b3ae8b2d542c437b5c5f3.jpg,검증,바벨 데드리프트,D,barbell,0.9088,dumbbell,0.0629,punching bag,0.0156,basketball,0.0021,horizontal bar,0.0018,True
+fitness_fa5053ddca5d610cbbef17fc,images/val/fitness_fa5053ddca5d610cbbef17fc.jpg,검증,로잉머신,E,barbell,0.9659,dumbbell,0.0275,spotlight,0.0005,punching bag,0.0004,forklift,0.0003,True
+fitness_3b048ce475dc06fe8e54ec48,images/val/fitness_3b048ce475dc06fe8e54ec48.jpg,검증,덤벨 벤트오버 로우,B,barbell,0.7674,dumbbell,0.0744,punching bag,0.0315,racket,0.0127,horizontal bar,0.0099,True
+fitness_c61dd861119372f7de965b0f,images/val/fitness_c61dd861119372f7de965b0f.jpg,검증,덤벨 벤트오버 로우,B,barbell,0.7558,dumbbell,0.0813,horizontal bar,0.0262,basketball,0.019,stage,0.0183,True
+fitness_6a10503133934e5d5db7f390,images/val/fitness_6a10503133934e5d5db7f390.jpg,검증,딥스,D,parallel bars,0.3995,barbell,0.3484,balance beam,0.048,dumbbell,0.0454,horizontal bar,0.0385,True
+fitness_f4af8b80493c95d3548e2465,images/val/fitness_f4af8b80493c95d3548e2465.jpg,검증,니푸쉬업,B,Cardigan,0.2261,Samoyed,0.1174,guillotine,0.0492,West Highland white terrier,0.0378,barbell,0.0339,True
+fitness_d1f10c49120010f0505e6161,images/val/fitness_d1f10c49120010f0505e6161.jpg,검증,랫풀 다운,B,barbell,0.8957,dumbbell,0.0289,forklift,0.0098,horizontal bar,0.0066,moving van,0.0061,True
+fitness_748de6df04fa600171fd6c6d,images/val/fitness_748de6df04fa600171fd6c6d.jpg,검증,랫풀 다운,D,barbell,0.3355,scale,0.0705,espresso maker,0.0598,guillotine,0.0409,dumbbell,0.0381,True
+fitness_a0e050f4929a086e820ba6ba,images/val/fitness_a0e050f4929a086e820ba6ba.jpg,검증,바벨 로우,E,barbell,0.8409,dumbbell,0.0693,stage,0.028,racket,0.0109,parallel bars,0.0062,True
+fitness_4d33279b5b30970d90a9c686,images/val/fitness_4d33279b5b30970d90a9c686.jpg,검증,바벨 데드리프트,D,barbell,0.8567,dumbbell,0.1076,punching bag,0.0119,basketball,0.0032,ping-pong ball,0.0025,True
+fitness_c13c980390b4960646a57be5,images/val/fitness_c13c980390b4960646a57be5.jpg,검증,바벨 런지,C,barbell,0.6052,dumbbell,0.2366,prayer rug,0.0221,maze,0.0217,horizontal bar,0.0122,True
+fitness_acc9d6ef5b02671e798e4292,images/val/fitness_acc9d6ef5b02671e798e4292.jpg,검증,니푸쉬업,C,bow,0.1141,barbell,0.1119,horizontal bar,0.1035,guillotine,0.0574,stretcher,0.0442,True
+fitness_16a8e459d8ecc8c13209e41f,images/val/fitness_16a8e459d8ecc8c13209e41f.jpg,검증,Y - Exercise,C,sliding door,0.1014,bow,0.0836,sleeping bag,0.0593,horizontal bar,0.0411,prayer rug,0.0313,True
+fitness_5eb0579db79abc4d6c488202,images/val/fitness_5eb0579db79abc4d6c488202.jpg,검증,바벨 로우,B,barbell,0.6811,dumbbell,0.0716,stage,0.0657,horizontal bar,0.0334,parallel bars,0.0249,True
+fitness_fa97b436b302b761d825c0d0,images/val/fitness_fa97b436b302b761d825c0d0.jpg,검증,바벨 런지,B,barbell,0.7535,dumbbell,0.0753,stage,0.0445,punching bag,0.0216,broom,0.0187,True
+fitness_f4de9f4a1864542f2026e7ea,images/val/fitness_f4de9f4a1864542f2026e7ea.jpg,검증,바벨 로우,A,barbell,0.8906,dumbbell,0.0987,stage,0.005,ping-pong ball,0.0008,volleyball,0.0007,True
+fitness_2bf6f9965c60a7a5b583900a,images/val/fitness_2bf6f9965c60a7a5b583900a.jpg,검증,Y - Exercise,D,horizontal bar,0.4496,sleeping bag,0.1248,barbell,0.0728,pole,0.0566,stretcher,0.038,True
+fitness_fb566d81910b884cf78cfd16,images/val/fitness_fb566d81910b884cf78cfd16.jpg,검증,딥스,D,barbell,0.4373,parallel bars,0.3205,balance beam,0.0598,vacuum,0.0319,dumbbell,0.0275,True
+fitness_246419fe7e89e42dba021d5f,images/val/fitness_246419fe7e89e42dba021d5f.jpg,검증,바이시클 크런치,E,barbell,0.4119,stretcher,0.1041,dumbbell,0.0525,studio couch,0.0514,wing,0.049,True
+fitness_e0abfa42936356f194ac7cf7,images/val/fitness_e0abfa42936356f194ac7cf7.jpg,검증,랫풀 다운,D,barbell,0.1559,espresso maker,0.1341,guillotine,0.0637,sewing machine,0.0537,scale,0.0497,True
+fitness_096a0f5936cb058b51f6c9c3,images/val/fitness_096a0f5936cb058b51f6c9c3.jpg,검증,니푸쉬업,D,horizontal bar,0.4455,pole,0.2256,guillotine,0.0522,barbell,0.0501,swing,0.05,True
+fitness_a8a72bf842c7e108ec039e62,images/val/fitness_a8a72bf842c7e108ec039e62.jpg,검증,니푸쉬업,B,barbell,0.156,stretcher,0.1169,trimaran,0.1136,guillotine,0.0837,catamaran,0.0732,True
+fitness_c5e7eb81282b7594a442651a,images/val/fitness_c5e7eb81282b7594a442651a.jpg,검증,라잉 레그 레이즈,C,horizontal bar,0.1156,tennis ball,0.0636,Sealyham terrier,0.0504,Samoyed,0.0316,Old English sheepdog,0.0313,True
+fitness_8b0550afe3c0a35162d37df2,images/val/fitness_8b0550afe3c0a35162d37df2.jpg,검증,바벨 데드리프트,A,barbell,0.7626,dumbbell,0.1761,horizontal bar,0.0091,stage,0.0077,parallel bars,0.0064,True
+fitness_3e9a8118682d4d05644438f4,images/val/fitness_3e9a8118682d4d05644438f4.jpg,검증,바벨 데드리프트,D,barbell,0.7444,dumbbell,0.1692,stage,0.0127,punching bag,0.0125,basketball,0.0109,True
+fitness_8a5a9fb117849871fae3ef7a,images/val/fitness_8a5a9fb117849871fae3ef7a.jpg,검증,덤벨 벤트오버 로우,A,barbell,0.6984,dumbbell,0.1432,stage,0.0484,pool table,0.0173,volleyball,0.0154,True
+fitness_0fcc74d86cd8043486e5e7d3,images/val/fitness_0fcc74d86cd8043486e5e7d3.jpg,검증,랫풀 다운,E,barbell,0.8944,dumbbell,0.0306,espresso maker,0.0081,electric fan,0.007,projector,0.006,True
+fitness_36bbc9fc5a66efd159dafa34,images/val/fitness_36bbc9fc5a66efd159dafa34.jpg,검증,니푸쉬업,D,horizontal bar,0.3187,guillotine,0.2783,pole,0.1069,trimaran,0.0804,swing,0.0415,True
+fitness_418d4985d7914fd8c0c6c4ed,images/val/fitness_418d4985d7914fd8c0c6c4ed.jpg,검증,라잉 레그 레이즈,E,barbell,0.4045,dumbbell,0.2178,horizontal bar,0.0594,crutch,0.0283,punching bag,0.0118,True
+fitness_db19b8243d64ce74715be1a3,images/val/fitness_db19b8243d64ce74715be1a3.jpg,검증,덤벨 벤트오버 로우,C,prayer rug,0.2511,maze,0.1805,doormat,0.1192,barbell,0.117,dumbbell,0.0595,True
+fitness_557231e00b7b7494eb555bb6,images/val/fitness_557231e00b7b7494eb555bb6.jpg,검증,로잉머신,D,parallel bars,0.3187,barbell,0.2234,stretcher,0.0666,jinrikisha,0.0659,horizontal bar,0.0574,True
+fitness_6e5c347aeb0f036369969cbe,images/val/fitness_6e5c347aeb0f036369969cbe.jpg,검증,라잉 레그 레이즈,A,swing,0.1348,punching bag,0.0818,barbell,0.0575,horizontal bar,0.0536,dumbbell,0.0519,True
+fitness_677f5d754399e3ae62fd1eee,images/val/fitness_677f5d754399e3ae62fd1eee.jpg,검증,Y - Exercise,C,bow,0.1226,sliding door,0.088,horizontal bar,0.0517,sleeping bag,0.045,pole,0.0277,True
+fitness_426172b89e56d1de1e90e210,images/val/fitness_426172b89e56d1de1e90e210.jpg,검증,라잉 레그 레이즈,C,horizontal bar,0.3083,racket,0.0733,bow,0.0699,stretcher,0.0349,balance beam,0.0347,True
+fitness_0fe781a59c66e43242c5aae5,images/val/fitness_0fe781a59c66e43242c5aae5.jpg,검증,바벨 데드리프트,E,barbell,0.815,dumbbell,0.0816,stage,0.0207,punching bag,0.007,pool table,0.0063,True
+fitness_69e632655e51b72e97ba5984,images/val/fitness_69e632655e51b72e97ba5984.jpg,검증,니푸쉬업,E,barbell,0.1421,guillotine,0.1099,stretcher,0.0896,sliding door,0.0491,rocking chair,0.0455,True
+fitness_c288cbefd359c0196a3f281c,images/val/fitness_c288cbefd359c0196a3f281c.jpg,검증,바벨 로우,E,barbell,0.8747,dumbbell,0.051,stage,0.035,racket,0.0055,volleyball,0.0017,True
+fitness_e165797e5e00ae8303fb763b,images/val/fitness_e165797e5e00ae8303fb763b.jpg,검증,랫풀 다운,E,barbell,0.9208,dumbbell,0.0279,horizontal bar,0.0099,forklift,0.0062,steel drum,0.0051,True
+fitness_db51260250d1ca6e3d869990,images/val/fitness_db51260250d1ca6e3d869990.jpg,검증,바벨 런지,B,barbell,0.8655,dumbbell,0.0676,stage,0.0202,punching bag,0.0074,broom,0.0073,True
+fitness_289f13c2fb90df9c9d8e325e,images/val/fitness_289f13c2fb90df9c9d8e325e.jpg,검증,라잉 레그 레이즈,B,basset,0.1812,boxer,0.0921,Greater Swiss Mountain dog,0.0764,beagle,0.05,Cardigan,0.0468,False
+fitness_0ead74803fd3d46c8a815e02,images/val/fitness_0ead74803fd3d46c8a815e02.jpg,검증,덤벨 벤트오버 로우,E,barbell,0.566,stage,0.1451,dumbbell,0.0348,four-poster,0.0199,prayer rug,0.0198,True
+fitness_033c9326ec79a572a982b35b,images/val/fitness_033c9326ec79a572a982b35b.jpg,검증,딥스,E,barbell,0.806,dumbbell,0.064,crutch,0.0348,swab,0.0262,broom,0.0062,True
+fitness_4cf0838fe6d334d2fac67766,images/val/fitness_4cf0838fe6d334d2fac67766.jpg,검증,덤벨 벤트오버 로우,E,barbell,0.8425,dumbbell,0.0493,punching bag,0.0252,stage,0.0239,prayer rug,0.0052,True
+fitness_378d1a028752cbdc88773d94,images/val/fitness_378d1a028752cbdc88773d94.jpg,검증,니푸쉬업,C,barbell,0.2325,horizontal bar,0.091,bow,0.0535,balance beam,0.0525,stretcher,0.0297,True
+fitness_b91627b54d6cdd289fb06f48,images/val/fitness_b91627b54d6cdd289fb06f48.jpg,검증,로잉머신,C,barbell,0.3618,dumbbell,0.1918,jinrikisha,0.0797,horizontal bar,0.058,solar dish,0.0534,True
+fitness_be4f1d2f593b8eff15e469f8,images/val/fitness_be4f1d2f593b8eff15e469f8.jpg,검증,니푸쉬업,C,guillotine,0.0717,bow,0.059,wing,0.038,missile,0.0326,trimaran,0.0305,False
+fitness_661facdf2fc3cb3de7fbb869,images/val/fitness_661facdf2fc3cb3de7fbb869.jpg,검증,니푸쉬업,B,pug,0.093,guillotine,0.0699,barbell,0.0512,stretcher,0.0446,Pekinese,0.0402,True
+fitness_4cac66d32037230d7b91f7fb,images/val/fitness_4cac66d32037230d7b91f7fb.jpg,검증,바이시클 크런치,D,horizontal bar,0.5783,bow,0.1512,parallel bars,0.0375,pole,0.0304,barbell,0.0172,True
+fitness_4aa2c269c2a5ace736579586,images/val/fitness_4aa2c269c2a5ace736579586.jpg,검증,바이시클 크런치,C,mosquito net,0.11,theater curtain,0.0745,bow,0.0652,wardrobe,0.0593,sliding door,0.0586,False
+fitness_4afb94c80f6ca67bdb7d3bb7,images/val/fitness_4afb94c80f6ca67bdb7d3bb7.jpg,검증,덤벨 벤트오버 로우,B,barbell,0.756,dumbbell,0.0624,horizontal bar,0.0207,stage,0.0137,patio,0.012,True
+fitness_d847f7ceac50b8bbde5e37f9,images/val/fitness_d847f7ceac50b8bbde5e37f9.jpg,검증,딥스,D,barbell,0.4608,parallel bars,0.2441,dumbbell,0.0731,swab,0.0398,horizontal bar,0.0346,True
+fitness_baf4b405efd94cc8acfde053,images/val/fitness_baf4b405efd94cc8acfde053.jpg,검증,니푸쉬업,B,barbell,0.6962,racket,0.0413,guillotine,0.034,tennis ball,0.0254,horizontal bar,0.0212,True
+fitness_1f8329ed749df9a4f676e436,images/val/fitness_1f8329ed749df9a4f676e436.jpg,검증,로잉머신,E,barbell,0.973,dumbbell,0.0248,punching bag,0.0004,spotlight,0.0002,forklift,1e-04,True
+fitness_7c766061c891687ba5b3a600,images/val/fitness_7c766061c891687ba5b3a600.jpg,검증,딥스,D,barbell,0.5311,parallel bars,0.1772,dumbbell,0.0586,balance beam,0.0414,swab,0.0241,True
+fitness_c833684f2ae275033086acf6,images/val/fitness_c833684f2ae275033086acf6.jpg,검증,덤벨 벤트오버 로우,A,barbell,0.6952,dumbbell,0.1961,stage,0.0424,pool table,0.0136,punching bag,0.0055,True
+fitness_858b26420e74157b96323890,images/val/fitness_858b26420e74157b96323890.jpg,검증,랫풀 다운,C,barbell,0.4954,dumbbell,0.2559,tricycle,0.0313,barber chair,0.0192,unicycle,0.0133,True
+fitness_338155b70db00f1ff53761e4,images/val/fitness_338155b70db00f1ff53761e4.jpg,검증,로잉머신,E,barbell,0.7818,dumbbell,0.0468,stage,0.0408,spotlight,0.0185,microphone,0.0158,True
+fitness_977bb23c64f7ef08dd62503b,images/val/fitness_977bb23c64f7ef08dd62503b.jpg,검증,로잉머신,B,barbell,0.9813,dumbbell,0.0087,toaster,0.0008,rotisserie,0.0008,moving van,0.0004,True
+fitness_6abde6953f7b739533703c09,images/val/fitness_6abde6953f7b739533703c09.jpg,검증,딥스,B,barbell,0.6845,parallel bars,0.084,dumbbell,0.0499,crutch,0.0278,vacuum,0.0177,True
+fitness_f7540f5e30aa9b385a2105f6,images/val/fitness_f7540f5e30aa9b385a2105f6.jpg,검증,로잉머신,E,barbell,0.9782,dumbbell,0.0209,punching bag,0.0002,spotlight,1e-04,stage,1e-04,True
+fitness_54ee44e2a0d784e5ca4922f2,images/val/fitness_54ee44e2a0d784e5ca4922f2.jpg,검증,로잉머신,B,barbell,0.9294,dumbbell,0.0117,rotisserie,0.0038,toaster,0.0029,jinrikisha,0.0028,True
+fitness_f2addcbbf75ad76b7fab29b0,images/val/fitness_f2addcbbf75ad76b7fab29b0.jpg,검증,바이시클 크런치,C,horizontal bar,0.07,prayer rug,0.0447,studio couch,0.041,sliding door,0.0406,stretcher,0.0332,True
+fitness_80366a0d6848ac43f032dc54,images/val/fitness_80366a0d6848ac43f032dc54.jpg,검증,랫풀 다운,C,barbell,0.407,dumbbell,0.244,unicycle,0.1243,tricycle,0.0974,barber chair,0.0108,True
+fitness_3eeceb2145e5e2d19d126e00,images/val/fitness_3eeceb2145e5e2d19d126e00.jpg,검증,Y - Exercise,A,stretcher,0.1457,barbell,0.0869,horizontal bar,0.0622,crutch,0.0564,sleeping bag,0.0394,True
+fitness_8e08972fcf334696d60a8900,images/val/fitness_8e08972fcf334696d60a8900.jpg,검증,케이블 크런치,B,barbell,0.8443,forklift,0.0385,jinrikisha,0.0174,moving van,0.0082,dumbbell,0.0079,True
+fitness_55591c4f106709db91b52887,images/val/fitness_55591c4f106709db91b52887.jpg,검증,랫풀 다운,D,barbell,0.2679,dumbbell,0.095,guillotine,0.0827,parallel bars,0.0405,vacuum,0.0295,True
+fitness_4139a5792353c358905080a4,images/val/fitness_4139a5792353c358905080a4.jpg,검증,니푸쉬업,B,barbell,0.8173,guillotine,0.027,dumbbell,0.0207,racket,0.0152,vacuum,0.0148,True
+fitness_a8e20c22ab8fea6354f187d0,images/val/fitness_a8e20c22ab8fea6354f187d0.jpg,검증,랫풀 다운,D,barbell,0.6345,guillotine,0.0512,dumbbell,0.0311,sewing machine,0.0224,scale,0.0191,True
+fitness_8dc3997143bd3742140c461a,images/val/fitness_8dc3997143bd3742140c461a.jpg,검증,덤벨 벤트오버 로우,E,barbell,0.6318,stage,0.1179,dumbbell,0.0378,four-poster,0.0172,prayer rug,0.0153,True
+fitness_c843ae4c44144d8536cacb16,images/val/fitness_c843ae4c44144d8536cacb16.jpg,검증,바벨 런지,D,barbell,0.6729,dumbbell,0.1366,stage,0.0961,punching bag,0.0187,volleyball,0.0063,True
+fitness_724360fb553346d5a365081a,images/val/fitness_724360fb553346d5a365081a.jpg,검증,라잉 레그 레이즈,D,horizontal bar,0.4706,parallel bars,0.0479,barbell,0.0446,boxer,0.0411,American Staffordshire terrier,0.0279,True
+fitness_9b8b51f953dd69bbfdd06f43,images/val/fitness_9b8b51f953dd69bbfdd06f43.jpg,검증,딥스,E,barbell,0.8583,dumbbell,0.047,crutch,0.0145,parallel bars,0.0106,swab,0.0081,True
+fitness_b39ffec1c92bb27c3b438204,images/val/fitness_b39ffec1c92bb27c3b438204.jpg,검증,덤벨 벤트오버 로우,C,barbell,0.3076,prayer rug,0.2763,dumbbell,0.1082,maze,0.0934,doormat,0.0401,True
+fitness_2abb015bd5bfc249ee825e7c,images/val/fitness_2abb015bd5bfc249ee825e7c.jpg,검증,Y - Exercise,B,horizontal bar,0.2876,sleeping bag,0.1089,parallel bars,0.1067,stretcher,0.0914,balance beam,0.0571,True
+fitness_3858d2cbcdaf4ace11a9653d,images/val/fitness_3858d2cbcdaf4ace11a9653d.jpg,검증,딥스,C,barbell,0.4405,dumbbell,0.4104,swab,0.0671,plunger,0.0226,broom,0.0085,True
+fitness_93117784ff956c65fc214162,images/val/fitness_93117784ff956c65fc214162.jpg,검증,딥스,B,barbell,0.5953,parallel bars,0.1612,crutch,0.0401,vacuum,0.0277,horizontal bar,0.0273,True
+fitness_0945202ed7a8dff335d1fee4,images/val/fitness_0945202ed7a8dff335d1fee4.jpg,검증,라잉 레그 레이즈,A,swing,0.1075,basset,0.0529,studio couch,0.0395,Shih-Tzu,0.0387,clumber,0.0358,False
+fitness_b0320631e1da8c736781b9af,images/val/fitness_b0320631e1da8c736781b9af.jpg,검증,바벨 로우,D,barbell,0.775,dumbbell,0.0977,punching bag,0.0179,basketball,0.017,parallel bars,0.0073,True
+fitness_5a6c5774a7292c161a2259a1,images/val/fitness_5a6c5774a7292c161a2259a1.jpg,검증,딥스,B,barbell,0.4842,parallel bars,0.1793,crutch,0.0833,vacuum,0.0617,swab,0.0412,True
+fitness_d592560e4a04da8509467d9e,images/val/fitness_d592560e4a04da8509467d9e.jpg,검증,랫풀 다운,E,barbell,0.9306,dumbbell,0.0206,horizontal bar,0.0052,scale,0.0038,electric fan,0.0036,True
+fitness_5796adc9b26d814d04879667,images/val/fitness_5796adc9b26d814d04879667.jpg,검증,바벨 데드리프트,A,barbell,0.7694,dumbbell,0.1424,volleyball,0.0166,basketball,0.0144,ping-pong ball,0.012,True
+fitness_1328c6ecc9697549f77e3163,images/val/fitness_1328c6ecc9697549f77e3163.jpg,검증,바이시클 크런치,D,horizontal bar,0.3613,barbell,0.1146,pole,0.0702,parallel bars,0.0262,dumbbell,0.0249,True
+fitness_7b1de34f795ef7011cf91071,images/val/fitness_7b1de34f795ef7011cf91071.jpg,검증,덤벨 벤트오버 로우,E,barbell,0.5062,stage,0.2649,punching bag,0.0326,dumbbell,0.0314,four-poster,0.0115,True
+fitness_96f8952755f0347c32b2592b,images/val/fitness_96f8952755f0347c32b2592b.jpg,검증,로잉머신,A,barbell,0.4478,dumbbell,0.15,stage,0.0703,toaster,0.0361,rotisserie,0.0132,True
+fitness_ada0b417532f93948eeee7c3,images/val/fitness_ada0b417532f93948eeee7c3.jpg,검증,바벨 로우,E,barbell,0.8082,dumbbell,0.0807,stage,0.0271,racket,0.0119,volleyball,0.01,True
+fitness_6e4eb8b03734bb3c2a5fc6cd,images/val/fitness_6e4eb8b03734bb3c2a5fc6cd.jpg,검증,바벨 런지,B,barbell,0.8623,dumbbell,0.0642,punching bag,0.0158,stage,0.0115,racket,0.0078,True
+fitness_860cbb0cf2e8f303adb66284,images/val/fitness_860cbb0cf2e8f303adb66284.jpg,검증,딥스,B,barbell,0.6384,parallel bars,0.1136,crutch,0.061,swab,0.0455,vacuum,0.0355,True
+fitness_22e5cfd7fe9b3c3b732dd50c,images/val/fitness_22e5cfd7fe9b3c3b732dd50c.jpg,검증,라잉 레그 레이즈,A,basset,0.3325,Cardigan,0.0831,Pembroke,0.0707,clumber,0.043,beagle,0.0347,False
+fitness_596078fc4e769132cbb760f4,images/val/fitness_596078fc4e769132cbb760f4.jpg,검증,바벨 데드리프트,D,barbell,0.8431,dumbbell,0.1007,basketball,0.0087,stage,0.0084,punching bag,0.0053,True
+fitness_f5f32031d3e00213074994b5,images/val/fitness_f5f32031d3e00213074994b5.jpg,검증,Y - Exercise,A,wing,0.1709,stretcher,0.1356,warplane,0.0805,barbell,0.058,dumbbell,0.0411,True
+fitness_2e18179c1b89b9b4ffda272a,images/val/fitness_2e18179c1b89b9b4ffda272a.jpg,검증,Y - Exercise,D,horizontal bar,0.497,sleeping bag,0.1596,pole,0.0627,barbell,0.0452,parallel bars,0.0379,True
+fitness_fd7a2558558f8a7db668675a,images/val/fitness_fd7a2558558f8a7db668675a.jpg,검증,바벨 데드리프트,E,barbell,0.7453,stage,0.0869,dumbbell,0.0427,volleyball,0.009,punching bag,0.0086,True
+fitness_fcc02038591b3cfbf4310bef,images/val/fitness_fcc02038591b3cfbf4310bef.jpg,검증,니푸쉬업,C,bow,0.1834,horizontal bar,0.0943,swing,0.0624,barbell,0.0563,guillotine,0.0516,True
+fitness_703278fa1b8bba415b118990,images/val/fitness_703278fa1b8bba415b118990.jpg,검증,덤벨 벤트오버 로우,B,barbell,0.7992,dumbbell,0.0611,horizontal bar,0.0149,stage,0.0136,patio,0.0077,True
+fitness_7982a5763a902c0589bb4e24,images/val/fitness_7982a5763a902c0589bb4e24.jpg,검증,로잉머신,E,barbell,0.9705,dumbbell,0.0273,punching bag,0.0004,spotlight,0.0002,unicycle,1e-04,True
+fitness_77b961b0485c1705c4534d5d,images/val/fitness_77b961b0485c1705c4534d5d.jpg,검증,랫풀 다운,E,barbell,0.944,dumbbell,0.0285,horizontal bar,0.0045,forklift,0.0036,steel drum,0.0019,True
+fitness_2f66fdd26528c004bce3a32a,images/val/fitness_2f66fdd26528c004bce3a32a.jpg,검증,로잉머신,B,barbell,0.9874,dumbbell,0.0073,toaster,0.0007,rotisserie,0.0002,jinrikisha,0.0002,True
+fitness_066d99d26a4f1ad942a367f4,images/val/fitness_066d99d26a4f1ad942a367f4.jpg,검증,바벨 런지,A,barbell,0.8895,dumbbell,0.0578,stage,0.0295,horizontal bar,0.0055,volleyball,0.003,True
+fitness_6ca56c17b33be1dfe44df48e,images/val/fitness_6ca56c17b33be1dfe44df48e.jpg,검증,Y - Exercise,E,stretcher,0.579,bow,0.1625,barbell,0.0612,dumbbell,0.0262,warplane,0.0244,True
+fitness_45f868d88c2f9b5b26f5f140,images/val/fitness_45f868d88c2f9b5b26f5f140.jpg,검증,라잉 레그 레이즈,E,barbell,0.4799,dumbbell,0.0895,horizontal bar,0.0358,stretcher,0.0304,jean,0.0275,True
+fitness_80712571473ba0e7593539ed,images/val/fitness_80712571473ba0e7593539ed.jpg,검증,니푸쉬업,B,guillotine,0.2848,barbell,0.2733,racket,0.0534,stretcher,0.0296,bow,0.0268,True
+fitness_9e494a2fc576109e6abde9b9,images/val/fitness_9e494a2fc576109e6abde9b9.jpg,검증,라잉 레그 레이즈,C,horizontal bar,0.2604,balance beam,0.0348,racket,0.0289,parallel bars,0.0262,stretcher,0.0224,True
+fitness_a7fa27acbe39251a5d0ca0ab,images/val/fitness_a7fa27acbe39251a5d0ca0ab.jpg,검증,케이블 크런치,B,barbell,0.9329,dumbbell,0.0185,forklift,0.0105,vacuum,0.007,punching bag,0.004,True
+fitness_1defc3182edd8569697c51f5,images/val/fitness_1defc3182edd8569697c51f5.jpg,검증,니푸쉬업,D,horizontal bar,0.3911,barbell,0.183,pole,0.1028,guillotine,0.0972,parallel bars,0.0643,True
+fitness_a40f818970db23543ed8ab08,images/val/fitness_a40f818970db23543ed8ab08.jpg,검증,바벨 데드리프트,D,barbell,0.8636,dumbbell,0.0965,basketball,0.0054,stage,0.0047,punching bag,0.0034,True
+fitness_cd18c2570f75cf942b4ead12,images/val/fitness_cd18c2570f75cf942b4ead12.jpg,검증,딥스,D,barbell,0.6788,parallel bars,0.1233,dumbbell,0.0519,balance beam,0.0473,broom,0.0148,True
+fitness_70c1462e8fa0fcc0f85e7942,images/val/fitness_70c1462e8fa0fcc0f85e7942.jpg,검증,랫풀 다운,E,barbell,0.9629,dumbbell,0.0111,forklift,0.0065,horizontal bar,0.0029,parallel bars,0.0017,True
+fitness_8bffc30098b5316c67334c43,images/val/fitness_8bffc30098b5316c67334c43.jpg,검증,케이블 크런치,B,barbell,0.9559,forklift,0.0092,dumbbell,0.0071,moving van,0.0033,horizontal bar,0.0021,True
+fitness_5610b47edcc17925a93a024c,images/val/fitness_5610b47edcc17925a93a024c.jpg,검증,라잉 레그 레이즈,C,horizontal bar,0.2767,balance beam,0.178,stretcher,0.0612,parallel bars,0.0387,bow,0.0327,True
+fitness_a73857eb9d741c1012f8aefe,images/val/fitness_a73857eb9d741c1012f8aefe.jpg,검증,딥스,C,dumbbell,0.321,swab,0.2661,barbell,0.1715,broom,0.0356,crutch,0.0342,True
+fitness_2feeb070f813fa911860e99d,images/val/fitness_2feeb070f813fa911860e99d.jpg,검증,니푸쉬업,D,barbell,0.4832,horizontal bar,0.2654,guillotine,0.0805,pole,0.0398,parallel bars,0.0272,True
+fitness_5f38fccb86c03c6513bea21b,images/val/fitness_5f38fccb86c03c6513bea21b.jpg,검증,로잉머신,E,barbell,0.9405,dumbbell,0.0418,spotlight,0.0016,punching bag,0.0011,projector,0.001,True
+fitness_2892895ed1f29becc083dec6,images/val/fitness_2892895ed1f29becc083dec6.jpg,검증,바벨 로우,D,barbell,0.8212,dumbbell,0.0336,Rottweiler,0.0241,miniature pinscher,0.0164,horizontal bar,0.0153,True
+fitness_af53de1c65f6dc326d3b979f,images/val/fitness_af53de1c65f6dc326d3b979f.jpg,검증,딥스,D,barbell,0.4538,parallel bars,0.4007,dumbbell,0.0395,horizontal bar,0.0214,swab,0.0185,True
+fitness_3218007d1d9c1a421b4c2fe3,images/val/fitness_3218007d1d9c1a421b4c2fe3.jpg,검증,바벨 런지,E,barbell,0.9359,dumbbell,0.0298,stage,0.0213,punching bag,0.0033,racket,0.0012,True
+fitness_79e4b5a873f8ac4488f1dff2,images/val/fitness_79e4b5a873f8ac4488f1dff2.jpg,검증,Y - Exercise,A,stretcher,0.1431,horizontal bar,0.0877,barbell,0.0817,punching bag,0.0584,crutch,0.0494,True
+fitness_63b9d6d916f22cefc9bb3d28,images/val/fitness_63b9d6d916f22cefc9bb3d28.jpg,검증,Y - Exercise,A,barbell,0.2022,horizontal bar,0.1328,stretcher,0.0779,dumbbell,0.0695,pole,0.0317,True
+fitness_bb28257853f7fd34a51738f4,images/val/fitness_bb28257853f7fd34a51738f4.jpg,검증,딥스,A,barbell,0.7491,dumbbell,0.1131,horizontal bar,0.0616,balance beam,0.0336,parallel bars,0.0094,True
+fitness_0dbedb40725e27d43b8165d7,images/val/fitness_0dbedb40725e27d43b8165d7.jpg,검증,바벨 런지,B,barbell,0.616,stage,0.201,dumbbell,0.0259,punching bag,0.0197,forklift,0.0066,True
+fitness_709f8d93b13cf5b6496aff1a,images/val/fitness_709f8d93b13cf5b6496aff1a.jpg,검증,바벨 데드리프트,C,barbell,0.4514,dumbbell,0.2405,prayer rug,0.1177,maze,0.0467,basketball,0.0204,True
+fitness_25c38f20cf84eba6ea1cf300,images/val/fitness_25c38f20cf84eba6ea1cf300.jpg,검증,라잉 레그 레이즈,D,horizontal bar,0.7606,parallel bars,0.1138,barbell,0.0134,balance beam,0.0078,Italian greyhound,0.0073,True
+fitness_7f8d55e2495cebc7678b9ecf,images/val/fitness_7f8d55e2495cebc7678b9ecf.jpg,검증,바이시클 크런치,A,punching bag,0.1248,swing,0.1215,barbell,0.1036,horizontal bar,0.0854,studio couch,0.0583,True
+fitness_75ac46691debd0dfccc3de26,images/val/fitness_75ac46691debd0dfccc3de26.jpg,검증,바이시클 크런치,B,Cardigan,0.3972,horizontal bar,0.0959,French bulldog,0.0946,Pembroke,0.0805,barbell,0.0382,True
+fitness_9b32f71ba52518117755ca0f,images/val/fitness_9b32f71ba52518117755ca0f.jpg,검증,라잉 레그 레이즈,D,horizontal bar,0.3178,barbell,0.2341,pole,0.0758,bow,0.0612,sleeping bag,0.0526,True
+fitness_bf30e20317b32e68be6f3aa3,images/val/fitness_bf30e20317b32e68be6f3aa3.jpg,검증,바벨 데드리프트,B,barbell,0.7255,dumbbell,0.0868,stage,0.0396,horizontal bar,0.0291,parallel bars,0.0124,True
+fitness_90a7f6476538dc79b29df58a,images/val/fitness_90a7f6476538dc79b29df58a.jpg,검증,랫풀 다운,D,barbell,0.5254,dumbbell,0.0733,parallel bars,0.0693,guillotine,0.0578,espresso maker,0.0371,True
+fitness_9b1c1fc7ad4dad6b4337f15a,images/val/fitness_9b1c1fc7ad4dad6b4337f15a.jpg,검증,덤벨 벤트오버 로우,E,barbell,0.6956,dumbbell,0.1035,stage,0.0936,prayer rug,0.0105,punching bag,0.0063,True
+fitness_060052e7dc13b5665aba0708,images/val/fitness_060052e7dc13b5665aba0708.jpg,검증,로잉머신,D,barbell,0.377,dumbbell,0.0945,stretcher,0.0781,jinrikisha,0.0423,rotisserie,0.0291,True
+fitness_0cb0ede2f4232f6f07bfabdb,images/val/fitness_0cb0ede2f4232f6f07bfabdb.jpg,검증,랫풀 다운,D,guillotine,0.1461,rocking chair,0.1014,barbell,0.0778,parallel bars,0.0718,bow,0.0678,True
+fitness_edfd68018598ef49ce257361,images/val/fitness_edfd68018598ef49ce257361.jpg,검증,라잉 레그 레이즈,A,swing,0.1565,basset,0.0681,toilet tissue,0.0457,Shih-Tzu,0.0348,crutch,0.0286,False
+fitness_8d1ee21dbee5d07165bc5b1c,images/val/fitness_8d1ee21dbee5d07165bc5b1c.jpg,검증,케이블 크런치,C,dumbbell,0.2943,barbell,0.2322,stretcher,0.1023,balance beam,0.0942,horizontal bar,0.0162,True
+fitness_a2b8886e78a18629a495c6a4,images/val/fitness_a2b8886e78a18629a495c6a4.jpg,검증,라잉 레그 레이즈,B,Shih-Tzu,0.2997,Cardigan,0.1236,basset,0.1104,Lhasa,0.0981,Saint Bernard,0.0393,False
+fitness_3d04d2868731fcf8c472a719,images/val/fitness_3d04d2868731fcf8c472a719.jpg,검증,라잉 레그 레이즈,C,horizontal bar,0.1767,racket,0.0514,barbell,0.0395,parallel bars,0.0308,tennis ball,0.0294,True
+fitness_a17cbbf37081e62f44414b65,images/val/fitness_a17cbbf37081e62f44414b65.jpg,검증,바벨 런지,B,barbell,0.6221,stage,0.1126,punching bag,0.0336,dumbbell,0.0272,horizontal bar,0.016,True
+fitness_630ce3d25cb42a772bb5db90,images/val/fitness_630ce3d25cb42a772bb5db90.jpg,검증,덤벨 벤트오버 로우,B,barbell,0.7078,dumbbell,0.0867,punching bag,0.0365,stage,0.0355,horizontal bar,0.0176,True
+fitness_88d8d24761c18c1934da1b49,images/val/fitness_88d8d24761c18c1934da1b49.jpg,검증,라잉 레그 레이즈,A,punching bag,0.1054,bullet train,0.0594,swing,0.0484,clog,0.0454,spotlight,0.043,True
+fitness_804a2363fa62100d47df81e4,images/val/fitness_804a2363fa62100d47df81e4.jpg,검증,바벨 데드리프트,B,barbell,0.7668,dumbbell,0.0498,broom,0.0313,horizontal bar,0.0261,swab,0.0204,True
+fitness_c10cf09b195881bb2a08ffc4,images/val/fitness_c10cf09b195881bb2a08ffc4.jpg,검증,랫풀 다운,D,barbell,0.1389,scale,0.0807,guillotine,0.0723,rocking chair,0.0446,sewing machine,0.0415,True
+fitness_3bac40652ecd0716ae0ad1d4,images/val/fitness_3bac40652ecd0716ae0ad1d4.jpg,검증,라잉 레그 레이즈,C,horizontal bar,0.362,racket,0.0639,balance beam,0.0447,barbell,0.038,parallel bars,0.0364,True
+fitness_c620f06b573da6d62e2d3926,images/val/fitness_c620f06b573da6d62e2d3926.jpg,검증,바벨 데드리프트,E,barbell,0.8729,dumbbell,0.0342,stage,0.0209,punching bag,0.0118,prayer rug,0.0087,True
+fitness_12bb659bcb2bb150846a107f,images/val/fitness_12bb659bcb2bb150846a107f.jpg,검증,랫풀 다운,C,barbell,0.5188,dumbbell,0.3807,tricycle,0.0059,basketball,0.0057,unicycle,0.0054,True
+fitness_43de0b43987a335bdf8cb0a7,images/val/fitness_43de0b43987a335bdf8cb0a7.jpg,검증,Y - Exercise,E,stretcher,0.4611,bow,0.2446,barbell,0.0598,dumbbell,0.0358,warplane,0.0281,True
+fitness_e0a04ab47d05653967c1132b,images/val/fitness_e0a04ab47d05653967c1132b.jpg,검증,바이시클 크런치,C,horizontal bar,0.0887,sliding door,0.0538,studio couch,0.0419,tennis ball,0.0314,stretcher,0.0313,True
+fitness_f815741e112659cb498e8c7d,images/val/fitness_f815741e112659cb498e8c7d.jpg,검증,케이블 크런치,B,barbell,0.8871,forklift,0.0345,dumbbell,0.02,barber chair,0.016,moving van,0.0046,True
+fitness_888a13766455d99765242d64,images/val/fitness_888a13766455d99765242d64.jpg,검증,바벨 로우,C,barbell,0.4578,dumbbell,0.2603,prayer rug,0.0667,maze,0.0359,basketball,0.0231,True
+fitness_fe543eb69862cc9ae3f34e45,images/val/fitness_fe543eb69862cc9ae3f34e45.jpg,검증,Y - Exercise,E,stretcher,0.4768,sleeping bag,0.0796,barbell,0.075,bow,0.0543,horizontal bar,0.0528,True
+fitness_26168cd4f74f9a4116dbb9a0,images/val/fitness_26168cd4f74f9a4116dbb9a0.jpg,검증,바벨 로우,B,barbell,0.7182,stage,0.0485,punching bag,0.0387,horizontal bar,0.0378,dumbbell,0.0347,True
+fitness_2c57b160b84875c317ca129a,images/val/fitness_2c57b160b84875c317ca129a.jpg,검증,랫풀 다운,C,barbell,0.4478,dumbbell,0.444,unicycle,0.0306,tricycle,0.0115,barber chair,0.0066,True
+fitness_14d2843066bf50692c7e9c08,images/val/fitness_14d2843066bf50692c7e9c08.jpg,검증,바벨 로우,D,barbell,0.9216,dumbbell,0.0579,punching bag,0.0092,ping-pong ball,0.0017,basketball,0.0015,True
+fitness_4d1238468f768da4a5638fb8,images/val/fitness_4d1238468f768da4a5638fb8.jpg,검증,바벨 런지,C,barbell,0.2906,dumbbell,0.2035,prayer rug,0.1637,maze,0.0714,horizontal bar,0.0245,True
+fitness_ee88f4cac2a7000272ba9fe8,images/val/fitness_ee88f4cac2a7000272ba9fe8.jpg,검증,바이시클 크런치,C,bow,0.2475,horizontal bar,0.1573,studio couch,0.0415,racket,0.0397,stretcher,0.0368,True
+fitness_d5fe0ae8f6d1ccd8a07859f0,images/val/fitness_d5fe0ae8f6d1ccd8a07859f0.jpg,검증,바벨 런지,D,barbell,0.8063,dumbbell,0.1768,racket,0.0043,punching bag,0.0034,tennis ball,0.0016,True
+fitness_bc2898f10b3de6f736f8977e,images/val/fitness_bc2898f10b3de6f736f8977e.jpg,검증,바벨 런지,B,barbell,0.9076,dumbbell,0.0321,punching bag,0.0087,horizontal bar,0.0074,jinrikisha,0.0069,True
+fitness_35842617658e4740bf2099dc,images/val/fitness_35842617658e4740bf2099dc.jpg,검증,바벨 런지,B,barbell,0.7717,dumbbell,0.0717,stage,0.0357,punching bag,0.0141,broom,0.0139,True
+fitness_a9480c8976d4fcfd28f935e6,images/val/fitness_a9480c8976d4fcfd28f935e6.jpg,검증,케이블 크런치,C,barbell,0.6216,dumbbell,0.113,stretcher,0.0689,unicycle,0.0145,racket,0.013,True
+fitness_805ef2253d7b6236b9ac9e9f,images/val/fitness_805ef2253d7b6236b9ac9e9f.jpg,검증,바벨 런지,E,barbell,0.8401,stage,0.0832,dumbbell,0.0471,punching bag,0.0084,four-poster,0.0024,True
+fitness_80c305501f18ebdd649799d3,images/val/fitness_80c305501f18ebdd649799d3.jpg,검증,바벨 로우,B,barbell,0.8345,dumbbell,0.0472,horizontal bar,0.0247,parallel bars,0.0147,punching bag,0.0141,True
+fitness_f0ca708fcd682b497ff5e380,images/val/fitness_f0ca708fcd682b497ff5e380.jpg,검증,바이시클 크런치,C,bow,0.1324,wardrobe,0.0857,studio couch,0.08,stretcher,0.0533,wing,0.0527,False
+fitness_db37f4f64646619084fdcc42,images/val/fitness_db37f4f64646619084fdcc42.jpg,검증,Y - Exercise,D,horizontal bar,0.4676,bow,0.1898,sleeping bag,0.0721,pole,0.0635,trimaran,0.042,True
+fitness_4e13a340b00c3e11975b8051,images/val/fitness_4e13a340b00c3e11975b8051.jpg,검증,바벨 런지,C,barbell,0.6131,dumbbell,0.2345,horizontal bar,0.0303,unicycle,0.0187,balance beam,0.012,True
+fitness_6fd8c7a83eb8e27b4942fdfb,images/val/fitness_6fd8c7a83eb8e27b4942fdfb.jpg,검증,바벨 로우,B,barbell,0.5549,stage,0.1091,dumbbell,0.0469,horizontal bar,0.0382,unicycle,0.027,True
+fitness_2ee56ca797b3ae7eb0d951d5,images/val/fitness_2ee56ca797b3ae7eb0d951d5.jpg,검증,바벨 런지,A,barbell,0.8144,dumbbell,0.0933,stage,0.0628,unicycle,0.0066,volleyball,0.0035,True
+fitness_778cfd797f86603e6cf9ee15,images/val/fitness_778cfd797f86603e6cf9ee15.jpg,검증,바벨 로우,D,barbell,0.9067,dumbbell,0.0547,stage,0.0064,punching bag,0.0062,horizontal bar,0.006,True
+fitness_93dfbfdb1d6ce5a615afd2fe,images/val/fitness_93dfbfdb1d6ce5a615afd2fe.jpg,검증,Y - Exercise,B,horizontal bar,0.2684,parallel bars,0.0896,sleeping bag,0.0802,stretcher,0.0773,balance beam,0.0592,True
+fitness_fc64d53be68a153120ef923f,images/val/fitness_fc64d53be68a153120ef923f.jpg,검증,바벨 런지,C,barbell,0.6052,dumbbell,0.1934,prayer rug,0.0416,maze,0.0315,basketball,0.0246,True
+fitness_8a4b433350dec0220543be7d,images/val/fitness_8a4b433350dec0220543be7d.jpg,검증,바이시클 크런치,A,punching bag,0.13,swing,0.1259,barbell,0.0739,studio couch,0.072,horizontal bar,0.0571,True
+fitness_e66f5742686d0e35c4f68451,images/val/fitness_e66f5742686d0e35c4f68451.jpg,검증,바벨 로우,B,barbell,0.8689,dumbbell,0.0355,punching bag,0.0245,stage,0.008,horizontal bar,0.0079,True
+fitness_c6257d1b5f75e6929eb29a64,images/val/fitness_c6257d1b5f75e6929eb29a64.jpg,검증,바벨 로우,E,barbell,0.8981,dumbbell,0.0326,punching bag,0.021,ping-pong ball,0.0065,stage,0.0051,True
+fitness_42b21bea0a835da9eafc23de,images/val/fitness_42b21bea0a835da9eafc23de.jpg,검증,바벨 로우,D,barbell,0.9418,dumbbell,0.0336,punching bag,0.0066,horizontal bar,0.0046,parallel bars,0.002,True
+fitness_67659119668680ab1cf7824a,images/val/fitness_67659119668680ab1cf7824a.jpg,검증,바벨 로우,C,barbell,0.4425,dumbbell,0.2266,prayer rug,0.0716,maze,0.0296,prison,0.0175,True
+fitness_2d67392fc8410fc4204fdc1d,images/val/fitness_2d67392fc8410fc4204fdc1d.jpg,검증,케이블 크런치,B,barbell,0.959,dumbbell,0.017,forklift,0.0089,unicycle,0.0019,parallel bars,0.0013,True
+fitness_d9febcd14dec82f0540a51cc,images/val/fitness_d9febcd14dec82f0540a51cc.jpg,검증,바이시클 크런치,C,horizontal bar,0.2457,sliding door,0.043,prayer rug,0.0428,barbell,0.0388,studio couch,0.0382,True
+fitness_569c260b328506b0532588a5,images/val/fitness_569c260b328506b0532588a5.jpg,검증,Y - Exercise,B,missile,0.24,stretcher,0.1942,projectile,0.106,cannon,0.0445,sleeping bag,0.0441,False
+fitness_a8900a2e23446b82dc6f7f77,images/val/fitness_a8900a2e23446b82dc6f7f77.jpg,검증,케이블 크런치,D,barbell,0.642,parallel bars,0.099,dumbbell,0.097,forklift,0.035,horizontal bar,0.0154,True
+fitness_94fbc4dd2e86bbaa263ea893,images/val/fitness_94fbc4dd2e86bbaa263ea893.jpg,검증,바벨 로우,E,barbell,0.8427,punching bag,0.0443,stage,0.0362,dumbbell,0.0125,pool table,0.0066,True
+fitness_446a8f9132e2c855d264f9b5,images/val/fitness_446a8f9132e2c855d264f9b5.jpg,검증,바벨 로우,B,barbell,0.7186,dumbbell,0.0638,horizontal bar,0.0394,punching bag,0.0272,stage,0.0244,True
+fitness_a1fdc73d6faf7c281df75dbc,images/val/fitness_a1fdc73d6faf7c281df75dbc.jpg,검증,케이블 크런치,A,barbell,0.7951,stage,0.0626,dumbbell,0.0365,forklift,0.0071,punching bag,0.0051,True
+fitness_1e888487edb73a2d1450aa54,images/val/fitness_1e888487edb73a2d1450aa54.jpg,검증,바이시클 크런치,D,horizontal bar,0.6524,barbell,0.0847,parallel bars,0.0567,bow,0.0204,pole,0.0143,True
+fitness_eb9c77e1365402f1f97df535,images/val/fitness_eb9c77e1365402f1f97df535.jpg,검증,Y - Exercise,A,soft-coated wheaten terrier,0.0758,horizontal bar,0.0489,Old English sheepdog,0.0478,Sealyham terrier,0.0435,stretcher,0.0432,True
+fitness_b48d944c9afba0fc2bfcaed6,images/val/fitness_b48d944c9afba0fc2bfcaed6.jpg,검증,바이시클 크런치,B,Cardigan,0.171,horizontal bar,0.1323,barbell,0.0664,Pembroke,0.0593,Samoyed,0.0394,True
+fitness_74e90968c82dbb352363a5ad,images/val/fitness_74e90968c82dbb352363a5ad.jpg,검증,Y - Exercise,C,sliding door,0.0809,bow,0.0716,sleeping bag,0.0536,horizontal bar,0.0494,studio couch,0.0345,True
+fitness_7e166a431220c84e54a39d46,images/val/fitness_7e166a431220c84e54a39d46.jpg,검증,케이블 크런치,B,barbell,0.916,forklift,0.0129,dumbbell,0.0081,parallel bars,0.007,horizontal bar,0.0053,True
+fitness_4f6a429a49e344982028c509,images/val/fitness_4f6a429a49e344982028c509.jpg,검증,바이시클 크런치,C,Cardigan,0.065,horizontal bar,0.0562,American Staffordshire terrier,0.0348,sliding door,0.0345,West Highland white terrier,0.0282,True
+fitness_128791c4f1f6ae2207006ba2,images/val/fitness_128791c4f1f6ae2207006ba2.jpg,검증,바이시클 크런치,A,swing,0.1571,French bulldog,0.1252,barbell,0.0393,crutch,0.0381,toilet tissue,0.0377,True
+fitness_6a40537d4102c12735a012fb,images/val/fitness_6a40537d4102c12735a012fb.jpg,검증,케이블 크런치,E,barbell,0.6241,dumbbell,0.0517,horizontal bar,0.0423,rotisserie,0.0344,Cardigan,0.0334,True
+fitness_d0e2190e867bc56b1e0b0ab4,images/val/fitness_d0e2190e867bc56b1e0b0ab4.jpg,검증,케이블 크런치,C,barbell,0.7326,dumbbell,0.2029,balance beam,0.014,racket,0.0053,horizontal bar,0.005,True
+fitness_d32f77be4ce7fadfc199afca,images/val/fitness_d32f77be4ce7fadfc199afca.jpg,검증,케이블 크런치,C,barbell,0.4965,dumbbell,0.4216,balance beam,0.0118,racket,0.0108,stretcher,0.0105,True
+fitness_1fc1eeeb26b3083c9c73d779,images/val/fitness_1fc1eeeb26b3083c9c73d779.jpg,검증,바이시클 크런치,D,horizontal bar,0.4923,barbell,0.0957,swing,0.0468,pole,0.0186,mortar,0.0157,True
+fitness_f642a1bd69838ae6e42c40ce,images/val/fitness_f642a1bd69838ae6e42c40ce.jpg,검증,바이시클 크런치,E,barbell,0.4727,dumbbell,0.0803,crutch,0.0244,studio couch,0.0233,wing,0.0204,True
+fitness_84b1b7ec73a01cd60370e350,images/val/fitness_84b1b7ec73a01cd60370e350.jpg,검증,케이블 크런치,A,barbell,0.7674,stage,0.0668,dumbbell,0.0524,punching bag,0.0094,submarine,0.0053,True
+fitness_3b2c6aaf020b07912dfe26bd,images/val/fitness_3b2c6aaf020b07912dfe26bd.jpg,검증,바이시클 크런치,B,studio couch,0.0992,Cardigan,0.0937,horizontal bar,0.0856,French bulldog,0.0812,basenji,0.0799,True
+fitness_c2f2e523c817d961a7b567f2,images/val/fitness_c2f2e523c817d961a7b567f2.jpg,검증,케이블 크런치,B,barbell,0.9548,dumbbell,0.0289,forklift,0.0054,horizontal bar,0.0018,punching bag,0.0009,True
+fitness_facc1b3ade1a17e7fadf8eb6,images/val/fitness_facc1b3ade1a17e7fadf8eb6.jpg,검증,케이블 크런치,E,barbell,0.5882,horizontal bar,0.1575,parallel bars,0.098,dumbbell,0.0403,Italian greyhound,0.021,True
