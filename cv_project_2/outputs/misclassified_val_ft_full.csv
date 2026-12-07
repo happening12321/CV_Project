@@ -1,0 +1,196 @@
+﻿image_id,image_path,split,target_id,exercise,equipment,pose,person_id,source_subject_id,clip_id,state_code,camera,frame_no,width,height,file_size_bytes,pred,confidence,correct
+fitness_9ae688344052516b3baff7d5,images/val/fitness_9ae688344052516b3baff7d5.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_737f15782219e7db1dec9abf,488,C,21,384,216,20980,10,0.99392706,False
+fitness_641d67a0d27e4d7d2f95ca25,images/val/fitness_641d67a0d27e4d7d2f95ca25.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_737f15782219e7db1dec9abf,488,B,21,384,216,19019,10,0.9939023,False
+fitness_a40f818970db23543ed8ab08,images/val/fitness_a40f818970db23543ed8ab08.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_0b32373f4ff8e2269bd4c063,302,D,31,384,216,31731,9,0.9935881,False
+fitness_0df222b537828b2c55950b75,images/val/fitness_0df222b537828b2c55950b75.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_7e64bf635aae3254ae0921b5,357,C,11,384,216,37211,2,0.99332726,False
+fitness_46f4e535f3516d257fadf9e2,images/val/fitness_46f4e535f3516d257fadf9e2.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_e9a007e1177c2889cba7e760,297,B,23,384,216,37111,9,0.991867,False
+fitness_492c26cdfc380f7c156d10f6,images/val/fitness_492c26cdfc380f7c156d10f6.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_07deeb33410b79289bb4965b,358,C,11,384,216,37201,2,0.99136645,False
+fitness_e0e6f6a708c02dce3963d2ed,images/val/fitness_e0e6f6a708c02dce3963d2ed.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_0b32373f4ff8e2269bd4c063,302,D,1,384,216,31631,9,0.99134946,False
+fitness_804a2363fa62100d47df81e4,images/val/fitness_804a2363fa62100d47df81e4.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_aa3624400fe1c32789ef25b2,294,B,29,384,216,37112,9,0.9905511,False
+fitness_de18139bc6afed7c6245d5da,images/val/fitness_de18139bc6afed7c6245d5da.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_f9201f820609de7bc3d11992,308,B,11,384,216,37233,9,0.99022514,False
+fitness_fd1fa56a0c3c68708a0b68b6,images/val/fitness_fd1fa56a0c3c68708a0b68b6.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_189f2722e75501ae142d23ab,312,B,31,384,216,37197,9,0.9893064,False
+fitness_5471900b282361a86e97f7f2,images/val/fitness_5471900b282361a86e97f7f2.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_13cdec7e2fb6f1cd801be43a,350,C,11,384,216,37421,2,0.9890379,False
+fitness_628a7312215ba01b25d6834b,images/val/fitness_628a7312215ba01b25d6834b.jpg,val,0,Y - Exercise,맨몸 운동,엎드린자세,Z62,Z62,clip_3f9afa805d5e80cbcf922aa6,632,E,31,384,216,18970,4,0.9864275,False
+fitness_cb8dc90df4cf84d59ff3ddc5,images/val/fitness_cb8dc90df4cf84d59ff3ddc5.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d3b1a3509ad82cc13cf3e301,285,B,23,384,216,37051,9,0.9860794,False
+fitness_f21027fdd4bc144e718c704f,images/val/fitness_f21027fdd4bc144e718c704f.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_13cdec7e2fb6f1cd801be43a,350,C,31,384,216,37370,2,0.98421544,False
+fitness_14624d5a099e1b6a8df8521f,images/val/fitness_14624d5a099e1b6a8df8521f.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_cfc7ce9097a57fa331e717f5,351,C,21,384,216,37788,2,0.98260707,False
+fitness_7a08236c48a7328e64d943e7,images/val/fitness_7a08236c48a7328e64d943e7.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6fbf93532b8d36306745ac3d,311,D,3,384,216,31601,9,0.98246336,False
+fitness_06f8e1a8d18a070197ec6706,images/val/fitness_06f8e1a8d18a070197ec6706.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_f9201f820609de7bc3d11992,308,B,31,384,216,37157,9,0.9823872,False
+fitness_ef89f890d623c73cd095df76,images/val/fitness_ef89f890d623c73cd095df76.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_e740a81edffa2815acf21587,303,D,11,384,216,31869,9,0.98165554,False
+fitness_2403826389cae0182842d1dc,images/val/fitness_2403826389cae0182842d1dc.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_fe96dbe490a2d36d0d0890ea,279,E,11,384,216,31697,8,0.98106784,False
+fitness_0918e3db9b5f81e8dbcb3883,images/val/fitness_0918e3db9b5f81e8dbcb3883.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_e740a81edffa2815acf21587,303,B,31,384,216,36821,9,0.9805177,False
+fitness_62a7bddbbec94019f43264f7,images/val/fitness_62a7bddbbec94019f43264f7.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_7ad7b5ee6a92a856748ed8dc,353,C,1,384,216,37258,2,0.98,False
+fitness_f7e9b46b087cf3d06b719491,images/val/fitness_f7e9b46b087cf3d06b719491.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4e2dadaeef40af7a58b63bcc,305,B,19,384,216,36932,9,0.9793403,False
+fitness_6e684a6267ab08a02d1a2f10,images/val/fitness_6e684a6267ab08a02d1a2f10.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_16d90f13038eb1fa429cdfac,355,C,1,384,216,36910,2,0.9778977,False
+fitness_a5de312a57e295b59a8f4728,images/val/fitness_a5de312a57e295b59a8f4728.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_cfc7ce9097a57fa331e717f5,351,C,1,384,216,37104,2,0.97759706,False
+fitness_aa17c411f1117cd129e672a8,images/val/fitness_aa17c411f1117cd129e672a8.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_7ad7b5ee6a92a856748ed8dc,353,C,31,384,216,37282,2,0.9736998,False
+fitness_b75a35bb36b39fd593c60d6f,images/val/fitness_b75a35bb36b39fd593c60d6f.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_751d9c2955ef9db13cbf9763,286,A,13,384,216,36108,2,0.9734718,False
+fitness_e2646a2c51d5c8bdfa1bbfd5,images/val/fitness_e2646a2c51d5c8bdfa1bbfd5.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_e740a81edffa2815acf21587,303,A,1,384,216,35958,9,0.96993554,False
+fitness_ad2a3ce6f460de593b750bee,images/val/fitness_ad2a3ce6f460de593b750bee.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_092d3eb72ec1ba77f1b6ca9b,300,B,31,384,216,37224,9,0.96904683,False
+fitness_1f9c9d1360ff688b16ccc748,images/val/fitness_1f9c9d1360ff688b16ccc748.jpg,val,0,Y - Exercise,맨몸 운동,엎드린자세,Z62,Z62,clip_3f9afa805d5e80cbcf922aa6,632,D,31,384,216,20709,4,0.9687177,False
+fitness_4c3cc8dc94d91e6936ea1737,images/val/fitness_4c3cc8dc94d91e6936ea1737.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_189f2722e75501ae142d23ab,312,D,23,384,216,31780,9,0.96721506,False
+fitness_712a683293877c7dceb5bbe3,images/val/fitness_712a683293877c7dceb5bbe3.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_cfc7ce9097a57fa331e717f5,351,B,21,384,216,37391,2,0.96054155,False
+fitness_7385f524da4a51b53f93068a,images/val/fitness_7385f524da4a51b53f93068a.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_10345a7fb168e16837e32d85,295,D,21,384,216,31656,9,0.95889235,False
+fitness_db45abdfafb34683b2b3b8c8,images/val/fitness_db45abdfafb34683b2b3b8c8.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_189f2722e75501ae142d23ab,312,A,31,384,216,35833,9,0.9545946,False
+fitness_8afc0368f079ec729d70b41d,images/val/fitness_8afc0368f079ec729d70b41d.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_1a8fada7ffe86696066bba39,331,C,31,384,216,37150,2,0.9454227,False
+fitness_b41bf3701909980ede3a97eb,images/val/fitness_b41bf3701909980ede3a97eb.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_023d880b09d22e8b1bdb2936,343,A,1,384,216,36205,2,0.9434174,False
+fitness_33c5d3416c7c6db308f9dc6a,images/val/fitness_33c5d3416c7c6db308f9dc6a.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_69b123cf5ae84813ef5a8921,484,E,31,384,216,18806,10,0.9415759,False
+fitness_a8b36f80ef563baf404e9b9a,images/val/fitness_a8b36f80ef563baf404e9b9a.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4e2dadaeef40af7a58b63bcc,305,B,1,384,216,37096,9,0.94134957,False
+fitness_b50eec6a8fc9bb562f4c6f8b,images/val/fitness_b50eec6a8fc9bb562f4c6f8b.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4e2dadaeef40af7a58b63bcc,305,D,29,384,216,31411,9,0.9400156,False
+fitness_2c7b3ae8b2d542c437b5c5f3,images/val/fitness_2c7b3ae8b2d542c437b5c5f3.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4e2dadaeef40af7a58b63bcc,305,D,11,384,216,31283,9,0.9398594,False
+fitness_cf78e831401c32ce7a1e71fa,images/val/fitness_cf78e831401c32ce7a1e71fa.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_8261e57e7e69132a1ce973ea,290,B,31,384,216,36976,9,0.9373515,False
+fitness_87a7e1cc1c6390189028fc6c,images/val/fitness_87a7e1cc1c6390189028fc6c.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_737f15782219e7db1dec9abf,488,E,31,384,216,18993,10,0.93585306,False
+fitness_d4791d9cf4eea69308b8416e,images/val/fitness_d4791d9cf4eea69308b8416e.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_ebf4ac33a2f7eebd2c14cc09,337,C,3,384,216,37118,2,0.9347466,False
+fitness_c0da51a9fae1e29e16c36b54,images/val/fitness_c0da51a9fae1e29e16c36b54.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_11be7faeb254200eafd5328b,304,B,11,384,216,37155,9,0.9285438,False
+fitness_8186d6fc34f58d0d04e72f4c,images/val/fitness_8186d6fc34f58d0d04e72f4c.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_4061b3ebaf156dab5a2f41f0,247,C,31,384,216,37455,2,0.9283446,False
+fitness_3508bdbc32446ae792985024,images/val/fitness_3508bdbc32446ae792985024.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_13cdec7e2fb6f1cd801be43a,350,A,1,384,216,36135,2,0.92291117,False
+fitness_f1a4512264aea9bcd403012f,images/val/fitness_f1a4512264aea9bcd403012f.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_c888cda576897e6d2944d8cb,282,D,23,384,216,31434,9,0.9190625,False
+fitness_66ebf68d9722fb960d9c4d22,images/val/fitness_66ebf68d9722fb960d9c4d22.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,246,C,11,384,216,37347,7,0.9183766,False
+fitness_47125af97da104277252690a,images/val/fitness_47125af97da104277252690a.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6fbf93532b8d36306745ac3d,311,D,21,384,216,31660,9,0.91635793,False
+fitness_d44492c71512208561581821,images/val/fitness_d44492c71512208561581821.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_1a8fada7ffe86696066bba39,331,C,1,384,216,36979,2,0.91623604,False
+fitness_5a07515bf77b817ed44e1f6d,images/val/fitness_5a07515bf77b817ed44e1f6d.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5dc43a62e1908816cf30ffd2,243,E,1,384,216,32276,7,0.9143998,False
+fitness_69bfdbf1a5aa9fb682ef02b6,images/val/fitness_69bfdbf1a5aa9fb682ef02b6.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_0b32373f4ff8e2269bd4c063,302,B,21,384,216,37198,9,0.91434354,False
+fitness_7f215aac2b0656f6f7fafb76,images/val/fitness_7f215aac2b0656f6f7fafb76.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d9896bcb09de2a8d37a8220a,287,D,21,384,216,31326,9,0.912133,False
+fitness_4c68b8162cb66e8ef22867cf,images/val/fitness_4c68b8162cb66e8ef22867cf.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_21fa700ad136404900ea9e96,359,C,9,384,216,37445,2,0.91056746,False
+fitness_d5f21c923cfc5f1df6e4e350,images/val/fitness_d5f21c923cfc5f1df6e4e350.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_189f2722e75501ae142d23ab,312,B,15,384,216,37386,9,0.9028926,False
+fitness_7e9ecef518821e0335b3cc58,images/val/fitness_7e9ecef518821e0335b3cc58.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6fbf93532b8d36306745ac3d,311,A,31,384,216,35993,9,0.9009035,False
+fitness_57768af991fab191d411ce28,images/val/fitness_57768af991fab191d411ce28.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_10345a7fb168e16837e32d85,295,B,31,384,216,37356,9,0.89536506,False
+fitness_763f94bc5938d60bc2e0cb82,images/val/fitness_763f94bc5938d60bc2e0cb82.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_35f2609317a412bd67c295fc,481,E,1,384,216,18592,10,0.89368707,False
+fitness_12af99991ad5614413a12e33,images/val/fitness_12af99991ad5614413a12e33.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_28dac7acbaef8f1b7c0a25f9,336,C,11,384,216,37523,2,0.89359146,False
+fitness_ae1dec45b1f396bea37ad8dd,images/val/fitness_ae1dec45b1f396bea37ad8dd.jpg,val,5,랫풀 다운,기구,기구,Z89,Z89,clip_f72083294733d3e6ab0b3bae,752,A,31,384,216,25835,11,0.89245695,False
+fitness_2892895ed1f29becc083dec6,images/val/fitness_2892895ed1f29becc083dec6.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f299bba2dca84ba63710b60d,241,D,11,384,216,31135,7,0.8903438,False
+fitness_f2cb2f476419873462f3c254,images/val/fitness_f2cb2f476419873462f3c254.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d9896bcb09de2a8d37a8220a,287,B,9,384,216,37088,9,0.8828428,False
+fitness_8b0550afe3c0a35162d37df2,images/val/fitness_8b0550afe3c0a35162d37df2.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_f9201f820609de7bc3d11992,308,A,1,384,216,36172,9,0.8774615,False
+fitness_4d33279b5b30970d90a9c686,images/val/fitness_4d33279b5b30970d90a9c686.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_f9201f820609de7bc3d11992,308,D,21,384,216,31475,9,0.8715739,False
+fitness_6641cb902e8577e0e5464e35,images/val/fitness_6641cb902e8577e0e5464e35.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_c9fc550999a06217609d0c96,360,B,31,384,216,37577,2,0.8682882,False
+fitness_ecdb97e96d20bc9a9450bcf0,images/val/fitness_ecdb97e96d20bc9a9450bcf0.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d3b1a3509ad82cc13cf3e301,285,A,13,384,216,35852,2,0.86318326,False
+fitness_cc3536c8f2d07ebfa848ca80,images/val/fitness_cc3536c8f2d07ebfa848ca80.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_8261e57e7e69132a1ce973ea,290,D,11,384,216,31181,9,0.8611299,False
+fitness_952abf9c889087a5ac7c1367,images/val/fitness_952abf9c889087a5ac7c1367.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4cf9411f235aead88bf9c455,291,B,11,384,216,37434,9,0.8604213,False
+fitness_e7f48c220eac9c79750f64a2,images/val/fitness_e7f48c220eac9c79750f64a2.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_e740a81edffa2815acf21587,303,B,1,384,216,37085,9,0.8584375,False
+fitness_1b7f234287d226a4fb29f5f0,images/val/fitness_1b7f234287d226a4fb29f5f0.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4e2dadaeef40af7a58b63bcc,305,A,19,384,216,35898,9,0.8572903,False
+fitness_78762c3ee6d75ebd1e7d951b,images/val/fitness_78762c3ee6d75ebd1e7d951b.jpg,val,10,바이시클 크런치,맨몸 운동,누운자세,Z62,Z62,clip_90f35fab46a43b06703c71d6,505,B,31,384,216,18792,4,0.8562309,False
+fitness_cbb1ee6bd947abc09b7bcf1a,images/val/fitness_cbb1ee6bd947abc09b7bcf1a.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_ebf4ac33a2f7eebd2c14cc09,337,C,31,384,216,37327,2,0.8546967,False
+fitness_c61dd861119372f7de965b0f,images/val/fitness_c61dd861119372f7de965b0f.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5b1ff326dfd38b2478496cf3,261,B,31,384,216,37368,9,0.84971315,False
+fitness_7b1de34f795ef7011cf91071,images/val/fitness_7b1de34f795ef7011cf91071.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f2e446b54f69d2bcea6c61a4,274,E,31,384,216,31691,8,0.8471576,False
+fitness_e41af01358323489bd825770,images/val/fitness_e41af01358323489bd825770.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_679030698e419499584709f1,252,D,19,384,216,31288,9,0.8463732,False
+fitness_154b3be07feea8c54799cf3b,images/val/fitness_154b3be07feea8c54799cf3b.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_c888cda576897e6d2944d8cb,282,A,31,384,216,35866,9,0.8460573,False
+fitness_c2e36346d8673ed829875749,images/val/fitness_c2e36346d8673ed829875749.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_3fd2f60950a427762dd07cec,245,A,31,384,216,36258,2,0.8447368,False
+fitness_a1aed4dd879066eb719fb533,images/val/fitness_a1aed4dd879066eb719fb533.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_cfc7ce9097a57fa331e717f5,351,D,31,384,216,31697,2,0.842402,False
+fitness_17928a31ff38a00263fc15a6,images/val/fitness_17928a31ff38a00263fc15a6.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_a68ba561065e73815f704b33,242,C,19,384,216,37314,7,0.8416352,False
+fitness_40fe4609716e00f7bbe54544,images/val/fitness_40fe4609716e00f7bbe54544.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_48fdbfa0c838c923657cde54,256,C,21,384,216,37393,9,0.8370964,False
+fitness_bf30e20317b32e68be6f3aa3,images/val/fitness_bf30e20317b32e68be6f3aa3.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_bf836bc4be74b143debb9679,296,B,21,384,216,37261,9,0.836443,False
+fitness_71fd3298bbce1621f0d76b22,images/val/fitness_71fd3298bbce1621f0d76b22.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_c888cda576897e6d2944d8cb,282,A,13,384,216,36065,2,0.8331302,False
+fitness_51b21ecdde478658d571a906,images/val/fitness_51b21ecdde478658d571a906.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_c888cda576897e6d2944d8cb,282,C,23,384,216,37468,9,0.8314358,False
+fitness_fa2e9fca56a8900a4a477983,images/val/fitness_fa2e9fca56a8900a4a477983.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_10345a7fb168e16837e32d85,295,B,11,384,216,37506,9,0.82489914,False
+fitness_1ad710319fba1f68435e6eb5,images/val/fitness_1ad710319fba1f68435e6eb5.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6fbf93532b8d36306745ac3d,311,B,13,384,216,37364,9,0.82035923,False
+fitness_1a627d5d53b2b0e2d8d3b29d,images/val/fitness_1a627d5d53b2b0e2d8d3b29d.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5775b31956576c81304f0dac,255,D,31,384,216,31468,9,0.819146,False
+fitness_c8ef70ace2b17da6cb3a31b6,images/val/fitness_c8ef70ace2b17da6cb3a31b6.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4cf9411f235aead88bf9c455,291,D,1,384,216,31750,9,0.8171553,False
+fitness_d13c227d1122f75ecd8689b4,images/val/fitness_d13c227d1122f75ecd8689b4.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_555e5ac29dd4e1061996ac0f,262,B,1,384,216,37265,9,0.8160339,False
+fitness_321438d9b8f9e6a498c220a4,images/val/fitness_321438d9b8f9e6a498c220a4.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6fbf93532b8d36306745ac3d,311,A,13,384,216,36024,9,0.8152219,False
+fitness_485ef2a8645b5bec9ef049f1,images/val/fitness_485ef2a8645b5bec9ef049f1.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_aa3624400fe1c32789ef25b2,294,A,29,384,216,35881,9,0.80338526,False
+fitness_78aae1be2c34282b0f0d78de,images/val/fitness_78aae1be2c34282b0f0d78de.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_794731d524c333358c49a8f2,244,A,3,384,216,36165,2,0.79804075,False
+fitness_4d1238468f768da4a5638fb8,images/val/fitness_4d1238468f768da4a5638fb8.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_8e5c220bc6ab072551a5c310,342,C,11,384,216,37178,2,0.7923554,False
+fitness_f3a0a660d6fc3b63c2b58601,images/val/fitness_f3a0a660d6fc3b63c2b58601.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d3b1a3509ad82cc13cf3e301,285,D,31,384,216,31292,9,0.7911071,False
+fitness_67659119668680ab1cf7824a,images/val/fitness_67659119668680ab1cf7824a.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_794731d524c333358c49a8f2,244,C,11,384,216,37505,2,0.785519,False
+fitness_74bffdd64b2ec34f17b04f68,images/val/fitness_74bffdd64b2ec34f17b04f68.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_38423f50ca40c2f047ae4048,259,C,9,384,216,37420,9,0.7845677,False
+fitness_3880a67992be3c038dd014c2,images/val/fitness_3880a67992be3c038dd014c2.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_10345a7fb168e16837e32d85,295,C,11,384,216,37544,9,0.7796574,False
+fitness_27df0e6bf447bfc9a9e9ba33,images/val/fitness_27df0e6bf447bfc9a9e9ba33.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_777bd689029a93cbf61e22f4,269,E,1,384,216,31436,7,0.77834064,False
+fitness_70c1462e8fa0fcc0f85e7942,images/val/fitness_70c1462e8fa0fcc0f85e7942.jpg,val,5,랫풀 다운,기구,기구,Z89,Z89,clip_f72083294733d3e6ab0b3bae,752,E,31,384,216,25677,11,0.7769461,False
+fitness_5f9ebcdef00ef90de62850f2,images/val/fitness_5f9ebcdef00ef90de62850f2.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5775b31956576c81304f0dac,255,D,1,384,216,31127,9,0.76915383,False
+fitness_8397c8c6828620434155673a,images/val/fitness_8397c8c6828620434155673a.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6386649849c96fd05a9304a5,288,B,19,384,216,37300,2,0.76798886,False
+fitness_5e740332654d019cdbf8e966,images/val/fitness_5e740332654d019cdbf8e966.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f0ae40da090eaa76052d31af,263,D,11,384,216,31247,9,0.76718295,False
+fitness_a940dac300049f2b8591c5d4,images/val/fitness_a940dac300049f2b8591c5d4.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_8261e57e7e69132a1ce973ea,290,B,1,384,216,37149,2,0.7650356,False
+fitness_6683df606e447cfcaac8b5d0,images/val/fitness_6683df606e447cfcaac8b5d0.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_aa3624400fe1c32789ef25b2,294,D,19,384,216,31428,9,0.7647121,False
+fitness_f153e70a436684887da87f4a,images/val/fitness_f153e70a436684887da87f4a.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d3b1a3509ad82cc13cf3e301,285,C,23,384,216,37759,9,0.756155,False
+fitness_29f437fabd2200e10fc25e5a,images/val/fitness_29f437fabd2200e10fc25e5a.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_e740a81edffa2815acf21587,303,A,21,384,216,35855,9,0.75601023,False
+fitness_0737c8e9a8928998d42ff101,images/val/fitness_0737c8e9a8928998d42ff101.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_3f32c03ca446e770f13123be,266,B,1,384,216,37331,9,0.752116,False
+fitness_6ec9e5afd138c0f7a5d373b1,images/val/fitness_6ec9e5afd138c0f7a5d373b1.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_8f8a1b3809b9f78a1ec1206d,476,A,11,384,216,18514,10,0.74016064,False
+fitness_33e2812df1e03026e1679956,images/val/fitness_33e2812df1e03026e1679956.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6386649849c96fd05a9304a5,288,A,19,384,216,36083,9,0.721357,False
+fitness_330f87e35bb7a1c32ec1e53f,images/val/fitness_330f87e35bb7a1c32ec1e53f.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_a829ea9caa54ee55075db86d,251,B,1,384,216,37190,9,0.7126837,False
+fitness_5575b849be575907e03427bf,images/val/fitness_5575b849be575907e03427bf.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_232741a9a8eed0689bac58eb,292,D,3,384,216,31514,9,0.7095523,False
+fitness_0fe37caf6423d11e44e0b434,images/val/fitness_0fe37caf6423d11e44e0b434.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_aa3624400fe1c32789ef25b2,294,B,11,384,216,37372,9,0.7062541,False
+fitness_f55ad23315e34fa13e4c2525,images/val/fitness_f55ad23315e34fa13e4c2525.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_c888cda576897e6d2944d8cb,282,B,13,384,216,37264,2,0.69593936,False
+fitness_e565c32efbad02e0990835f7,images/val/fitness_e565c32efbad02e0990835f7.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_092d3eb72ec1ba77f1b6ca9b,300,C,31,384,216,37752,9,0.695047,False
+fitness_ac01895f7f043e367361aea0,images/val/fitness_ac01895f7f043e367361aea0.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_17a83d6a96220177455ce64c,356,A,1,384,216,35844,2,0.69335896,False
+fitness_f67bc0963515a85feba43b25,images/val/fitness_f67bc0963515a85feba43b25.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_52d493013b8de867021eeddb,278,D,31,384,216,31643,8,0.6923261,False
+fitness_94fbc4dd2e86bbaa263ea893,images/val/fitness_94fbc4dd2e86bbaa263ea893.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f299bba2dca84ba63710b60d,241,E,11,384,216,31737,7,0.68421036,False
+fitness_53803c2138c0ce36c613c4af,images/val/fitness_53803c2138c0ce36c613c4af.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_a68ba561065e73815f704b33,242,A,27,384,216,36291,2,0.67795324,False
+fitness_ada0b417532f93948eeee7c3,images/val/fitness_ada0b417532f93948eeee7c3.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_3fd2f60950a427762dd07cec,245,E,1,384,216,31923,7,0.67660236,False
+fitness_36c5b06cba3f562a9d607b4b,images/val/fitness_36c5b06cba3f562a9d607b4b.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_092d3eb72ec1ba77f1b6ca9b,300,D,13,384,216,31575,9,0.6764087,False
+fitness_5ea56f3fcda2e984c6185a6b,images/val/fitness_5ea56f3fcda2e984c6185a6b.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_aa3624400fe1c32789ef25b2,294,E,19,384,216,31664,9,0.666906,False
+fitness_22afb0eecf8f875cd34a33f6,images/val/fitness_22afb0eecf8f875cd34a33f6.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_c615a9ee9be9d3dae56b89f3,248,A,31,384,216,36277,7,0.66209286,False
+fitness_6197ea32676696be54725b6c,images/val/fitness_6197ea32676696be54725b6c.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_bf836bc4be74b143debb9679,296,E,29,384,216,31974,9,0.66175497,False
+fitness_514d58a812ac80650b1d3437,images/val/fitness_514d58a812ac80650b1d3437.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_b3b4e91b6e0084688f3250fb,276,D,1,384,216,31343,7,0.66094553,False
+fitness_96dc18844739e372164cb011,images/val/fitness_96dc18844739e372164cb011.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_7b9e9c7acfb6252b406e4f45,253,B,11,384,216,37067,9,0.65680444,False
+fitness_9969b566c28e0c3f1a35ba25,images/val/fitness_9969b566c28e0c3f1a35ba25.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_a3885a5e6cd30ddf7e146d8c,483,E,31,384,216,18711,10,0.65097904,False
+fitness_78cb5aadf4a309088436e4e6,images/val/fitness_78cb5aadf4a309088436e4e6.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_b982e031f60ae2dd8eea84a0,329,E,31,384,216,32452,2,0.64810866,False
+fitness_8d0edf60cb9daa2ace5987fc,images/val/fitness_8d0edf60cb9daa2ace5987fc.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f299bba2dca84ba63710b60d,241,C,29,384,216,37210,2,0.6418819,False
+fitness_f7d2f91d591ac38ef70e64e1,images/val/fitness_f7d2f91d591ac38ef70e64e1.jpg,val,0,Y - Exercise,맨몸 운동,엎드린자세,Z62,Z62,clip_0a207dbdacbaf3b1d7414671,631,C,11,384,216,21535,4,0.64115447,False
+fitness_7195fb0034d47648757e4198,images/val/fitness_7195fb0034d47648757e4198.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_239585909d701160243c16bd,250,B,11,384,216,36860,9,0.6386688,False
+fitness_614218303fc3ea87f0d5a475,images/val/fitness_614218303fc3ea87f0d5a475.jpg,val,10,바이시클 크런치,맨몸 운동,누운자세,Z62,Z62,clip_921f40ccbe64d89175065aaa,509,E,1,384,216,18577,4,0.63733083,False
+fitness_e4e385fb2e830f391b99d108,images/val/fitness_e4e385fb2e830f391b99d108.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_11be7faeb254200eafd5328b,304,A,31,384,216,36210,2,0.63377815,False
+fitness_fc64d53be68a153120ef923f,images/val/fitness_fc64d53be68a153120ef923f.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_e2a665582b3eb4dfc71aaefa,330,C,11,384,216,37709,2,0.6285427,False
+fitness_5f81e24da8772a2007bb6e4e,images/val/fitness_5f81e24da8772a2007bb6e4e.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5dc43a62e1908816cf30ffd2,243,A,1,384,216,35936,2,0.62822336,False
+fitness_b0c8e772012657a6f5586734,images/val/fitness_b0c8e772012657a6f5586734.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_52d493013b8de867021eeddb,278,E,11,384,216,31645,8,0.6205485,False
+fitness_0093fa9d5983ad97430a4f51,images/val/fitness_0093fa9d5983ad97430a4f51.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_751d9c2955ef9db13cbf9763,286,C,23,384,216,37793,9,0.6180501,False
+fitness_b3860f1ca21eb1d03df112b9,images/val/fitness_b3860f1ca21eb1d03df112b9.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_777bd689029a93cbf61e22f4,269,D,21,384,216,31645,9,0.6138846,False
+fitness_a61bb25bcfc099ab935397df,images/val/fitness_a61bb25bcfc099ab935397df.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_6386649849c96fd05a9304a5,288,B,1,384,216,37232,2,0.6087581,False
+fitness_1c98091d73211b8b5ac35727,images/val/fitness_1c98091d73211b8b5ac35727.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5b1ff326dfd38b2478496cf3,261,D,21,384,216,31172,7,0.60830045,False
+fitness_7bd06f920b8c8de5315221d4,images/val/fitness_7bd06f920b8c8de5315221d4.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_c9fc550999a06217609d0c96,360,A,31,384,216,36080,2,0.6071368,False
+fitness_a7493a355ab73381613949a5,images/val/fitness_a7493a355ab73381613949a5.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d3b1a3509ad82cc13cf3e301,285,D,5,384,216,31511,9,0.6066625,False
+fitness_3e9a8118682d4d05644438f4,images/val/fitness_3e9a8118682d4d05644438f4.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d9896bcb09de2a8d37a8220a,287,D,1,384,216,31538,9,0.6057331,False
+fitness_0cea39cf3eacdf5b5c9013da,images/val/fitness_0cea39cf3eacdf5b5c9013da.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5b1ff326dfd38b2478496cf3,261,E,21,384,216,31611,9,0.5951431,False
+fitness_cfff5b5b7ecbe24b8e023dbe,images/val/fitness_cfff5b5b7ecbe24b8e023dbe.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4cf9411f235aead88bf9c455,291,D,21,384,216,31409,9,0.5941879,False
+fitness_c1c95661e50f799737a8c28d,images/val/fitness_c1c95661e50f799737a8c28d.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_8261e57e7e69132a1ce973ea,290,C,31,384,216,37386,9,0.5905326,False
+fitness_1022bf18e47c7d788ee33742,images/val/fitness_1022bf18e47c7d788ee33742.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_b3b4e91b6e0084688f3250fb,276,E,1,384,216,31305,7,0.5796482,False
+fitness_0ead74803fd3d46c8a815e02,images/val/fitness_0ead74803fd3d46c8a815e02.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_b3b4e91b6e0084688f3250fb,276,E,31,384,216,31852,8,0.5794868,False
+fitness_1328c6ecc9697549f77e3163,images/val/fitness_1328c6ecc9697549f77e3163.jpg,val,10,바이시클 크런치,맨몸 운동,누운자세,Z62,Z62,clip_90f35fab46a43b06703c71d6,505,D,11,384,216,19888,4,0.57548755,False
+fitness_53bc77108fcae418c74516a3,images/val/fitness_53bc77108fcae418c74516a3.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_16d90f13038eb1fa429cdfac,355,A,11,384,216,36081,2,0.5716953,False
+fitness_f9e8801d0e055c352a7b42ba,images/val/fitness_f9e8801d0e055c352a7b42ba.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f0ae40da090eaa76052d31af,263,B,1,384,216,37257,9,0.56939316,False
+fitness_f62843d8080323648a5af9b0,images/val/fitness_f62843d8080323648a5af9b0.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_751d9c2955ef9db13cbf9763,286,B,13,384,216,37209,9,0.5688533,False
+fitness_f8acf5bcb136f52d6b0e7430,images/val/fitness_f8acf5bcb136f52d6b0e7430.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_f9201f820609de7bc3d11992,308,C,11,384,216,37307,9,0.56876147,False
+fitness_789c2b1fa69a1611eae1ac21,images/val/fitness_789c2b1fa69a1611eae1ac21.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_189f2722e75501ae142d23ab,312,E,23,384,216,32112,9,0.56818503,False
+fitness_5707dba2593c100f058e0ef7,images/val/fitness_5707dba2593c100f058e0ef7.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_0b32373f4ff8e2269bd4c063,302,C,1,384,216,37387,9,0.56094676,False
+fitness_252738ef3e39dd47705c13bd,images/val/fitness_252738ef3e39dd47705c13bd.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_0b32373f4ff8e2269bd4c063,302,A,11,384,216,36141,9,0.56015337,False
+fitness_9ce884d3f82f447156edd1c7,images/val/fitness_9ce884d3f82f447156edd1c7.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_2867f6eb1ee201a9a7612882,271,E,11,384,216,31567,7,0.5599984,False
+fitness_74a4a9d567116777de93f9fa,images/val/fitness_74a4a9d567116777de93f9fa.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_07deeb33410b79289bb4965b,358,A,1,384,216,35762,2,0.55902034,False
+fitness_c6257d1b5f75e6929eb29a64,images/val/fitness_c6257d1b5f75e6929eb29a64.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,246,E,21,384,216,31839,7,0.5589449,False
+fitness_83965066ec3bf1436cd59863,images/val/fitness_83965066ec3bf1436cd59863.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_8261e57e7e69132a1ce973ea,290,A,1,384,216,35949,2,0.5542969,False
+fitness_3a4287b3a4eb8a11229ab64c,images/val/fitness_3a4287b3a4eb8a11229ab64c.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_4cf9411f235aead88bf9c455,291,E,31,384,216,32069,9,0.5516032,False
+fitness_790cf7251cf0c9552f49729b,images/val/fitness_790cf7251cf0c9552f49729b.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,246,D,11,384,216,31155,7,0.54811805,False
+fitness_164a253c358da44e342ddb98,images/val/fitness_164a253c358da44e342ddb98.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_7b9e9c7acfb6252b406e4f45,253,E,1,384,216,31537,7,0.5322128,False
+fitness_36391d55eaa5cec0d51a6b50,images/val/fitness_36391d55eaa5cec0d51a6b50.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_a68ba561065e73815f704b33,242,A,11,384,216,36102,2,0.5319398,False
+fitness_74563485cfc7e4b778562d48,images/val/fitness_74563485cfc7e4b778562d48.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_b982e031f60ae2dd8eea84a0,329,A,31,384,216,36318,2,0.5277803,False
+fitness_c4251e9450f1bfc9f9112115,images/val/fitness_c4251e9450f1bfc9f9112115.jpg,val,10,바이시클 크런치,맨몸 운동,누운자세,Z62,Z62,clip_fde852ff38942c06244d6f93,512,D,31,384,216,20185,4,0.5269245,False
+fitness_d32f77be4ce7fadfc199afca,images/val/fitness_d32f77be4ce7fadfc199afca.jpg,val,11,케이블 크런치,기구,기구,Z89,Z89,clip_5f8681a62305658c7f0c8327,766,C,1,384,216,21712,5,0.52595145,False
+fitness_f88d7cba3c5578dad6564f4d,images/val/fitness_f88d7cba3c5578dad6564f4d.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_794731d524c333358c49a8f2,244,C,29,384,216,37545,7,0.52420974,False
+fitness_edfd68018598ef49ce257361,images/val/fitness_edfd68018598ef49ce257361.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_e06d48c056767516dc81ae74,482,A,31,384,216,18335,10,0.5159136,False
+fitness_e2cadb54fcd934a7f922ea74,images/val/fitness_e2cadb54fcd934a7f922ea74.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_a78e0ae265939578af80f255,267,E,1,384,216,31569,7,0.5089145,False
+fitness_53a658418ed6e7efca2a9d3f,images/val/fitness_53a658418ed6e7efca2a9d3f.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_35f2609317a412bd67c295fc,481,D,1,384,216,19885,0,0.50634545,False
+fitness_7c46182ac72ffd89a7ba398e,images/val/fitness_7c46182ac72ffd89a7ba398e.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_a1e0c672b2f79db030535543,260,E,27,384,216,31895,9,0.50327975,False
+fitness_27286ad69421d13e99b1092e,images/val/fitness_27286ad69421d13e99b1092e.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_4061b3ebaf156dab5a2f41f0,247,C,11,384,216,37272,2,0.5029578,False
+fitness_2e6307459101af77e3ab5797,images/val/fitness_2e6307459101af77e3ab5797.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_35f2609317a412bd67c295fc,481,C,21,384,216,21040,10,0.5027601,False
+fitness_be04ffcf25b807ee91d47040,images/val/fitness_be04ffcf25b807ee91d47040.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_17a83d6a96220177455ce64c,356,A,31,384,216,36138,2,0.4977118,False
+fitness_378660b3c2bb5ff9ded4d083,images/val/fitness_378660b3c2bb5ff9ded4d083.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_d3b1a3509ad82cc13cf3e301,285,C,5,384,216,37618,9,0.4972594,False
+fitness_3a0d14a883347dd9f74c0ad2,images/val/fitness_3a0d14a883347dd9f74c0ad2.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_239585909d701160243c16bd,250,E,1,384,216,31404,9,0.49638572,False
+fitness_55454cbc963679da226fabe5,images/val/fitness_55454cbc963679da226fabe5.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_794731d524c333358c49a8f2,244,D,11,384,216,31629,2,0.49354368,False
+fitness_115c000c06339882d11bba51,images/val/fitness_115c000c06339882d11bba51.jpg,val,8,바벨 런지,바벨/덤벨,선 자세,Z23,Z23,clip_cfc7ce9097a57fa331e717f5,351,E,31,384,216,32405,2,0.4929352,False
+fitness_9b4117268683565caf94485d,images/val/fitness_9b4117268683565caf94485d.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_2867f6eb1ee201a9a7612882,271,C,29,384,216,37485,9,0.49111894,False
+fitness_11c5db2c520139023318aa29,images/val/fitness_11c5db2c520139023318aa29.jpg,val,4,라잉 레그 레이즈,맨몸 운동,누운자세,Z62,Z62,clip_294d86d76b5935846e4f2b90,477,A,31,384,216,18311,10,0.48621556,False
+fitness_d155ce3b1ee274bb450659c9,images/val/fitness_d155ce3b1ee274bb450659c9.jpg,val,11,케이블 크런치,기구,기구,Z89,Z89,clip_76022a076966a130a2cb22e1,764,C,1,384,216,21766,5,0.48492646,False
+fitness_d92d7de50421991f4e08ae78,images/val/fitness_d92d7de50421991f4e08ae78.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_3fd2f60950a427762dd07cec,245,C,11,384,216,37252,2,0.48365048,False
+fitness_0014781fbcc95ad970964f3e,images/val/fitness_0014781fbcc95ad970964f3e.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5775b31956576c81304f0dac,255,E,11,384,216,31851,9,0.46866396,False
+fitness_2423096ac38243bc1a74d661,images/val/fitness_2423096ac38243bc1a74d661.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_679030698e419499584709f1,252,E,19,384,216,32097,9,0.46865165,False
+fitness_4cf0838fe6d334d2fac67766,images/val/fitness_4cf0838fe6d334d2fac67766.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_777bd689029a93cbf61e22f4,269,E,21,384,216,31554,9,0.4621544,False
+fitness_115bb8f2d90340272be9b5c5,images/val/fitness_115bb8f2d90340272be9b5c5.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_c615a9ee9be9d3dae56b89f3,248,A,11,384,216,35889,7,0.45846286,False
+fitness_328c029ff7b29fbacdb3196b,images/val/fitness_328c029ff7b29fbacdb3196b.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f2e446b54f69d2bcea6c61a4,274,C,21,384,216,37279,9,0.45607606,False
+fitness_397be7df450f0842f35f4995,images/val/fitness_397be7df450f0842f35f4995.jpg,val,7,바벨 데드리프트,바벨/덤벨,선 자세,Z23,Z23,clip_8261e57e7e69132a1ce973ea,290,A,21,384,216,35925,2,0.45149493,False
+fitness_a0e050f4929a086e820ba6ba,images/val/fitness_a0e050f4929a086e820ba6ba.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_c615a9ee9be9d3dae56b89f3,248,E,1,384,216,32091,7,0.4479867,False
+fitness_c6d6ac1e5132f5aba3f07143,images/val/fitness_c6d6ac1e5132f5aba3f07143.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f2e446b54f69d2bcea6c61a4,274,D,31,384,216,31410,9,0.44540963,False
+fitness_88d38cdab54dba970f34b8b2,images/val/fitness_88d38cdab54dba970f34b8b2.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_a829ea9caa54ee55075db86d,251,E,17,384,216,31790,9,0.43681762,False
+fitness_5774833c14f71a5b3b1d6ba9,images/val/fitness_5774833c14f71a5b3b1d6ba9.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_2867f6eb1ee201a9a7612882,271,D,11,384,216,31591,9,0.43668362,False
+fitness_359257092ed34356918dbd04,images/val/fitness_359257092ed34356918dbd04.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_b3b4e91b6e0084688f3250fb,276,D,21,384,216,31417,9,0.4215783,False
+fitness_505baeb273871b7ba8acca48,images/val/fitness_505baeb273871b7ba8acca48.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5dc43a62e1908816cf30ffd2,243,C,11,384,216,37180,2,0.40624583,False
+fitness_d5fb98d85b44d398ec580247,images/val/fitness_d5fb98d85b44d398ec580247.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_f2e446b54f69d2bcea6c61a4,274,E,11,384,216,31368,7,0.3889098,False
+fitness_2b834a94e34c975f28f5461c,images/val/fitness_2b834a94e34c975f28f5461c.jpg,val,2,덤벨 벤트오버 로우,바벨/덤벨,선 자세,Z23,Z23,clip_fe96dbe490a2d36d0d0890ea,279,D,31,384,216,31387,7,0.35057157,False
+fitness_8aea2e5bf07c1edffc2aace1,images/val/fitness_8aea2e5bf07c1edffc2aace1.jpg,val,9,바벨 로우,바벨/덤벨,선 자세,Z23,Z23,clip_5dc43a62e1908816cf30ffd2,243,D,21,384,216,31741,8,0.3417292,False
