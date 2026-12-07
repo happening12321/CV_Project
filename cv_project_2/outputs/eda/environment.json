@@ -1,0 +1,15 @@
+{
+  "파이썬": "3.14.4",
+  "운영체제": "Windows-11-10.0.26300-SP0",
+  "NumPy": "2.5.5",
+  "Pandas": "3.1.1",
+  "Pillow": "13.0.0",
+  "Matplotlib": "3.11.2",
+  "PyTorch": "2.10.0+cu128",
+  "CUDA 사용 가능": true,
+  "CUDA 버전": "12.8",
+  "TorchVision": "0.25.0+cu128",
+  "GPU 이름": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "GPU 메모리(GB)": 8.0,
+  "GPU 개수": 1
+}
