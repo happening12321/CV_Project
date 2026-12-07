@@ -1,0 +1,13 @@
+﻿이미지 ID,운동,카메라,사람 면적 비율,기구 면적 비율,찾을 기구,찾은 기구
+fitness_db37f4f64646619084fdcc42,Y - Exercise,D,0.07085503472222222,0.0,,
+fitness_a9b88784a7fcc6bd8f030cda,니푸쉬업,B,0.03782069830246913,0.0,,
+fitness_9b1c1fc7ad4dad6b4337f15a,덤벨 벤트오버 로우,E,0.033998842592592594,0.0,dumbbell.,
+fitness_8712fd734ce038f1e8e4689c,딥스,D,0.02271412037037037,0.008559992283950617,dip bars. parallel bars.,dip bars parallel bars(0.43)
+fitness_6668e54e809936458dc7506b,라잉 레그 레이즈,D,0.057942708333333336,0.0,,
+fitness_75fd6114b694f3631c03e4ca,랫풀 다운,D,0.028718171296296297,0.0023509837962962963,lat pulldown machine. cable machine. exercise machine.,"lat pulldown machine exercise machine(0.34), lat pulldown machine exercise machine(0.33)"
+fitness_9a06de744d933d43989ce387,로잉머신,D,0.023244598765432098,0.01505835262345679,rowing machine. exercise machine.,"rowing machine exercise machine(0.35), rowing machine exercise machine(0.38)"
+fitness_b9edbc33273c1d908c798c6d,바벨 데드리프트,A,0.032624421296296294,0.0,barbell.,
+fitness_a1aed4dd879066eb719fb533,바벨 런지,D,0.035734953703703706,0.0,barbell.,
+fitness_c248443b107483bb814280b1,바벨 로우,E,0.03308256172839506,0.0,barbell.,
+fitness_c407815feecf72e2e7433188,바이시클 크런치,B,0.04822530864197531,0.0,,
+fitness_e1f26ddcf9a26e6dc18ffc1c,케이블 크런치,A,0.023521894290123458,0.07468894675925926,cable machine. exercise machine.,cable machine exercise machine(0.57)
